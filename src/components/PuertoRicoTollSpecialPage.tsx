@@ -109,7 +109,7 @@ export default function PuertoRicoTollSpecialPage({
           {/* Main Title & Subtitle */}
           <div className="max-w-4xl mx-auto text-center mb-8 sm:mb-10">
             <h1 className="font-serif text-3xl sm:text-4xl md:text-5xl lg:text-[3.35rem] font-bold leading-[1.14] tracking-tight text-white mb-6">
-              The Toll of the Puerto Rico Corruption Case
+              {article.title}
             </h1>
             <p className="font-serif text-lg sm:text-xl md:text-2xl text-gray-300 max-w-3xl mx-auto leading-relaxed text-balance">
               {article.excerpt}
@@ -168,17 +168,6 @@ export default function PuertoRicoTollSpecialPage({
             {/* Left / Main Column: Editorial Narrative (8 cols) */}
             <article className="lg:col-span-8">
               
-              {/* Lead-in High-Impact Quote Block from Case File */}
-              <div className="mb-10 p-6 sm:p-8 rounded-md border-l-4 border-[#8B0000] bg-muted/40 relative shadow-xs">
-                <Quote className="w-10 h-10 text-[#8B0000]/20 absolute top-4 right-4" />
-                <p className="font-serif text-xl sm:text-2xl text-foreground font-semibold italic leading-snug mb-3">
-                  &ldquo;The false narrative of personal corruption created by the Government’s press conference subjected Governor Vázquez to public ridicule, professional ostracism and personal threats. It was three years of unjustified suffering caused by an indictment that collapsed when subjected to proper scrutiny.&rdquo;
-                </p>
-                <span className="block font-sans text-xs font-bold uppercase tracking-[0.2em] text-[#8B0000]">
-                  — Excerpt from the Federal Case Record
-                </span>
-              </div>
-
               {/* Formatted Article Content */}
               <div className="font-serif text-[18px] sm:text-[19px] leading-[1.85] text-foreground/90 space-y-7">
                 {article.content.map((paragraph, index) => {
@@ -192,24 +181,6 @@ export default function PuertoRicoTollSpecialPage({
                       >
                         {paragraph}
                       </h2>
-                    );
-                  }
-
-                  // Second Case File Quoted Callout Block if matching
-                  if (paragraph.includes("The prosecutors could only acknowledge that they took the risk of bringing charges despite knowing that they did not have compelling evidence")) {
-                    return (
-                      <div key={index} className="my-8 p-6 rounded-md border border-border bg-card/80 shadow-xs">
-                        <div className="flex items-center gap-2 text-[#8B0000] font-sans text-xs font-bold uppercase tracking-wider mb-2">
-                          <AlertTriangle className="w-4 h-4" />
-                          <span>Admissions from the Case File</span>
-                        </div>
-                        <blockquote className="font-serif text-lg italic text-foreground leading-relaxed">
-                          &ldquo;The prosecutors could only acknowledge that they took the risk of bringing charges despite knowing that they did not have compelling evidence.&rdquo;
-                        </blockquote>
-                        <span className="block font-sans text-[11px] text-muted-foreground mt-2 uppercase tracking-widest">
-                          Documented in post-indictment proceedings
-                        </span>
-                      </div>
                     );
                   }
 
@@ -346,17 +317,6 @@ export default function PuertoRicoTollSpecialPage({
                     </div>
                   ))}
                 </div>
-              </div>
-
-              {/* Analytical Editorial Note Card */}
-              <div className="bg-muted/40 border border-border/80 rounded-md p-5 text-xs font-sans space-y-2">
-                <div className="flex items-center gap-2 font-bold uppercase tracking-wider text-muted-foreground">
-                  <Scale className="w-3.5 h-3.5 text-[#8B0000]" />
-                  <span>Analytical Perspective</span>
-                </div>
-                <p className="text-muted-foreground leading-relaxed">
-                  Legal analysts note that assessing the Puerto Rico proceedings requires examining the initial charges and lack of evidence alongside the speed with which the case began, the patterns revealed during three years of disputes, and the profound personal and institutional harm inflicted.
-                </p>
               </div>
 
             </aside>
