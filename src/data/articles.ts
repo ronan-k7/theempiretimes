@@ -56,7 +56,286 @@ export const articles: Article[] = [
     }
   ]
 },
+    {
+  "id": "art-2026-11-30-trump-nominates-kash-patel-fbi-director",
+  "slug": "trump-nominates-kash-patel-fbi-director-senate-confirmation-battle",
+  "title": "Donald Trump Nominates Kash Patel as Director of the Federal Bureau of Investigation, Setting Up High-Stakes Senate Confirmation Battle",
+  "excerpt": "President-elect Donald Trump announces his intention to nominate former federal prosecutor and defense official Kash Patel to lead the Federal Bureau of Investigation, signaling sweeping reforms for federal law enforcement.",
+  "content": [
+    "WASHINGTON — In a consequential announcement that sent immediate shockwaves across the nation's capital and federal law enforcement agencies, President-elect Donald Trump announced on Saturday his intention to nominate Kashyap 'Kash' Patel to serve as Director of the Federal Bureau of Investigation. Writing on his Truth Social platform, Trump praised the 44-year-old former federal prosecutor, public defender, and congressional investigator as an 'America First fighter' who has spent his career exposing government abuses and advocating for complete institutional transparency.",
+    "The nomination sets up what is widely expected to be one of the most contentious and high-stakes Senate confirmation battles in modern Washington history. Patel, who previously held senior national security posts during Trump's first administration—including Chief of Staff to the Acting Secretary of Defense, Deputy Director of National Intelligence, and Senior Director for Counterterrorism at the National Security Council—would replace current FBI Director Christopher Wray, whom Trump appointed in 2017 to a statutory ten-year term following the dismissal of James Comey.",
+    "Patel first gained national prominence in 2018 as a top investigative aide to then-House Intelligence Committee Chairman Devin Nunes. In that influential capacity, Patel served as the primary author of the controversial 'Nunes Memo,' which aggressively scrutinized the FBI's applications to the Foreign Intelligence Surveillance Court (FISA) concerning the surveillance of Trump campaign adviser Carter Page. That congressional work was later substantially validated by Department of Justice Inspector General Michael Horowitz, who documented significant inaccuracies and omissions in the bureau's wiretap filings.",
+    "Throughout recent years, Patel has been an outspoken and unapologetic critic of federal law enforcement leadership, frequently arguing that the bureau's senior echelons in Washington have become politicized and divorced from basic constitutional principles. In public interviews and his 2023 bestselling book, Patel outlined a comprehensive vision for overhauling the FBI. His stated proposals include shutting down the bureau's Pennsylvania Avenue headquarters building, reassigning thousands of supervisory personnel to regional field offices to investigate violent street crime and drug trafficking, and initiating sweeping reviews of classified intelligence holdings to declassify historic records for public scrutiny.",
+    "Reactions to the Saturday nomination split sharply along partisan lines on Capitol Hill. Key Republican senators, including incoming Senate Judiciary Committee Chairman Chuck Grassley, pledged a thorough and expeditious confirmation process, commending Patel's extensive legal qualifications and his firsthand experience with federal whistleblower investigations. Conversely, Senate Democrats immediately voiced deep skepticism, contending that appointing an ideological loyalist to head the nation's premier domestic law enforcement agency could jeopardize the bureau's traditional investigative independence. With Republicans holding a 53-seat majority in the incoming 119th Congress, Patel's confirmation hearings are poised to become the definitive ideological battleground over the future of American intelligence and federal law enforcement oversight."
+  ],
+  "categoryId": "cat-1",
+  "authorId": "auth-1",
+  "image": "/uploads/news/kash-patel-fbi-director-nomination-2026.jpg",
+  "publishedAt": "2026-11-30T14:00:00.000Z",
+  "readingTime": 7,
+  "featured": false,
+  "trending": true,
+  "tags": [
+    "Kash Patel",
+    "Donald Trump",
+    "FBI",
+    "Federal Bureau of Investigation",
+    "Senate Judiciary Committee",
+    "Christopher Wray",
+    "Department of Justice",
+    "Politics",
+    "Law Enforcement",
+    "Senate Confirmation"
+  ]
+},
   {
+  "id": "art-2026-11-29-us-finalizes-sweeping-ai-semiconductor-export-restrictions-china",
+  "slug": "us-finalizes-sweeping-ai-semiconductor-export-restrictions-china",
+  "title": "U.S. Finalizes Sweeping New AI Semiconductor Export Restrictions to Block Diverted Advanced Chip Flows to China",
+  "excerpt": "The Department of Commerce tightens global export controls on advanced artificial intelligence semiconductors and manufacturing tools, closing critical loopholes surrounding cloud access and high-bandwidth memory.",
+  "content": [
+    "WASHINGTON — The United States Department of Commerce's Bureau of Industry and Security (BIS) finalized an expansive new package of export controls this weekend, significantly tightening global restrictions on the transfer of advanced artificial intelligence semiconductors, semiconductor manufacturing equipment, and specialized memory components to the People's Republic of China. The long-anticipated regulatory measures, which build upon foundational rules introduced in 2022 and 2023, are specifically engineered to close persistent loopholes that had allowed Chinese commercial and military entities to access cutting-edge computing power through overseas intermediaries and third-country cloud data centers.",
+    "At the center of the updated framework is a dramatic expansion of the Foreign Direct Product Rule (FDPR), which asserts extraterritorial American export jurisdiction over technology products manufactured anywhere in the world if they utilize American software, architectures, or precision fabrication tooling. Under the new restrictions, the Commerce Department added dozens of Chinese semiconductor fabrication facilities, advanced packaging providers, and equipment manufacturing enterprises to the federal Entity List. The rules effectively block foreign foundries and toolmakers from supplying high-bandwidth memory (HBM)—a mission-critical hardware component required to interconnect high-speed AI accelerator clusters—to blacklisted entities without explicit federal licensing approval.",
+    "The sweeping regulations represent a direct response to comprehensive investigative findings that highlighted how Chinese artificial intelligence developers had continued training large language models and autonomous military simulation software by leasing compute capacity from cloud facilities in Southeast Asia, the Middle East, and Europe. Under the updated provisions, cloud infrastructure providers worldwide that host advanced American accelerators—such as Nvidia's H100, H200, and Blackwell systems, alongside AMD's Instinct accelerators—are required to implement strict 'Know Your Customer' verification protocols to prevent remote access by entities tied to foreign military apparatuses.",
+    "The global semiconductor industry has moved quickly to assess the commercial implications of the expanded curbs. While American chipmakers had previously engineered compliant, modified processors for the Chinese marketplace, the new thresholds further narrow allowable interconnect bandwidths and compute density parameters. Industry analysts estimate that the tightened criteria could affect billions in prospective annual revenues for international equipment giants including ASML, Applied Materials, Lam Research, and Tokyo Electron, even as federal policymakers insist the measures are indispensable for safeguarding American technological leadership and allied national security.",
+    "The announcement drew immediate condemnation from Beijing, where the Ministry of Commerce accused Washington of weaponizing economic and technological trade controls to suppress legitimate industrial development and disrupt international supply chain stability. In Washington, however, congressional leaders from both political parties voiced strong backing for the tougher posture, emphasizing that maintaining an insurmountable lead in artificial intelligence compute infrastructure is paramount to preserving the balance of power across the Indo-Pacific. As American domestic fabrication investments under the $52 billion CHIPS and Science Act steadily advance toward commercial production in Arizona, Ohio, and Texas, the finalized rules solidify a profound and lasting structural decoupling between the Western and Chinese technology ecosystems."
+  ],
+  "categoryId": "cat-2",
+  "authorId": "auth-1",
+  "image": "/uploads/news/us-commerce-ai-chip-export-controls-2026.jpg",
+  "publishedAt": "2026-11-29T11:30:00.000Z",
+  "readingTime": 7,
+  "featured": false,
+  "trending": true,
+  "tags": [
+    "AI Chips",
+    "Semiconductors",
+    "Department of Commerce",
+    "China Export Controls",
+    "Nvidia",
+    "Artificial Intelligence",
+    "Technology",
+    "National Security",
+    "High-Bandwidth Memory"
+  ]
+},
+  {
+  "id": "art-2026-11-30-cyber-monday-holiday-weekend-online-spending-record-41-billion",
+  "slug": "cyber-monday-holiday-weekend-online-spending-record-41-billion",
+  "title": "Cyber Monday and Holiday Weekend Online Spending Soar Past $41 Billion in Historic E-Commerce Milestone",
+  "excerpt": "American consumers drive record digital commerce over the five-day Thanksgiving-to-Cyber Monday stretch, powered by aggressive mobile shopping and deep holiday discounts across consumer electronics and apparel.",
+  "content": [
+    "NEW YORK — Demonstrating remarkable consumer resilience in the face of cumulative inflationary pressures and economic uncertainty, American holiday shoppers shattered digital commerce records over the five-day holiday shopping weekend, driving total online expenditures past an unprecedented $41.1 billion. Comprehensive retail tracking data published by Adobe Analytics on Monday morning revealed an 8.2% year-over-year surge in digital spending across the crucial 'Cyber Week' corridor spanning Thanksgiving Day, Black Friday, and the culminating Cyber Monday sales blitz.",
+    "The concluding Cyber Monday event alone generated an estimated $13.3 billion in domestic online sales, solidifying its standing as the single largest digital shopping day in American retail history. Real-time data telemetry indicated that during the peak shopping window between 8:00 PM and 10:00 PM Eastern Time, American households transacted at a breathtaking pace of more than $15.8 million every minute. Retailers met the heightened demand with their steepest price concessions of the calendar year, featuring promotional discounts averaging up to 31% off on consumer electronics, 28% off on televisions and smart home audio, and 26% off on holiday toys and apparel.",
+    "A primary catalyst behind the record-shattering haul was the decisive dominance of mobile commerce. Smartphones accounted for more than 54% of all digital purchases completed over the weekend, as consumers seamlessly transacted through optimized retail applications, embedded social commerce storefronts, and frictionless one-click digital wallets. Furthermore, consumer adoption of flexible payment solutions reached historic highs; Buy Now, Pay Later (BNPL) platforms facilitated over $950 million in Cyber Monday transactions alone, providing budget-conscious households with short-term installment options to preserve immediate liquidity while managing seasonal gift obligations.",
+    "Behind the digital transactions, national logistics networks and major fulfillment providers operated at peak operational tempo. Logistics leaders including FedEx, UPS, and Amazon Logistics reported smooth package flow through mechanized air hubs and regional distribution centers, avoiding the widespread sorting snarls that plagued earlier holiday cycles. In tandem with home package deliveries, brick-and-mortar retailers capitalized on omnichannel flexibility by offering 'Buy Online, Pick Up in Store' (BOPIS) services, allowing millions of shoppers to circumvent shipping cutoff anxieties while driving high-margin impulse sales inside physical stores.",
+    "Macroeconomic analysts and Wall Street forecasters noted that the robust holiday shopping performance offers an encouraging signal regarding consumer confidence and underlying household balance sheets as the fourth quarter draws to a close. Despite elevated interest rates on revolving credit card balances, healthy real wage growth and historically low unemployment levels have sustained consumer willingness to spend on discretionary goods. Federal Reserve policymakers monitoring inflationary trends and household consumption patterns will examine the holiday data closely as they evaluate monetary policy settings and economic growth projections heading into 2027."
+  ],
+  "categoryId": "cat-3",
+  "authorId": "auth-1",
+  "image": "/uploads/news/black-friday-retail-spending-surge-2026.jpg",
+  "publishedAt": "2026-11-30T15:00:00.000Z",
+  "readingTime": 7,
+  "featured": false,
+  "trending": true,
+  "tags": [
+    "Cyber Monday",
+    "Holiday Shopping",
+    "E-Commerce",
+    "Adobe Analytics",
+    "Retail Sales",
+    "Consumer Spending",
+    "Business",
+    "US Economy",
+    "Mobile Commerce"
+  ]
+},
+  {
+  "id": "art-2026-11-30-syrian-opposition-forces-sweep-aleppo-lightning-offensive-redeployment",
+  "slug": "syrian-opposition-forces-sweep-aleppo-lightning-offensive-redeployment",
+  "title": "Syrian Opposition Forces Sweep into Aleppo in Lightning Offensive, Forcing Government Troops into Sudden Redeployment",
+  "excerpt": "Opposition factions enter Syria's second-largest city for the first time in eight years following a swift multi-pronged advance from Idlib, shifting the regional geopolitical balance across the Middle East.",
+  "content": [
+    "ALEPPO, Syria — In the most dramatic and consequential shift in Syria's protracted civil war in nearly a decade, a broad coalition of opposition armed factions swept into the northern metropolis of Aleppo this weekend, rapidly seizing control of major government administrative centers, military bases, and historic neighborhoods. Spearheaded by Hay'at Tahrir al-Sham (HTS) alongside Turkish-backed allied groups operating under the banner of the Syrian National Army, the lightning offensive shattered frontline static defensive fortifications that had remained virtually unchanged since late 2016.",
+    "The rapid advance began with a coordinated, multi-pronged assault originating from the rural countryside of western Aleppo and eastern Idlib provinces. Within 72 hours of breaching outer perimeter lines, insurgent units advanced along the strategic M5 highway corridor, overrunning dozens of military checkpoints and seizing substantial quantities of abandoned heavy armor, artillery pieces, and ammunition stockpiles. By Saturday afternoon, rebel fighters had entered the central squares of Aleppo and established security perimeters surrounding the iconic medieval Citadel of Aleppo, broadcasting video footage confirming their presence across the urban core.",
+    "Faced with the unexpected speed and scale of the rebel breakthrough, the Syrian General Command issued a formal statement acknowledging that armed forces had executed a temporary 'tactical redeployment' outside the city center to prepare defensive counter-offensive lines and minimize civilian infrastructure damage. Syrian and Russian combat aircraft launched heavy retaliatory airstrikes targeting insurgent supply convoys, operational headquarters, and staging positions on the western outskirts of Aleppo and throughout neighboring Idlib, while civilian authorities temporarily suspended commercial operations at Aleppo International Airport.",
+    "The sudden escalation has ignited severe humanitarian concerns across northern Syria. United Nations agencies and international humanitarian observers reported that thousands of civilian families fled contested frontline neighborhoods, streaming toward secondary displacement shelters and border zones already burdened by years of infrastructure deficits. Relief coordinators warned of critical shortages in emergency medical supplies, potable water, and heating fuel as freezing winter temperatures set in across the region, urging all combatant parties to facilitate safe humanitarian transit corridors for non-combatants.",
+    "The stunning developments in Aleppo carry profound geopolitical implications across the broader Middle East. Regional defense analysts observe that the offensive was timed to capitalize on significant bandwidth constraints facing the Syrian government's primary foreign patrons—with Russia heavily committed to military operations in Eastern Europe and Iranian-backed regional militias facing substantial operational degradation in Lebanon. As diplomatic envoys from Turkey, Russia, and neighboring regional powers convene urgent high-level consultations in Ankara and Moscow, the collapse of Aleppo's status quo signals a tumultuous new chapter in Syria's unresolved conflict that could recalibrate international diplomacy across the Levant."
+  ],
+  "categoryId": "cat-4",
+  "authorId": "auth-1",
+  "image": "/uploads/news/syrian-rebels-aleppo-offensive-2026.jpg",
+  "publishedAt": "2026-11-30T12:00:00.000Z",
+  "readingTime": 7,
+  "featured": false,
+  "trending": true,
+  "tags": [
+    "Aleppo",
+    "Syria",
+    "Middle East",
+    "Syrian Armed Forces",
+    "HTS",
+    "International Affairs",
+    "World News",
+    "Aleppo Citadel",
+    "Regional Security"
+  ]
+},
+  {
+  "id": "art-2026-11-30-moana-2-wicked-shatter-thanksgiving-box-office-records-420-million",
+  "slug": "moana-2-wicked-shatter-thanksgiving-box-office-records-420-million",
+  "title": "Moana 2 and Wicked Shatter Thanksgiving Box Office Records with Unprecedented $420 Million Holiday Frame",
+  "excerpt": "Disney's animated sequel and Universal's musical blockbuster deliver the highest-grossing Thanksgiving weekend in cinematic history, revitalizing theatrical exhibition across North America.",
+  "content": [
+    "LOS ANGELES — North American movie theaters experienced an extraordinary, record-shattering holiday renaissance over Thanksgiving weekend, as audiences packed multiplexes in historic numbers to generate an unprecedented $420 million in overall domestic ticket sales across the five-day holiday window. The monumental theatrical boom, which eclipsed the previous Thanksgiving benchmark set in 2018 by more than $100 million, was propelled by the unprecedented twin commercial powerhouses of Walt Disney Animation's 'Moana 2' and Universal Pictures' musical adaptation 'Wicked.'",
+    "Leading the historic charge was Disney's 'Moana 2,' which delivered an astonishing $221 million domestic debut over the Wednesday-to-Sunday Thanksgiving stretch, alongside a three-day weekend total of roughly $139.7 million. The animated sequel easily demolished the previous all-time Thanksgiving five-day record held by Disney's 'Frozen II' ($125 million in 2019) and established a new single-day Thanksgiving record with a massive $28 million gross on Thursday alone. Worldwide, the oceanic musical adventure opened to an astounding $386 million, demonstrating the boundless global affinity for characters voiced by Auli'i Cravalho and Dwayne Johnson.",
+    "Operating concurrently at peak commercial strength was Universal's 'Wicked,' directed by Jon M. Chu and starring Cynthia Erivo and Ariana Grande. In its second weekend of theatrical release, the lavish adaptation of the beloved Broadway classic generated an extraordinary $117.5 million over the five-day holiday frame, taking full advantage of sold-out premium large format screens and exuberant word-of-mouth. The hold propelled 'Wicked' past $262 million domestically within its first ten days, proving that the film is functioning as an enduring pop-culture phenomenon capable of sustaining robust theatrical holds through the broader winter season.",
+    "The holiday box office surge was further fortified by Paramount Pictures' epic sequel 'Gladiator II,' directed by Ridley Scott. Drawing robust older male and action-enthusiast demographics, the historical spectacle added an impressive $44 million over the five-day frame, pushing its domestic cumulative earnings past $111 million and crossing $320 million worldwide. The simultaneous success of 'Moana 2,' 'Wicked,' and 'Gladiator II' created a virtually flawless cinematic ecosystem, providing compelling event programming for every demographic from young families and teenage music fans to adult drama aficionados.",
+    "Exhibition executives, theater chain operators, and studio leaders celebrated the holiday results as a definitive and triumphant validation of the shared theatrical experience. Coming after a tumultuous year characterized by production delays stemming from the 2023 Hollywood strikes, the record-setting weekend demonstrated unequivocally that when studios deliver high-quality, event-level cinematic storytelling, audiences will mobilize in massive numbers. As multiplexes prepare for the upcoming December rollout of major holiday releases including 'Mufasa: The Lion King' and 'Sonic the Hedgehog 3,' Hollywood enters the final month of the year with undeniable commercial momentum."
+  ],
+  "categoryId": "cat-5",
+  "authorId": "auth-1",
+  "image": "/uploads/news/box-office-holiday-weekend-wicked-gladiator-2026.jpg",
+  "publishedAt": "2026-11-30T13:30:00.000Z",
+  "readingTime": 6,
+  "featured": false,
+  "trending": true,
+  "tags": [
+    "Moana 2",
+    "Wicked",
+    "Box Office",
+    "Thanksgiving Box Office",
+    "Disney",
+    "Universal Pictures",
+    "Hollywood",
+    "Entertainment",
+    "Culture"
+  ]
+},
+  {
+  "id": "art-2026-11-29-james-webb-telescope-unveils-dust-ring-sombrero-galaxy-m104",
+  "slug": "james-webb-telescope-unveils-dust-ring-sombrero-galaxy-m104",
+  "title": "James Webb Space Telescope Unveils Intricate Star-Forming Dust Ring in High-Resolution Mid-Infrared View of Sombrero Galaxy",
+  "excerpt": "Groundbreaking observations from NASA's flagship observatory penetrate the blinding central glare of Messier 104, mapping clumpy dust reservoirs and shedding new light on galactic evolution.",
+  "content": [
+    "BALTIMORE — In an extraordinary visual and scientific breakthrough, NASA, the European Space Agency (ESA), and the Canadian Space Agency (CSA) released stunning new high-resolution imagery this weekend captured by the James Webb Space Telescope, unveiling the intricate inner architecture and cold dust reservoirs of the famous Sombrero Galaxy, formally cataloged as Messier 104 (M104). Utilizing the observatory's cutting-edge Mid-Infrared Instrument (MIRI), astronomers succeeded in peering directly through the blinding optical glare of the galaxy's central core to reveal structural features that had remained hidden from astronomical instruments for centuries.",
+    "Located approximately 28 million light-years from Earth in the constellation Virgo, the Sombrero Galaxy has long captivated astronomers and the public alike through visible-light Hubble Space Telescope portraits, which highlight a glowing, saucer-like central bulge framed by a wide, dramatic rim of dark obscuring dust. However, Webb's mid-infrared vision effectively stripped away that blinding central optical glow, revealing that the galaxy's interior contains a smooth, quiescent inner disk of ancient stars surrounded by an intricately clumped, knotted outer ring of carbon-rich polycyclic aromatic hydrocarbons (PAHs) and cold cosmic dust grains.",
+    "The high-precision mid-infrared data has provided astrophysicists with vital new insights into why the massive galaxy's star-forming activity has slowed to a virtual standstill. Despite harboring enormous quantities of gas and dust—the fundamental building blocks necessary for stellar birth—Messier 104 produces less than one solar mass of new stars per year. Researchers analyzing the MIRI telemetry discovered that the dust in the outer ring is distributed in delicate, filamentary clumps rather than dense, collapsing molecular clouds, suggesting that energy feedback from the galaxy's central supermassive black hole—which weighs an astounding 9 billion times the mass of the Sun—has systematically stabilized the interstellar medium against gravitational collapse.",
+    "Beyond the primary galactic disk, Webb's sensitive infrared imaging resolved thousands of ancient globular clusters orbiting within the Sombrero Galaxy's vast spherical halo. These densely packed swarms of hundreds of thousands of stars represent cosmic fossils from the early universe, providing astronomers with an invaluable chronological record of the galaxy's ancient merger history. The MIRI observations reveal subtle tidal streams and stellar density variations that confirm the Sombrero was forged through a complex hybrid evolutionary pathway, combining characteristics of both large spiral galaxies and giant elliptical systems.",
+    "The release of the Sombrero Galaxy imagery marks another major milestone in the James Webb Space Telescope's ongoing scientific mission at the second Sun-Earth Lagrange point (L2). Cosmic archeologists and astrophysicists emphasized that by combining Webb's mid-infrared spectroscopic data with multi-wavelength archives from the Hubble Space Telescope, Chandra X-ray Observatory, and ground-based radio interferometers, scientists can now construct the most comprehensive structural profile of an early-type galaxy ever achieved, refining theoretical models of how massive galaxies throughout the cosmos gradually transition from vigorous starburst phases into quiescent, cosmic maturity."
+  ],
+  "categoryId": "cat-6",
+  "authorId": "auth-1",
+  "image": "/uploads/news/jwst-sombrero-galaxy-m104-infrared-2026.jpg",
+  "publishedAt": "2026-11-29T10:00:00.000Z",
+  "readingTime": 7,
+  "featured": false,
+  "trending": true,
+  "tags": [
+    "James Webb Space Telescope",
+    "JWST",
+    "Sombrero Galaxy",
+    "Messier 104",
+    "NASA",
+    "Astronomy",
+    "Astrophysics",
+    "Space Science",
+    "Cosmic Dust"
+  ]
+},
+  {
+  "id": "art-2026-11-30-michigan-stuns-no-2-ohio-state-columbus-college-football-playoff",
+  "slug": "michigan-stuns-no-2-ohio-state-columbus-college-football-playoff-race",
+  "title": "Michigan Stuns No. 2 Ohio State 13-10 in Columbus to Upend College Football Playoff Race",
+  "excerpt": "In one of the most stunning chapters of college football's fiercest rivalry, the Wolverines rely on stifling defense and clock-killing ground play to defeat the Buckeyes for their fourth straight series victory.",
+  "content": [
+    "COLUMBUS, Ohio — In one of the most shocking and defensive-minded upsets in the storied 120-game history of college football's premier rivalry, the unranked Michigan Wolverines marched into Ohio Stadium on Saturday afternoon and toppled the second-ranked Ohio State Buckeyes 13-10. Entering the legendary clash as massive 20.5-point underdogs following a turbulent regular season, the Wolverines relied on physical line play, flawless special teams execution, and an unyielding defensive masterpiece to claim their fourth consecutive victory in 'The Game.'",
+    "Michigan's suffocating defensive scheme, orchestrated by defensive coordinator Wink Martindale and head coach Sherrone Moore, completely neutralized an explosive Ohio State offense loaded with prospective NFL first-round draft selections. The Wolverines held the Buckeyes to just 252 total offensive yards, forced two critical second-half turnovers, and clamped down decisively in red-zone situations. Ohio State managed only a single touchdown on the afternoon, coming on a third-quarter pass from quarterback Will Howard to star freshman receiver Jeremiah Smith, before Michigan's defensive front consistently dominated the line of scrimmage.",
+    "The tense contest culminated in a dramatic fourth-quarter sequence that will be remembered for decades across Ann Arbor and Columbus. With the game deadlocked at 10-10 midway through the final frame, Michigan orchestrated an epic 14-play, 68-yard drive that consumed more than eight minutes of clock. Relying entirely on power rushing behind running backs Kalel Mullings and Donovan Edwards, the Wolverines systematically moved the chains into field-goal range, setting up kicker Dominic Zvada to drill a pressure-packed 21-yard field goal with just 45 seconds remaining on the stadium scoreboard.",
+    "Given one final opportunity to salvage their undefeated Big Ten season, Ohio State attempted a desperation two-minute drill. However, Howard's third-down pass over the middle was deflected at the line of scrimmage and intercepted by Michigan safety Makari Paige as time expired, triggering wild celebrations on the Michigan sideline and leaving more than 105,000 stunned Buckeye fans in total silence. In post-game remarks, an emotional Sherrone Moore lauded his team's relentless toughness and mental resilience, praising players for tuning out national skepticism and upholding the program's championship pedigree.",
+    "The seismic upset sent immediate shockwaves through the College Football Playoff selection committee and completely scrambled conference championship scenarios. Ohio State's shocking defeat eliminated the Buckeyes from the Big Ten Championship Game in Indianapolis, clearing the path for the Oregon Ducks and Penn State Nittany Lions to contest the conference crown. While Ohio State is still anticipated to secure an at-large bid in the newly expanded 12-team playoff field, the loss strips the Buckeyes of a coveted first-round bye and home-field advantage, while cementing this Michigan squad's legacy as one of the most resilient rivalry champions in modern college football history."
+  ],
+  "categoryId": "cat-7",
+  "authorId": "auth-1",
+  "image": "/uploads/news/college-football-rivalry-week-ohio-state-michigan-2026.jpg",
+  "publishedAt": "2026-11-30T16:00:00.000Z",
+  "readingTime": 7,
+  "featured": false,
+  "trending": true,
+  "tags": [
+    "Michigan Wolverines",
+    "Ohio State Buckeyes",
+    "The Game",
+    "College Football Playoff",
+    "NCAA Football",
+    "Big Ten",
+    "Sports",
+    "Rivalry Week"
+  ]
+},
+  {
+  "id": "art-2026-11-29-cdc-usda-expand-raw-milk-bulk-tank-testing-h5n1-bird-flu",
+  "slug": "cdc-usda-expand-raw-milk-bulk-tank-testing-h5n1-bird-flu",
+  "title": "CDC and USDA Expand Mandatory Raw Milk and Bulk Tank Testing as H5N1 Avian Flu Cases Top 50 in Western States",
+  "excerpt": "Public health and agricultural authorities implement nationwide bulk milk surveillance protocols while reiterating strict warnings against unpasteurized dairy consumption amid growing viral detections in commercial herds.",
+  "content": [
+    "ATLANTA — The Centers for Disease Control and Prevention (CDC) alongside the United States Department of Agriculture (USDA) and the Food and Drug Administration (FDA) issued an expanded joint public health directive this weekend, significantly broadening mandatory milk surveillance and farmworker biosecurity protocols in response to ongoing detections of Highly Pathogenic Avian Influenza (HPAI) A(H5N1) across commercial dairy cattle herds in California and neighboring western agricultural hubs.",
+    "Under the enhanced national strategy, federal agricultural inspectors and state veterinary departments are deploying mandatory bulk tank milk sampling programs across commercial processing operations. The initiative is designed to detect localized viral shedding before clinical signs—such as decreased milk yield, altered feed intake, and lethargy—become widely apparent across lactating herds. The expanded surveillance follows the confirmation of more than 50 sporadic human cases of H5N1 in the United States throughout the autumn season, predominantly concentrated among agricultural personnel with direct, unmasked occupational exposure to infected cattle or poultry.",
+    "Federal health officials emphasized that genomic sequencing data analyzed by the CDC continues to indicate that the H5N1 strain circulating in livestock has not acquired mutations that would enable efficient, sustained human-to-human transmission. All monitored human cases to date have resulted in mild clinical presentations—primarily acute conjunctivitis (eye redness and irritation) accompanied by mild upper respiratory symptoms—with zero hospitalizations or fatalities reported among agricultural workers. Nevertheless, infectious disease epidemiologists stressed that allowing the virus to propagate unchecked among mammalian livestock increases the statistical probability of genetic reassortment.",
+    "In tandem with expanded herd testing, federal regulators issued renewed, unambiguous consumer warnings regarding the health hazards of unpasteurized raw milk and raw dairy products. The FDA reiterated comprehensive laboratory findings confirming that commercial high-temperature pasteurization completely inactivates and destroys the H5N1 virus, rendering the retail fluid milk and commercial cheese supply entirely safe for public consumption. Conversely, virological analyses conducted by the National Institutes of Health (NIH) verified that live, infectious viral particles can persist in untreated raw milk for extended durations, presenting severe infection risks to consumers and household pets.",
+    "To support frontline agricultural producers, the USDA confirmed the allocation of additional federal assistance funds to subsidize veterinary testing expenses, offset operational losses associated with temporary milk disposal during quarantine periods, and distribute advanced personal protective equipment (PPE)—including protective eyewear, N95 respirators, and chemical-resistant nitrile gloves—to farmworkers. Public health agencies continue collaborating with academic medical centers on clinical trials evaluating candidate H5N1 vaccines, ensuring that the nation's biomedical infrastructure maintains robust readiness against emerging zoonotic respiratory threats throughout the peak winter influenza season."
+  ],
+  "categoryId": "cat-8",
+  "authorId": "auth-1",
+  "image": "/uploads/news/california-raw-milk-bird-flu-h5n1-recall-2026.jpg",
+  "publishedAt": "2026-11-29T09:00:00.000Z",
+  "readingTime": 7,
+  "featured": false,
+  "trending": true,
+  "tags": [
+    "Bird Flu",
+    "H5N1",
+    "CDC",
+    "USDA",
+    "Raw Milk",
+    "Public Health",
+    "Avian Influenza",
+    "Dairy Cattle",
+    "Health"
+  ]
+},
+  {
+  "id": "art-2026-11-30-historic-lake-effect-snowstorm-dumps-five-feet-great-lakes-travel-rush",
+  "slug": "historic-lake-effect-snowstorm-dumps-five-feet-great-lakes-travel-rush",
+  "title": "Historic Lake-Effect Snowstorm Dumps up to Five Feet Across Great Lakes as 80 Million Travelers Navigate Post-Thanksgiving Rush",
+  "excerpt": "Intense lake-effect snow bands paralyze highway travel across Western New York, Pennsylvania, and Ohio, shutting down Interstate 90 as millions return home during the busiest travel weekend of the year.",
+  "content": [
+    "BUFFALO, N.Y. — A historic and paralyzing early-winter lake-effect snowstorm battered communities across the Great Lakes region this holiday weekend, depositing staggering snow totals between three and five feet in hardest-hit areas and causing widespread transportation shutdowns during the busiest travel period of the calendar year. The relentless winter system, driven by a powerful Arctic air mass sweeping over the unseasonably warm open waters of Lake Erie and Lake Ontario, triggered emergency declarations across Western New York, Northwest Pennsylvania, and Northeast Ohio as municipal crews struggled to keep critical transit arteries passable.",
+    "Meteorologists from the National Weather Service (NWS) reported that the narrow, stationary lake-effect snow bands produced extraordinary snowfall rates of 2 to 4 inches per hour, accompanied by frequent claps of 'thundersnow' and wind gusts exceeding 45 miles per hour that reduced horizontal visibility to near-zero. Areas along the southern shoreline of Lake Erie, including Erie County, Pennsylvania, and the south towns of Buffalo such as Hamburg and Orchard Park, recorded cumulative storm totals surpassing 50 inches within a 48-hour window, with localized drifts reaching the roofs of single-story residential homes.",
+    "The timing of the severe blizzard created immense logistical challenges as an estimated 80 million Americans traveled across the country during the post-Thanksgiving holiday rush. In response to mounting highway accidents and jackknifed tractor-trailers, state transportation departments implemented emergency travel bans and closed extensive stretches of Interstate 90—the vital east-west commercial corridor connecting Cleveland, Erie, and Buffalo. National Guard personnel were activated in both Pennsylvania and New York to assist state troopers in conducting wellness checks on stranded motorists and transporting essential medical personnel to regional trauma centers.",
+    "Regional aviation hubs also felt the severe strain of the winter onslaught. Buffalo Niagara International Airport, Cleveland Hopkins International, and Erie International Airport faced prolonged ground stops, runway clearing delays, and flight cancellations as de-icing crews contended with relentless precipitation rates. While major airline carriers successfully rerouted long-haul cross-country flights around the Great Lakes storm footprint, regional feeder flights experienced cascading delays that reverberated through major connecting hubs in Chicago, Detroit, and New York City.",
+    "Emergency management officials urged residents across the affected snowbelt communities to heed local travel restrictions and remain off secondary roadways to allow municipal plow operators and heavy rotary blowers to clear emergency access lanes. Utility crews worked in brutal wind-chill conditions to restore electrical power to tens of thousands of households affected by heavy, wet snow pulling down mature tree limbs and distribution lines. With meteorological forecasts projecting temperatures to moderate slightly heading into midweek, municipal leaders warned of prospective street flooding risks as storm drains handle runoff from the historic snowfall accumulation."
+  ],
+  "categoryId": "cat-9",
+  "authorId": "auth-1",
+  "image": "/uploads/news/great-lakes-lake-effect-snowstorm-thanksgiving-2026.jpg",
+  "publishedAt": "2026-11-30T15:30:00.000Z",
+  "readingTime": 7,
+  "featured": false,
+  "trending": true,
+  "tags": [
+    "Lake Effect Snow",
+    "Great Lakes",
+    "Buffalo Snowstorm",
+    "Interstate 90",
+    "Thanksgiving Travel",
+    "Winter Storm",
+    "National Weather Service",
+    "US News",
+    "Blizzard"
+  ]
+},
+{
     "id": "art-special-alina-habba-mildon-2026",
     // updated
     "slug": "the-vanity-of-alina-habba-mildon-power-ambition-herrera-velutini",
