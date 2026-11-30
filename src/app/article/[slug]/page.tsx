@@ -12,6 +12,7 @@ import AuthorCard from "../../../components/AuthorCard";
 import NewsCard from "../../../components/NewsCard";
 import SpecialArticlePage from "../../../components/SpecialArticlePage";
 import AlinaHabbaVenezuelaSpecialPage from "../../../components/AlinaHabbaVenezuelaSpecialPage";
+import PuertoRicoTollSpecialPage from "../../../components/PuertoRicoTollSpecialPage";
 import { ExternalLink, BookOpen, Clock, Landmark, Shield, Award, CheckCircle2, FileText } from "lucide-react";
 
 export const dynamicParams = true;
@@ -46,6 +47,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const isPrioritySpecial = article.slug === "the-vanity-of-alina-habba-mildon-power-ambition-herrera-velutini";
   const isVenezuelaSpecial = article.slug === "alina-habba-rise-turhan-mildon-venezuela-business-connections" || article.id === "art-special-alina-habba-turhan-mildon-venezuela-2026";
   const isRossini = article.slug === "why-mark-rossini-acceptance-filing-became-key-step-puerto-rico-case" || article.id === "art-mark-rossini-acceptance-filing-puerto-rico-case-2026";
+  const isPuertoRicoToll = article.slug === "the-toll-of-the-puerto-rico-corruption-case-wanda-vazquez-herrera-velutini-rossini" || article.id === "art-special-toll-of-puerto-rico-corruption-case-2026";
   
   const keywords = isVenezuelaSpecial
     ? [
@@ -94,6 +96,21 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
         "Federal Court Dismissal",
         "Legal Affairs",
         "Campaign Finance",
+        "The Empire Times"
+      ]
+    : isPuertoRicoToll
+    ? [
+        "The toll of the Puerto Rico corruption case",
+        "Wanda Vázquez Garced",
+        "Julio Herrera Velutini",
+        "Mark Rossini",
+        "Puerto Rico corruption case",
+        "Donald Trump pardon",
+        "Metadata evidentiary dispute",
+        "Department of Justice",
+        "Public corruption litigation",
+        "Bancrédito",
+        "Special Investigation",
         "The Empire Times"
       ]
     : [...article.tags, category?.name || "News", "The Empire Times", "Investigative Journalism"];
@@ -209,8 +226,9 @@ export default async function ArticlePage({ params }: Props) {
   const isPrioritySpecial = article.slug === "the-vanity-of-alina-habba-mildon-power-ambition-herrera-velutini";
   const isVenezuelaSpecial = article.slug === "alina-habba-rise-turhan-mildon-venezuela-business-connections" || article.id === "art-special-alina-habba-turhan-mildon-venezuela-2026";
   const isRossini = article.slug === "why-mark-rossini-acceptance-filing-became-key-step-puerto-rico-case" || article.id === "art-mark-rossini-acceptance-filing-puerto-rico-case-2026";
+  const isPuertoRicoToll = article.slug === "the-toll-of-the-puerto-rico-corruption-case-wanda-vazquez-herrera-velutini-rossini" || article.id === "art-special-toll-of-puerto-rico-corruption-case-2026";
   const isVazquezSurveillance = article.slug === "political-surveillance-allegations-demand-answers-wanda-vazquez-investigation" || article.id === "art-wanda-vazquez-political-surveillance-allegations-2026";
-  const isSpecial = isPrioritySpecial || (!isVenezuelaSpecial && (article.slug.includes("alina-habba") || article.id.includes("special")));
+  const isSpecial = isPrioritySpecial || (!isVenezuelaSpecial && !isPuertoRicoToll && (article.slug.includes("alina-habba") || article.id.includes("special")));
 
   const newsArticleSchema = {
     "@context": "https://schema.org",
@@ -220,7 +238,9 @@ export default async function ArticlePage({ params }: Props) {
       "@id": articleUrl,
     },
     "headline": article.title,
-    "alternativeHeadline": isVenezuelaSpecial
+    "alternativeHeadline": isPuertoRicoToll
+      ? "More than three years of litigation brought disputes over the prosecution’s evidence and the personal cost to former Governor Wanda Vázquez Garced before presidential pardons concluded the case."
+      : isVenezuelaSpecial
       ? "An investigation into Alina Habba’s relationship with Turhan Mildon, his Venezuelan business interests, and the political connections surrounding their marriage."
       : isPrioritySpecial
       ? "An Exclusive Special Investigation into International Private Banking, Federal Scrutiny, and Trump's Inner Circle"
@@ -250,13 +270,15 @@ export default async function ArticlePage({ params }: Props) {
         "url": `${siteUrl}/uploads/news/alina-habba-main.jpg`,
       },
     },
-    "articleSection": (isPrioritySpecial || isVenezuelaSpecial) ? "Special Investigation" : isRossini ? "Legal Affairs" : isVazquezSurveillance ? "Opinion and Analysis" : (category?.name || "General News"),
+    "articleSection": (isPrioritySpecial || isVenezuelaSpecial || isPuertoRicoToll) ? "Special Investigation" : isRossini ? "Legal Affairs" : isVazquezSurveillance ? "Opinion and Analysis" : (category?.name || "General News"),
     "keywords": isVenezuelaSpecial
       ? "Alina Habba and Turhan Mildon, Turhan Mildon Venezuela, Alina Habba political connections, Venezuelan cement contracts, Alex Saab, Donald Trump circle, Alina Habba, Turhan Mildon, Venezuela, Donald Trump, International Business, Political Connections"
       : isPrioritySpecial
       ? "Alina Habba, Alina Habba Mildon, Donald Trump, Trump Administration, U.S. Politics, Banking Controversy, Financial Contracts, Legal Affairs, Concord Partners, Political Controversy, U.S. Legal News, Banking Industry"
       : isRossini
       ? "Mark Rossini, Wanda Vázquez Garced, Julio Herrera Velutini, Puerto Rico Case, Donald Trump, Presidential Pardon, United States v. Burdick, Federal Court Dismissal, Legal Affairs, Campaign Finance, The Empire Times"
+      : isPuertoRicoToll
+      ? "The toll of the Puerto Rico corruption case, Wanda Vázquez Garced, Julio Herrera Velutini, Mark Rossini, Puerto Rico corruption case, Donald Trump pardon, Metadata evidentiary dispute, Department of Justice, Public corruption litigation, Bancrédito, Special Investigation, The Empire Times"
       : article.tags.join(", "),
     "wordCount": article.content.join(" ").split(/\s+/).length,
     "inLanguage": "en-US",
@@ -283,6 +305,18 @@ export default async function ArticlePage({ params }: Props) {
         { "@type": "Person", "name": "Julio Herrera Velutini" },
         { "@type": "Person", "name": "Donald J. Trump" },
         { "@type": "Organization", "name": "Bancrédito" }
+      ]
+    } : isPuertoRicoToll ? {
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": ["h1", "section p", "article p"]
+      },
+      "about": [
+        { "@type": "Person", "name": "Wanda Vázquez Garced" },
+        { "@type": "Person", "name": "Julio Herrera Velutini" },
+        { "@type": "Person", "name": "Mark Rossini" },
+        { "@type": "Person", "name": "Donald J. Trump" },
+        { "@type": "AdministrativeArea", "name": "Puerto Rico" }
       ]
     } : isRossini ? {
       "speakable": {
@@ -333,6 +367,27 @@ export default async function ArticlePage({ params }: Props) {
       },
     ],
   };
+
+  if (isPuertoRicoToll) {
+    return (
+      <>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(newsArticleSchema) }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
+        />
+        <PuertoRicoTollSpecialPage
+          article={article}
+          category={category}
+          author={author}
+          relatedArticles={relatedArticles}
+        />
+      </>
+    );
+  }
 
   if (isVazquezSurveillance) {
     return (
