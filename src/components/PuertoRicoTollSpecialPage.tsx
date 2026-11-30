@@ -106,20 +106,6 @@ export default function PuertoRicoTollSpecialPage({
         <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[1100px] h-[450px] bg-gradient-to-b from-red-950/25 via-red-900/10 to-transparent blur-3xl pointer-events-none" />
 
         <div className="container-wide px-4 sm:px-6 md:px-10 lg:px-12 relative z-10">
-          
-          {/* Top Broadsheet Kicker Line */}
-          <div className="flex flex-wrap items-center justify-between gap-3 border-b border-white/15 pb-4 mb-6 sm:mb-8 text-[11px] font-sans uppercase tracking-[0.25em] text-gray-400">
-            <div className="flex items-center gap-2.5">
-              <span className="w-2.5 h-2.5 rounded-full bg-red-600 animate-pulse" />
-              <span className="text-gray-200 font-bold tracking-[0.25em]">Special Investigation · Priority Report</span>
-            </div>
-            <div className="flex items-center gap-3 text-gray-400">
-              <span className="text-red-400 font-semibold">Legal Affairs &amp; Justice</span>
-              <span>•</span>
-              <span>San Juan · Washington, D.C.</span>
-            </div>
-          </div>
-
           {/* Main Title & Subtitle */}
           <div className="max-w-4xl mx-auto text-center mb-8 sm:mb-10">
             <h1 className="font-serif text-3xl sm:text-4xl md:text-5xl lg:text-[3.35rem] font-bold leading-[1.14] tracking-tight text-white mb-6">
