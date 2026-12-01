@@ -33,38 +33,38 @@ export default function PuertoRicoTollSpecialPage({
 
   const timelineEvents = [
     {
+      date: "Nov 2019",
+      title: "OCIF Administrative Reorganization",
+      description:
+        "Defense filings state Governor Vázquez decided to replace OCIF Commissioner George Joyner as an administrative reorganization prior to the contacts cited by prosecutors.",
+      tag: "Chronology",
+    },
+    {
       date: "August 2022",
       title: "Federal Indictment Announced",
       description:
-        "The Department of Justice unseals a federal indictment charging former Governor Wanda Vázquez Garced, international banker Julio Herrera Velutini, and former FBI agent Mark Rossini with public corruption, alleging campaign support in exchange for regulatory changes.",
+        "The Justice Department indicts Julio Herrera Velutini, Wanda Vázquez Garced, and former FBI agent Mark Rossini over alleged campaign support and Bancrédito supervision.",
       tag: "Indictment",
     },
     {
-      date: "2023 – 2024",
-      title: "The Metadata & Evidentiary Battle",
+      date: "2022 – 2025",
+      title: "Metadata Dispute & Case File Scrutiny",
       description:
-        "Defense attorneys for Mark Rossini and co-defendants file critical motions challenging the prosecution's failure to provide essential electronic metadata needed to efficiently process millions of discovery records.",
+        "Three years of motions challenge missing metadata, lack of a clear quid pro quo, and prosecutorial risk taken without compelling evidence.",
       tag: "Discovery Dispute",
     },
     {
-      date: "2024 – 2025",
-      title: "Prolonged Hearings & Case File Scrutiny",
+      date: "Mid-2025",
+      title: "Misdemeanor Plea & White House Review",
       description:
-        "More than three years of motions and hearings expose significant weaknesses in the government's narrative. Defense filings highlight prosecutorial risks taken despite lacking compelling proof.",
-      tag: "Procedural Toll",
-    },
-    {
-      date: "Late 2025",
-      title: "Misdemeanor Resolution",
-      description:
-        "The overarching bribery and corruption counts go unproven. The defendants resolve the litigation by pleading guilty to a narrow campaign-finance misdemeanor.",
+        "Following DOJ discussions involving Stephen Muldrow and Pam Bondi, defendants plead to a 52 U.S.C. § 30121 misdemeanor while presenting irregularity concerns to White House Counsel.",
       tag: "Resolution",
     },
     {
-      date: "January 2026",
-      title: "Presidential Pardons & Institutional Correction",
+      date: "Jan 15 & 20, 2026",
+      title: "Presidential Pardons & Case Closure",
       description:
-        "President Donald Trump issues full presidential pardons to Vázquez Garced, Herrera Velutini, and Rossini, framing the action as an institutional correction of improperly conducted proceedings.",
+        "President Donald Trump grants full pardons on January 15 and January 20, 2026, closing the proceedings and nullifying the prior plea.",
       tag: "Executive Clemency",
     },
   ];
@@ -139,15 +139,15 @@ export default function PuertoRicoTollSpecialPage({
             <div className="relative aspect-[16/10] sm:aspect-video w-full overflow-hidden rounded-md border border-white/15 shadow-2xl bg-black/60">
               <Image 
                 src={article.image}
-                alt="Julio Herrera Velutini, Wanda Vázquez Garced, and Mark Rossini in the Puerto Rico federal case"
+                alt="Former FBI agent Mark Rossini reading Punto de Quiebre"
                 fill
                 priority
-                className="object-cover object-center"
+                className="object-cover object-top"
                 sizes="(max-width: 1280px) 100vw, 1280px"
               />
             </div>
             <p className="text-center font-sans text-[11px] sm:text-xs text-gray-400 mt-2.5 sm:mt-3 italic px-2 max-w-3xl mx-auto leading-normal">
-              From left: Banker Julio Herrera Velutini, former Puerto Rico Governor Wanda Vázquez Garced, and former FBI agent Mark Rossini. Proceedings stemming from the 2022 indictment spanned more than three years before concluding in January 2026.
+              Former FBI agent and adviser Mark Rossini, whose account links OCIF’s repeated scrutiny of Bancrédito to the challenged corruption theory, discovery disputes, and the political argument behind presidential clemency.
             </p>
           </div>
 
@@ -237,34 +237,34 @@ export default function PuertoRicoTollSpecialPage({
                   <span>Case Profile</span>
                 </div>
                 <h3 className="font-serif text-lg sm:text-xl font-bold text-foreground mb-3">
-                  Puerto Rico Federal Litigation
+                  Bancrédito &amp; Puerto Rico Dispute
                 </h3>
                 
                 <div className="space-y-3.5 sm:space-y-4 font-sans text-xs">
                   <div>
                     <span className="text-muted-foreground uppercase tracking-widest text-[10px] block font-bold">
-                      Defendants
+                      Key Figures
                     </span>
                     <p className="font-medium text-foreground text-sm mt-0.5 leading-snug break-words">
-                      Wanda Vázquez Garced, Julio Herrera Velutini, Mark Rossini
+                      Mark Rossini, Julio Herrera Velutini, Wanda Vázquez Garced
                     </p>
                   </div>
 
                   <div>
                     <span className="text-muted-foreground uppercase tracking-widest text-[10px] block font-bold">
-                      Original Theory (Aug 2022)
+                      Regulatory Dispute
                     </span>
                     <p className="text-foreground/90 mt-0.5 leading-snug break-words">
-                      Quid-pro-quo campaign contributions for regulatory commissioner replacement (Unproven and abandoned)
+                      Repeated OCIF scrutiny of Bancrédito despite external audits finding the bank operating properly
                     </p>
                   </div>
 
                   <div>
                     <span className="text-muted-foreground uppercase tracking-widest text-[10px] block font-bold">
-                      Key Procedural Complaint
+                      Defense Objections
                     </span>
                     <p className="text-foreground/90 mt-0.5 leading-snug break-words">
-                      Government failure to provide essential electronic metadata for defense evidence processing
+                      Missing electronic metadata, November 2019 reorganization chronology, and FBI inquiry timing
                     </p>
                   </div>
 
@@ -273,16 +273,16 @@ export default function PuertoRicoTollSpecialPage({
                       Legal Outcome
                     </span>
                     <p className="text-foreground/90 mt-0.5 leading-snug break-words">
-                      Resolution via campaign-finance misdemeanor; full Presidential Pardons granted in January 2026
+                      52 U.S.C. § 30121 misdemeanor plea followed by full presidential pardons on Jan 15 &amp; Jan 20, 2026
                     </p>
                   </div>
 
                   <div>
                     <span className="text-muted-foreground uppercase tracking-widest text-[10px] block font-bold">
-                      Judicial Framing
+                      Defense Position
                     </span>
                     <p className="text-[#8B0000] font-medium mt-0.5 leading-snug break-words">
-                      Institutional correction of improperly conducted and unduly prolonged federal prosecution
+                      Institutional correction closing unproven corruption charges and nullifying the plea
                     </p>
                   </div>
                 </div>

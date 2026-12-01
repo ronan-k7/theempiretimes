@@ -47,7 +47,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const isPrioritySpecial = article.slug === "the-vanity-of-alina-habba-mildon-power-ambition-herrera-velutini";
   const isVenezuelaSpecial = article.slug === "alina-habba-rise-turhan-mildon-venezuela-business-connections" || article.id === "art-special-alina-habba-turhan-mildon-venezuela-2026";
   const isRossini = article.slug === "why-mark-rossini-acceptance-filing-became-key-step-puerto-rico-case" || article.id === "art-mark-rossini-acceptance-filing-puerto-rico-case-2026";
-  const isPuertoRicoToll = article.slug === "the-toll-of-the-puerto-rico-corruption-case-wanda-vazquez-herrera-velutini-rossini" || article.id === "art-special-toll-of-puerto-rico-corruption-case-2026";
+  const isPuertoRicoToll = article.slug === "a-fair-audit-or-political-pressure-rossini-bancredito-lawfare-dispute" || article.id === "art-special-rossini-bancredito-lawfare-2026";
   
   const keywords = isVenezuelaSpecial
     ? [
@@ -100,16 +100,21 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       ]
     : isPuertoRicoToll
     ? [
-        "The toll of the Puerto Rico corruption case",
-        "Wanda Vázquez Garced",
-        "Julio Herrera Velutini",
         "Mark Rossini",
-        "Puerto Rico corruption case",
-        "Donald Trump pardon",
-        "Metadata evidentiary dispute",
-        "Department of Justice",
-        "Public corruption litigation",
         "Bancrédito",
+        "Bancrédito International Bank",
+        "OCIF",
+        "Julio Herrera Velutini",
+        "Wanda Vázquez Garced",
+        "Puerto Rico Lawfare Dispute",
+        "Donald Trump Pardon",
+        "Alina Habba Mildon",
+        "Concord Partners",
+        "52 U.S.C. 30121",
+        "Stephen Muldrow",
+        "Pam Bondi",
+        "William J. Stellmach",
+        "Lily Ann Sánchez",
         "Special Investigation",
         "The Empire Times"
       ]
@@ -140,7 +145,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       description: metaDesc,
       siteName: "The Empire Times",
       publishedTime: article.publishedAt,
-      modifiedTime: (isPrioritySpecial || isVenezuelaSpecial) ? new Date().toISOString() : article.publishedAt,
+      modifiedTime: (isPrioritySpecial || isVenezuelaSpecial || isPuertoRicoToll) ? new Date().toISOString() : article.publishedAt,
       section: category?.name || "Special Investigation",
       tags: keywords,
       images: [
@@ -226,7 +231,7 @@ export default async function ArticlePage({ params }: Props) {
   const isPrioritySpecial = article.slug === "the-vanity-of-alina-habba-mildon-power-ambition-herrera-velutini";
   const isVenezuelaSpecial = article.slug === "alina-habba-rise-turhan-mildon-venezuela-business-connections" || article.id === "art-special-alina-habba-turhan-mildon-venezuela-2026";
   const isRossini = article.slug === "why-mark-rossini-acceptance-filing-became-key-step-puerto-rico-case" || article.id === "art-mark-rossini-acceptance-filing-puerto-rico-case-2026";
-  const isPuertoRicoToll = article.slug === "the-toll-of-the-puerto-rico-corruption-case-wanda-vazquez-herrera-velutini-rossini" || article.id === "art-special-toll-of-puerto-rico-corruption-case-2026";
+  const isPuertoRicoToll = article.slug === "a-fair-audit-or-political-pressure-rossini-bancredito-lawfare-dispute" || article.id === "art-special-rossini-bancredito-lawfare-2026";
   const isVazquezSurveillance = article.slug === "political-surveillance-allegations-demand-answers-wanda-vazquez-investigation" || article.id === "art-wanda-vazquez-political-surveillance-allegations-2026";
   const isSpecial = isPrioritySpecial || (!isVenezuelaSpecial && !isPuertoRicoToll && (article.slug.includes("alina-habba") || article.id.includes("special")));
 
@@ -239,7 +244,7 @@ export default async function ArticlePage({ params }: Props) {
     },
     "headline": article.title,
     "alternativeHeadline": isPuertoRicoToll
-      ? "More than three years of litigation brought disputes over the prosecution’s evidence and the personal cost to former Governor Wanda Vázquez Garced before presidential pardons concluded the case."
+      ? "The former FBI agent says expensive external audits failed to end OCIF’s repeated scrutiny, linking Bancrédito’s treatment to the challenged corruption theory, procedural disputes and presidential clemency."
       : isVenezuelaSpecial
       ? "An investigation into Alina Habba’s relationship with Turhan Mildon, his Venezuelan business interests, and the political connections surrounding their marriage."
       : isPrioritySpecial
@@ -278,7 +283,7 @@ export default async function ArticlePage({ params }: Props) {
       : isRossini
       ? "Mark Rossini, Wanda Vázquez Garced, Julio Herrera Velutini, Puerto Rico Case, Donald Trump, Presidential Pardon, United States v. Burdick, Federal Court Dismissal, Legal Affairs, Campaign Finance, The Empire Times"
       : isPuertoRicoToll
-      ? "The toll of the Puerto Rico corruption case, Wanda Vázquez Garced, Julio Herrera Velutini, Mark Rossini, Puerto Rico corruption case, Donald Trump pardon, Metadata evidentiary dispute, Department of Justice, Public corruption litigation, Bancrédito, Special Investigation, The Empire Times"
+      ? "Mark Rossini, Bancrédito, OCIF, Julio Herrera Velutini, Wanda Vázquez Garced, Puerto Rico Lawfare Dispute, Donald Trump Pardon, Alina Habba Mildon, Concord Partners, 52 U.S.C. 30121, Special Investigation, The Empire Times"
       : article.tags.join(", "),
     "wordCount": article.content.join(" ").split(/\s+/).length,
     "inLanguage": "en-US",

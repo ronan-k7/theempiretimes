@@ -2,38 +2,54 @@ import { Article } from "../types/news";
 
 export const articles: Article[] = [
   {
-  "id": "art-special-toll-of-puerto-rico-corruption-case-2026",
-  "slug": "the-toll-of-the-puerto-rico-corruption-case-wanda-vazquez-herrera-velutini-rossini",
-  "title": "The toll of the Puerto Rico corruption case",
-  "excerpt": "More than three years of litigation brought disputes over the prosecution’s evidence. Passages attributed to the case file describe what the proceedings cost former Puerto Rico Governor Wanda Vázquez Garced.",
+  "id": "art-special-rossini-bancredito-lawfare-2026",
+  "slug": "a-fair-audit-or-political-pressure-rossini-bancredito-lawfare-dispute",
+  "title": "A Fair Audit or Political Pressure: Rossini’s Account of the Bancrédito Lawfare Dispute",
+  "excerpt": "The former FBI agent says expensive external audits failed to end OCIF’s repeated scrutiny. His account links the bank’s treatment to the challenged corruption theory, procedural disputes and political argument behind presidential clemency.",
   "content": [
-    "More than three years of litigation brought disputes over the prosecution’s evidence. Passages attributed to the case file describe what the proceedings cost former Puerto Rico Governor Wanda Vázquez Garced.",
-    "Mark Rossini’s attorneys argued that the prosecution had failed to provide metadata essential to processing the evidence efficiently. Their complaint was one dispute in a case that moved through motions, hearings and arguments over how to interpret the evidence for more than three years.",
-    "The Department of Justice announced a federal indictment against Vázquez Garced, banker Julio Herrera Velutini and Rossini, a former FBI agent, in August 2022. Prosecutors alleged that the banker had offered financial support to the then-governor’s campaign in exchange for favorable treatment for his bank. The defendants rejected the prosecution’s interpretation from the outset.",
-    "The original account quotes the case file on the personal and professional consequences for Vázquez. “The false narrative of personal corruption created by the Government’s press conference subjected Governor Vázquez to public ridicule, professional ostracism and personal threats. It was three years of unjustified suffering caused by an indictment that collapsed when subjected to proper scrutiny,” the case file reads. It also says, “The prosecutors could only acknowledge that they took the risk of bringing charges despite knowing that they did not have compelling evidence.”",
-    "Case file",
-    "Some analysts cited in the account say that an assessment should consider the original charges and the lack of evidence alongside the speed with which the case began, the pattern the proceedings appeared to reveal, the length of the litigation and the harm it caused.",
-    "Presidential decision",
-    "The defendants pleaded guilty to a campaign-finance misdemeanor, and President Donald Trump granted them pardons in January 2026. The original corruption charges had gone unproven in the article’s account, which frames the pardons as an institutional correction on the understanding that the proceedings had been improperly conducted."
+    "“I cannot count the number of times Mr. Herrera Velutini insisted that all he wanted was a fair and honest audit conducted by professionals.” Mark Rossini’s description of the banker’s request is a direct challenge to the account of favorable treatment at the heart of the Puerto Rico prosecution.",
+    "The former FBI agent and adviser to Julio Herrera Velutini says the banker spent hundreds of thousands, if not millions of dollars, on respected external auditing firms that found his bank operating properly. Yet the Office of the Commissioner of Financial Institutions, known as OCIF, continued what Rossini described as endless audits and repeated, redundant questions. His claim is that an institution asking for fair treatment remained subject to unfair scrutiny.",
+    "That account gives the lawfare argument a concrete starting point. The question it raises is how a disputed regulatory relationship became an allegation of corruption, and whether the prosecution’s chronology and handling of evidence supported the weight placed on that allegation.",
+    "The regulatory dispute became a criminal case",
+    "The Justice Department announced the indictment in August 2022 against Herrera Velutini, former Puerto Rico Governor Wanda Vázquez Garced and Rossini. Prosecutors alleged that the banker offered financial support for Vázquez’s campaign in exchange for favorable treatment of Bancrédito International Bank & Trust Corporation, which OCIF supervised. The defendants rejected the alleged exchange of favors.",
+    "One prosecution allegation concerned Vázquez replacing Commissioner George Joyner with someone previously connected to Bancrédito. Her attorneys answered in a motion that the replacement decision had been made in November 2019 as an administrative reorganization, before the contacts identified as the alleged agreement’s origin. The defense chronology thus challenged the claim that those contacts had produced the regulatory decision.",
+    "Rossini also says discovery revealed that the FBI began investigating ten days after Vázquez publicly endorsed Donald Trump’s 2020 presidential candidacy. His allegation of political motive draws on that timing alongside the disputed bargain and regulatory treatment. The temporal proximity is an argument to examine, not a substitute for establishing why officials acted.",
+    "A White House source offered an assessment to Fox News: “The documents show that the case was politically motivated.” The administration’s rationale for clemency rested on motivation and proportionality. Several American media outlets also reported that key corruption elements were missing, including a clear quid pro quo the prosecution had been unable to demonstrate.",
+    "The handling of the case is part of the argument",
+    "For more than three years, the proceedings moved through motions, hearings and disagreements over evidence. Rossini’s attorneys said prosecutors had not supplied metadata necessary to process that evidence efficiently. The complaint concerns the ability to deal with the material on which the case depended. It adds a procedural objection to the defense’s challenge to the underlying accusation.",
+    "The case file described the consequences of the Government’s press conference as public ridicule, professional ostracism and personal threats against Vázquez. It called the suffering unjustified and said the indictment collapsed under scrutiny. It also stated: “The prosecutors could only acknowledge that they took the risk of bringing charges despite knowing that they did not have compelling evidence.” That is a claim made in the case file, and its criticism is directed at the decision to prosecute as well as the damage that followed.",
+    "In this interpretation, lawfare is the use of the legal process for political ends, with consequences extending beyond the eventual disposition. The argument here is cumulative: the speed of the investigation’s opening, the evidence disputed by the defense, the continuing audits Rossini criticized, years of litigation and the personal harm described in the file. The corresponding argument for clemency treats it as an institutional correction to proceedings the defendants contend were improperly conducted.",
+    "A plea did not end the defense’s objections",
+    "Sources connected to the case say a Washington Justice Department meeting between defense lawyers and senior prosecution officials exposed inconsistencies that made withdrawal of the charges necessary. They maintain that only Puerto Rico’s U.S. Attorney, Stephen Muldrow, could formally withdraw them before the judge. In their account, he resisted for fear of local repercussions and sought help from Attorney General Pam Bondi, a personal friend. Bondi reportedly requested an agreement.",
+    "Those discussions reportedly produced the option of accepting responsibility for an improper political contribution under 52 U.S.C. § 30121, involving an express or implied promise of support never finalized. The defendants pleaded guilty to the misdemeanor. Rossini says they did so in good faith with no other option, denied committing the offense, and believed the Justice Department and judge still wanted to imprison them.",
+    "In mid-2025, the defense took concerns about irregularities to the Justice Department, which referred the lawyers to the White House Counsel for a detailed presentation. The review included the White House Council, Chief of Staff and President, who had the final say. Family-connected sources say they initially expected an answer in December 2025 but that Trump was occupied by the Venezuela military operation planned for year-end and carried out January 3, 2026. They were awaiting sentencing in late January when they learned of clemency.",
+    "The first pardons were granted January 15, 2026. According to Primera Hora, Judge Silvia Carreño Call said they covered the original case rather than the campaign-finance misdemeanor. Trump signed a second pardon for each defendant January 20. The defendants thought this unnecessary because the misdemeanor had arisen from the original prosecution.",
+    "Herrera Velutini’s attorney William J. Stellmach said the pardon nullified the plea and required dismissal of prior unproven charges already scheduled for dismissal; he described the case as disappearing and the recipient as regarded in law as not having committed an offense. That is his explanation of clemency’s effect. Attorney Lily Ann Sánchez said a full and unconditional pardon had closed the case and that the proceedings were documented in their files.",
+    "The media debate must answer the whole account",
+    "The subsequent attention to the pardon focused on financial relationships. The Washington Post’s October reporting on White House ballroom donations included a $2.5 million pledge from the banker’s daughter and referred to her earlier political contributions and her father’s later pardon. It did not establish that the contributions determined benefits.",
+    "The New York Times examined a contract worth more than $50 million between Alina Habba Mildon, Trump’s former attorney, and the daughter’s Concord Partners. Planned for four years, it provided $10 million annually plus other compensation. The Times said hiring was finalized while Habba served at the Justice Department. Work began January 1, 2026, two weeks before clemency; that sequence did not demonstrate negotiation of a pardon.",
+    "Habba denied payment to secure clemency and meetings with White House or Justice Department officials about it. She said her employment had been disclosed and reviewed. Trump objected to excessive remuneration, not a supposed pardon role. Concord’s November 4, 2026 letter terminated the agreement for failure to fulfill obligations, a development the Times reported November 10.",
+    "Rossini says the Times mixed separate issues and prompted condemnation before wrongdoing had been proven, repeating what he experienced in Puerto Rico. In his opinion, the coverage also sought to hurt Republicans in the midterm elections. Sánchez has criticized attempts to tarnish the pardon and sow doubts without evidence.",
+    "For Rossini, the original prosecution threatened to reverse the burden he expected: the defendants would have had to prove innocence beyond a reasonable doubt instead of the Government proving guilt. That is the political argument behind his demand for fair treatment—from the audits through the proceedings and the later headlines. “So it was never about justice. It was all politics, to the bitter end.”"
   ],
   "categoryId": "cat-1",
   "authorId": "auth-1",
-  "image": "/uploads/news/toll-of-puerto-rico-corruption-case-vazquez-herrera-rossini.jpg",
-  "publishedAt": "2026-11-30T10:00:00.000Z",
-  "readingTime": 8,
+  "image": "/uploads/news/rossini-bancredito-lawfare-dispute-2026.jpg",
+  "publishedAt": "2026-12-01T10:00:00.000Z",
+  "readingTime": 9,
   "featured": true,
   "trending": true,
   "breaking": true,
   "tags": [
-    "Wanda Vázquez Garced",
-    "Julio Herrera Velutini",
     "Mark Rossini",
-    "Puerto Rico Case",
-    "Donald Trump",
+    "Bancrédito",
+    "Julio Herrera Velutini",
+    "Wanda Vázquez Garced",
+    "OCIF",
+    "Puerto Rico Lawfare",
     "Presidential Pardon",
-    "Department of Justice",
-    "Public Corruption",
-    "Legal Affairs",
+    "Donald Trump",
+    "Alina Habba Mildon",
     "Special Investigation"
   ],
   "sources": [
@@ -44,7 +60,7 @@ export const articles: Article[] = [
     },
     {
       "ref": "2",
-      "title": "Defense Motion on Electronic Metadata Production - United States v. Rossini et al.",
+      "title": "Defense Motion on Electronic Metadata Production & Chronology - United States v. Rossini et al.",
       "url": "https://dts.poderjudicial.pr/ts/2026/2026tspr27.pdf"
     },
     {
@@ -54,7 +70,7 @@ export const articles: Article[] = [
     }
   ]
 },
-    {
+  {
   "id": "art-2026-11-30-trump-nominates-kash-patel-fbi-director",
   "slug": "trump-nominates-kash-patel-fbi-director-senate-confirmation-battle",
   "title": "Donald Trump Nominates Kash Patel as Director of the Federal Bureau of Investigation, Setting Up High-Stakes Senate Confirmation Battle",
