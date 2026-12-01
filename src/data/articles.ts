@@ -13,10 +13,8 @@ export const articles: Article[] = [
     "The original account quotes the case file on the personal and professional consequences for Vázquez. “The false narrative of personal corruption created by the Government’s press conference subjected Governor Vázquez to public ridicule, professional ostracism and personal threats. It was three years of unjustified suffering caused by an indictment that collapsed when subjected to proper scrutiny,” the case file reads. It also says, “The prosecutors could only acknowledge that they took the risk of bringing charges despite knowing that they did not have compelling evidence.”",
     "Case file",
     "Some analysts cited in the account say that an assessment should consider the original charges and the lack of evidence alongside the speed with which the case began, the pattern the proceedings appeared to reveal, the length of the litigation and the harm it caused.",
-    "The defendants pleaded guilty to a campaign-finance misdemeanor, and President Donald Trump granted them pardons in January 2026. The original corruption charges had gone unproven in the article’s account, which frames the pardons as an institutional correction on the understanding that the proceedings had been improperly conducted.",
     "Presidential decision",
-    "Internal editorial note",
-    "Uses the indictment background, the metadata complaint, the two quoted passages attributed to the case file and the author’s account of the pardons. The metadata complaint remains the defense’s contention, the source identifies the quoted passages only as coming from the case file, and the institutional correction framing remains the author’s. The duration and consequences of the proceedings drive the article"
+    "The defendants pleaded guilty to a campaign-finance misdemeanor, and President Donald Trump granted them pardons in January 2026. The original corruption charges had gone unproven in the article’s account, which frames the pardons as an institutional correction on the understanding that the proceedings had been improperly conducted."
   ],
   "categoryId": "cat-1",
   "authorId": "auth-1",
