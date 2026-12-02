@@ -71,6 +71,285 @@ export const articles: Article[] = [
   ]
 },
   {
+  "id": "art-2026-12-01-biden-issues-full-unconditional-pardon-hunter-biden",
+  "slug": "biden-issues-full-unconditional-pardon-hunter-biden-gun-tax-cases",
+  "title": "President Joe Biden Issues Full and Unconditional Pardon for Son Hunter Biden, Halting Federal Gun and Tax Sentencings",
+  "excerpt": "In a sweeping reversal of his prior pledges, President Joe Biden grants broad executive clemency to his son Hunter Biden covering an eleven-year span from 2014 through December 2024.",
+  "content": [
+    "WASHINGTON — President Joe Biden announced on Sunday evening that he has signed a full and unconditional presidential pardon for his son, Hunter Biden, halting upcoming federal sentencing proceedings in two separate criminal prosecutions and abruptly reversing months of emphatic assurances that he would not use executive clemency powers on behalf of his family. The sweeping grant of clemency, formally issued through the White House and the Department of Justice Office of the Pardon Attorney, shields the younger Biden from any federal criminal liability for offenses he committed or may have committed between January 1, 2014, and December 1, 2024.",
+    "The broad eleven-year clemency window encompasses both of Hunter Biden's high-profile federal cases prosecuted by Special Counsel David Weiss. In June, a federal jury in Wilmington, Delaware, convicted Hunter Biden on three felony firearm counts stemming from his 2018 purchase of a revolver while struggling with substance abuse. Subsequently, in September, he entered an open guilty plea in Los Angeles federal court to nine felony and misdemeanor tax charges related to approximately $1.4 million in unpaid federal income taxes between 2016 and 2019. Sentencings in both jurisdictions had been scheduled for mid-December, weeks before Biden leaves office.",
+    "In an extensive written statement released by the White House, President Biden defended the controversial decision by contending that partisan political pressures had corrupted the prosecutorial process. The president argued that his son had been selectively and disproportionately targeted by federal investigators solely because of his family name, asserting that a previously negotiated plea agreement had unraveled under extraordinary congressional scrutiny. 'No reasonable person who looks at the facts of Hunter's cases can reach any other conclusion than Hunter was singled out only because he is my son — and that is wrong,' Biden stated, adding that he hoped Americans would understand why a father and president had reached such a decision.",
+    "The announcement triggered immediate political shockwaves across Washington, drawing fierce criticism from Republicans as well as pointed rebukes from several prominent Democratic lawmakers who expressed concern over the institutional precedent. Incoming President-elect Donald Trump condemned the clemency grant as a glaring abuse of justice, while Republican congressional committee chairs pledged to examine the scope of the eleven-year pardon period, which reaches back to the period when Hunter Biden served on the board of Ukrainian energy firm Burisma Holdings.",
+    "Several Democratic governors and senators, including Colorado Governor Jared Polis and Senator Michael Bennet, voiced disappointment that the president had broken repeated public commitments made both before and after withdrawing from the 2024 presidential race. Constitutional law scholars noted that while Article II of the U.S. Constitution grants the president virtually plenary authority to issue pardons for federal offenses, the breadth and timing of Biden's decree will remain a defining controversy of his final weeks in the Oval Office."
+  ],
+  "categoryId": "cat-1",
+  "authorId": "auth-1",
+  "image": "/uploads/news/biden-pardons-hunter-biden-clemency-2026.jpg",
+  "publishedAt": "2026-12-01T22:00:00.000Z",
+  "readingTime": 7,
+  "featured": false,
+  "trending": true,
+  "tags": [
+    "Joe Biden",
+    "Hunter Biden",
+    "Presidential Pardon",
+    "Executive Clemency",
+    "Department of Justice",
+    "David Weiss",
+    "White House",
+    "Politics",
+    "US Politics"
+  ]
+},
+  {
+  "id": "art-2026-12-02-intel-ceo-pat-gelsinger-retires-amid-foundry-restructuring",
+  "slug": "intel-ceo-pat-gelsinger-retires-amid-foundry-restructuring-interim-co-ceos",
+  "title": "Intel CEO Pat Gelsinger Retires Abruptly as Chipmaker Appoints Interim Co-CEOs Amid Historic Foundry Restructuring",
+  "excerpt": "Semiconductor giant Intel announces the sudden retirement of Chief Executive Pat Gelsinger after nearly four years of ambitious turnaround efforts, naming David Zinsner and Michelle Johnston Holthaus as interim leaders.",
+  "content": [
+    "SANTA CLARA, Calif. — Intel Corporation announced on Monday morning that Chief Executive Officer Pat Gelsinger has retired from the semiconductor pioneer and stepped down from its board of directors effective December 1, concluding a nearly four-year tenure defined by massive capital spending and an uphill struggle to restore American chipmaking supremacy. The abrupt leadership shakeup comes at a critical juncture for the Silicon Valley icon, which has grappled with steep market-share losses to rivals Nvidia and AMD in artificial intelligence accelerators while burning billions of dollars to construct domestic fabrication plants.",
+    "To manage the transition while a board search committee evaluates permanent external and internal candidates, Intel appointed Chief Financial Officer David Zinsner and veteran product executive Michelle Johnston Holthaus as interim co-chief executive officers. Holthaus was simultaneously elevated to the newly created role of Chief Executive Officer of Intel Products, consolidating oversight of client computing, data center, and network divisions. Independent board chair Frank Yeary assumed the position of interim executive chair during the leadership transition.",
+    "Gelsinger, an Intel engineering veteran who originally joined the company at age 18 and returned as CEO in February 2021, had staked Intel's future on an audacious 'IDM 2.0' turnaround strategy. His blueprint aimed to transform Intel into a premier contract foundry manufacturing advanced processors for external technology firms, competing directly with Taiwan Semiconductor Manufacturing Company (TSMC). To finance the multi-decade expansion across Arizona, Ohio, Oregon, and Germany, Gelsinger spearheaded intense Washington lobbying that helped secure nearly $7.86 billion in direct federal grants under the CHIPS and Science Act.",
+    "Despite those historic federal subsidies, investor patience eroded sharply throughout the year as Intel posted widening operating losses in its foundry unit, suspended its longstanding quarterly dividend, and initiated a painful 15% workforce reduction affecting more than 15,000 employees. Semiconductor market analysts noted that Intel missed the explosive wave of generative AI data-center spending dominated by Nvidia's GPU ecosystems, leaving its market capitalization hovering near multi-decade lows and fueling persistent Wall Street speculation regarding a potential structural breakup of its design and manufacturing divisions.",
+    "In an official statement, board chair Frank Yeary thanked Gelsinger for decades of dedicated service while signaling that the board's overriding priority remains restoring product competitiveness, tightening capital discipline, and regaining customer confidence in Intel's forthcoming 18A manufacturing process node. Shares of Intel fluctuated sharply in Monday trading as institutional investors weighed whether new executive leadership will accelerate the separation of Intel Foundry into an independent subsidiary."
+  ],
+  "categoryId": "cat-2",
+  "authorId": "auth-1",
+  "image": "/uploads/news/intel-ceo-pat-gelsinger-retires-2026.jpg",
+  "publishedAt": "2026-12-02T11:00:00.000Z",
+  "readingTime": 7,
+  "featured": false,
+  "trending": true,
+  "tags": [
+    "Intel",
+    "Pat Gelsinger",
+    "Semiconductors",
+    "CHIPS Act",
+    "AI Chips",
+    "Silicon Valley",
+    "Technology",
+    "TSMC",
+    "Nvidia"
+  ]
+},
+  {
+  "id": "art-2026-12-01-stellantis-ceo-carlos-tavares-resigns-north-america-slump",
+  "slug": "stellantis-ceo-carlos-tavares-resigns-amid-north-american-sales-slump",
+  "title": "Stellantis CEO Carlos Tavares Resigns Immediately Amid Slumping North American Sales and Mounting Inventory Pressures",
+  "excerpt": "The parent company of Jeep, Ram, Dodge, and Chrysler accepts the immediate resignation of Chief Executive Carlos Tavares following boardroom friction over turnaround strategies and falling U.S. dealer volumes.",
+  "content": [
+    "AUBURN HILLS, Mich. — Global automotive conglomerate Stellantis N.V. announced late Sunday that its Board of Directors has accepted the immediate resignation of Chief Executive Officer Carlos Tavares, ending a tumultuous period marked by plunging North American vehicle deliveries, swollen dealership lots, and intensifying friction with U.S. auto workers and retail franchise partners. The abrupt departure arrives more than a year ahead of Tavares's previously scheduled 2026 retirement, underscoring the urgency confronting the maker of Jeep, Ram, Chrysler, Dodge, and Peugeot.",
+    "In a terse corporate disclosure, Stellantis Senior Independent Director Henri de Castries acknowledged that 'different views' had emerged between the boardroom and the veteran Portuguese executive over the company's strategic direction, prompting the decision to accelerate a leadership transition. To steer daily operations while a special board committee conducts a formal search for a permanent successor—expected to conclude in the first half of 2025—Stellantis established an Interim Executive Committee chaired by Chairman John Elkann, the scion of Fiat's founding Agnelli family.",
+    "Formed in 2021 through the blockbuster $52 billion cross-border merger of Fiat Chrysler Automobiles and France's PSA Group, Stellantis initially delivered industry-leading operating profit margins under Tavares's relentless cost-cutting discipline. However, aggressive vehicle price increases across the United States over the past two years alienated traditional middle-class buyers of Jeep SUVs and Ram pickup trucks, causing Stellantis's U.S. market share to slide dramatically while unsold inventory piled up on dealer lots nationwide.",
+    "Earlier this autumn, Stellantis shocked European and Wall Street investors by issuing a steep profit warning, slashing its full-year operating margin forecast and projecting up to $10 billion in negative industrial free cash flow as it moved to clear excess American inventory through hefty customer incentives and production cuts at assembly plants in Michigan, Ohio, and Illinois. Those plant slowdowns sparked fierce clashes with the United Auto Workers (UAW), whose leadership accused Tavares of mismanaging iconic American brands and failing to honor domestic investment commitments.",
+    "Automotive industry analysts welcomed the board's decisive action, noting that restoring harmonious relationships with U.S. franchise dealers, parts suppliers, and unionized assembly workers will be essential for any incoming chief executive. Stellantis shares slid in Monday morning trading across Milan and New York as investors awaited clarity on whether Elkann's interim team will pursue deeper price resets or rethink electric-vehicle rollout timelines across North America."
+  ],
+  "categoryId": "cat-3",
+  "authorId": "auth-1",
+  "image": "/uploads/news/stellantis-ceo-carlos-tavares-resigns-2026.jpg",
+  "publishedAt": "2026-12-01T20:30:00.000Z",
+  "readingTime": 7,
+  "featured": false,
+  "trending": true,
+  "tags": [
+    "Stellantis",
+    "Carlos Tavares",
+    "Automotive Industry",
+    "Jeep",
+    "Ram Trucks",
+    "John Elkann",
+    "UAW",
+    "Business",
+    "Detroit"
+  ]
+},
+  {
+  "id": "art-2026-12-02-south-korea-yoon-declares-martial-law-parliament-blocks-decree",
+  "slug": "south-korea-president-yoon-declares-martial-law-parliament-votes-to-lift",
+  "title": "South Korean President Yoon Suk Yeol Declares Emergency Martial Law Before Parliament Votes Unanimously to Block Decree",
+  "excerpt": "In a stunning late-night constitutional crisis in Seoul, lawmakers scale barricades inside the National Assembly to overturn President Yoon's surprise military decree within hours.",
+  "content": [
+    "SEOUL, South Korea — South Korea plunged into its gravest constitutional crisis in more than four decades on Tuesday night when President Yoon Suk Yeol appeared in an unannounced televised address to declare emergency martial law, accusing the opposition-controlled National Assembly of paralyzing state governance through 'anti-state activities.' Within minutes of the extraordinary declaration, heavily armed special forces troops and police units converged on the parliamentary complex in central Seoul, sealing gates and deploying military helicopters over the capital.",
+    "Yet in a dramatic display of democratic resilience captured live on global broadcasts, hundreds of South Korean lawmakers rushed to the National Assembly, climbing perimeter walls and navigating physical confrontations with security forces alongside crowds of furious protesters gathered outside. Shortly after 1:00 a.m. local time, 190 lawmakers inside the main plenary chamber—including members of Yoon's own ruling People Power Party—voted unanimously (190-0) to adopt a binding parliamentary resolution demanding the immediate lifting of martial law under Article 77 of the South Korean Constitution.",
+    "Under South Korean constitutional law, the president is legally obligated to rescind a martial law decree without delay once a majority of the 300-seat legislature votes to nullify it. Confronted by unanimous legislative defiance, urgent calls from Washington emphasizing democratic norms, and massive public demonstrations ringing the parliament grounds, President Yoon convened an emergency cabinet meeting before dawn and formally announced that military forces would withdraw and the martial law order would be lifted.",
+    "The brief but explosive crisis sent immediate shockwaves across global financial markets and Asian diplomatic capitals. The South Korean won tumbled sharply against the U.S. dollar before staging a partial recovery, while Samsung Electronics, Hyundai Motor, and major KOSPI equities experienced intense volatility. In Washington, White House National Security Council officials stated that the Biden administration had not been notified in advance of the decree and was closely monitoring developments with a staunch commitment to the U.S.-South Korea alliance and democratic rule of law.",
+    "Opposition leader Lee Jae-myung and senior Democratic Party lawmakers immediately moved to file formal impeachment articles against Yoon, labeling the short-lived military decree an unconstitutional insurrection against South Korea's hard-won democratic institutions. With labor unions threatening nationwide general strikes and ruling-party leaders fracturing over Yoon's political survival, Asia's fourth-largest economy faces weeks of profound political upheaval."
+  ],
+  "categoryId": "cat-4",
+  "authorId": "auth-1",
+  "image": "/uploads/news/south-korea-yoon-martial-law-crisis-2026.jpg",
+  "publishedAt": "2026-12-02T15:30:00.000Z",
+  "readingTime": 7,
+  "featured": false,
+  "trending": true,
+  "tags": [
+    "South Korea",
+    "Yoon Suk Yeol",
+    "Martial Law",
+    "Seoul",
+    "National Assembly",
+    "Indo-Pacific",
+    "World News",
+    "Democracy",
+    "Global Markets"
+  ]
+},
+  {
+  "id": "art-2026-12-02-kendrick-lamar-surprise-album-gnx-debuts-no-1-billboard-200",
+  "slug": "kendrick-lamar-surprise-album-gnx-debuts-no-1-billboard-200",
+  "title": "Kendrick Lamar's Surprise Album 'GNX' Debuts at No. 1 on Billboard 200 with 319,000 Units and 379 Million Streams",
+  "excerpt": "Released without advance promotion, the Compton rapper's sixth studio LP delivers his fifth consecutive chart-topping debut while dominating streaming platforms nationwide.",
+  "content": [
+    "LOS ANGELES — Kendrick Lamar has once again asserted his commanding dominance over contemporary American music, as his surprise sixth studio album 'GNX' debuted at No. 1 on the Billboard 200 albums chart on Monday. Released digitally with virtually zero advance marketing or traditional single rollouts on November 22, the 12-track West Coast celebration racked up an impressive 319,000 equivalent album units in the United States during its opening tracking week, according to Luminate data published by Billboard.",
+    "The monumental debut marks Lamar's fifth consecutive studio album to open atop the all-genre Billboard 200, extending a streak stretching back to his 2015 landmark 'To Pimp a Butterfly,' 'Untitled Unmastered,' 'DAMN.,' and 2022's 'Mr. Morale & the Big Steppers.' Even more notably, 'GNX' achieved its massive commercial haul almost exclusively on the strength of digital streaming: the project generated 379.72 million on-demand official audio and video streams in seven days, registering the third-largest streaming week for any album released in 2024.",
+    "Named after the iconic 1987 Buick Grand National Experimental muscle car—a vehicle deeply woven into Southern California car culture and Lamar's own personal milestones—'GNX' showcases a fierce, stripped-down homage to West Coast hip-hop traditions. Collaborating heavily with producers Mustard, Sounwave, and Jack Antonoff, Lamar weaves hard-hitting G-funk basslines and classic sample interpolations alongside guest appearances from SZA, Roddy Ricch, and a roster of emerging Los Angeles underground lyricists including AzChike, Hitta J3, and Left Gunplay.",
+    "Music industry analysts noted that the triumphant chart performance of 'GNX' caps off one of the most extraordinary calendar years of Lamar's career. Following his widely acclaimed victory in a high-profile lyrical rivalry earlier this spring—highlighted by the chart-topping smash 'Not Like Us'—Lamar was selected as the headliner for the upcoming Super Bowl LIX Halftime Show in New Orleans in February. Because physical vinyl and compact disc editions of 'GNX' have not yet shipped to retail storefronts, chart forecasters expect the album to enjoy unusually durable multi-week staying power across the winter holidays.",
+    "Across the Billboard Hot 100 songs tally, tracks from 'GNX' simultaneously flooded the upper tier of the charts, led by the SZA collaboration 'Luther' and the brash opener 'Wacced Out Murals.' Critics praised the album's tight 44-minute runtime and razor-sharp focus, calling it a defining cultural statement that bridges Compton street heritage with mainstream commercial hegemony."
+  ],
+  "categoryId": "cat-5",
+  "authorId": "auth-1",
+  "image": "/uploads/news/kendrick-lamar-gnx-billboard-200-2026.jpg",
+  "publishedAt": "2026-12-02T13:00:00.000Z",
+  "readingTime": 6,
+  "featured": false,
+  "trending": true,
+  "tags": [
+    "Kendrick Lamar",
+    "GNX",
+    "Billboard 200",
+    "Hip Hop",
+    "SZA",
+    "Music News",
+    "Culture",
+    "Super Bowl LIX",
+    "Streaming Records"
+  ]
+},
+  {
+  "id": "art-2026-12-02-esa-isro-prepare-proba-3-formation-flying-solar-eclipse-mission",
+  "slug": "esa-isro-prepare-proba-3-formation-flying-solar-eclipse-mission",
+  "title": "European Space Agency and ISRO Prepare Historic Proba-3 Twin-Satellite Mission to Create Artificial Solar Eclipses in Orbit",
+  "excerpt": "Scientists finalize final pre-launch checks for the world's first millimeter-precision formation-flying spacecraft duo designed to unlock mysteries of the Sun's scorching outer corona.",
+  "content": [
+    "SRIHARIKOTA, India — Mission engineers from the European Space Agency (ESA) and the Indian Space Research Organisation (ISRO) completed final pre-launch integration and fuel checks this week for Proba-3, an unprecedented dual-spacecraft technology demonstration poised to execute the world's first millimeter-precision autonomous formation flight in deep Earth orbit. Scheduled to lift off aboard an Indian Polar Satellite Launch Vehicle (PSLV-XL) rocket, the twin satellites are engineered to work in tandem as a single virtual space telescope spanning 150 meters across the vacuum of space.",
+    "Proba-3 consists of two independent spacecraft—named the Occulter and the Coronagraph—designed to fly in exact alignment along a highly elliptical orbit reaching more than 60,000 kilometers from Earth. Once positioned in deep space, the Occulter spacecraft will station itself precisely 150 meters directly in front of the Coronagraph relative to the Sun, casting a stable, razor-sharp shadow across the second satellite's optical aperture. By blocking the blinding solar disk with an accuracy down to a single millimeter, Proba-3 will generate sustained, on-demand artificial total solar eclipses lasting up to six hours per orbit.",
+    "For solar physicists, the technological breakthrough solves a fundamental limitation of terrestrial astronomy. Natural total solar eclipses visible from Earth last only a few fleeting minutes every couple of years and are frequently obscured by atmospheric distortion or cloud cover. Meanwhile, traditional single-spacecraft coronagraphs suffer from internal light diffraction that obscures the innermost region of the Sun's atmosphere, leaving a critical observational blind spot right above the solar surface.",
+    "By bridging that blind spot, Proba-3 will enable astrophysicists to continuously observe the elusive inner solar corona—the region where temperatures mysteriously soar to millions of degrees Celsius, far hotter than the Sun's visible surface below, and where powerful coronal mass ejections (CMEs) erupt outward into the solar system. Better forecasting of those geomagnetic solar storms is vital for safeguarding U.S. electrical power grids, GPS navigation constellations, aviation communications, and astronauts aboard orbital stations.",
+    "Spaceflight directors emphasized that Proba-3's autonomous laser-metrology and cold-gas micro-thruster navigation suite will also pioneer next-generation orbital assembly and distributed-aperture telescopes capable of imaging distant Earth-like exoplanets. If the precision formation-flying demonstration succeeds, it will inaugurate an entirely new era of modular space observatories."
+  ],
+  "categoryId": "cat-6",
+  "authorId": "auth-1",
+  "image": "/uploads/news/esa-isro-proba-3-solar-corona-eclipse-2026.jpg",
+  "publishedAt": "2026-12-02T09:30:00.000Z",
+  "readingTime": 7,
+  "featured": false,
+  "trending": true,
+  "tags": [
+    "Proba-3",
+    "European Space Agency",
+    "ISRO",
+    "Solar Corona",
+    "Solar Eclipse",
+    "Space Exploration",
+    "Science",
+    "Astrophysics",
+    "Space Weather"
+  ]
+},
+  {
+  "id": "art-2026-12-01-josh-allen-bills-rout-49ers-snow-game-clinch-afc-east",
+  "slug": "josh-allen-bills-rout-49ers-orchard-park-snow-game-afc-east",
+  "title": "Josh Allen Shines in Orchard Park Snowstorm as Buffalo Bills Rout San Francisco 49ers 35-10 to Clinch AFC East Crown",
+  "excerpt": "Braving over two feet of lake-effect snow at Highmark Stadium, Buffalo quarterback Josh Allen becomes the rare NFL player to pass, rush, and catch a touchdown in a single dominant prime-time victory.",
+  "content": [
+    "ORCHARD PARK, N.Y. — Against a cinematic backdrop of swirling lake-effect snow and freezing gusts at Highmark Stadium on Sunday night, Buffalo Bills quarterback Josh Allen delivered a virtuoso MVP-caliber performance, propelling Buffalo to a commanding 35-10 victory over the injury-depleted San Francisco 49ers. The dominant prime-time triumph improved the Bills to 10-2 on the season and officially clinched Buffalo's fifth consecutive AFC East division championship with five weeks still remaining on the regular-season calendar.",
+    "With stadium crews having worked relentlessly for 48 hours to clear more than two feet of snow from the seating bowls and sideline aprons prior to kickoff, snowflakes continued blanketing the turf throughout all four quarters, turning footing into a relentless test of balance and physical willpower. Allen embraced the winter elements effortlessly, finishing with 148 passing yards, two passing touchdowns, 18 rushing yards, and one of the most memorable highlight plays of the 2024 NFL season.",
+    "Late in the third quarter, facing third-and-goal from the 7-yard line, Allen fired a quick lateral pass toward wide receiver Amari Cooper near the left sideline. Wrapped up by San Francisco defenders, Cooper improvised a backward pitch directly back to a trailing Allen, who gathered the snowy football and dove across the front pylon into the end zone. Credited officially with both a passing touchdown and a receiving touchdown on the same play—before adding an 8-yard rushing score minutes later—Allen became the first quarterback in NFL history to record a passing, rushing, and receiving touchdown in a single game.",
+    "Running back James Cook complemented Allen's heroics with 107 rushing yards on 14 carries, highlighted by an electric 65-yard sprint down the snow-dusted sideline in the second quarter that broke the game wide open. Defensively, Buffalo suffocated San Francisco's ground-dependent attack, forcing three costly fumbles in the slick conditions and holding 49ers quarterback Brock Purdy to just 94 passing yards as the defending NFC champions fell to 5-7.",
+    "Adding insult to San Francisco's difficult evening, star running back Christian McCaffrey exited in the first half with a knee injury after slipping on the snow-covered turf, compounding a season marred by injuries for head coach Kyle Shanahan's roster. Meanwhile, in Western New York, the surging Bills firmly established themselves as the premier challenger to Kansas City for the AFC's coveted No. 1 playoff seed."
+  ],
+  "categoryId": "cat-7",
+  "authorId": "auth-1",
+  "image": "/uploads/news/bills-49ers-snow-game-josh-allen-2026.jpg",
+  "publishedAt": "2026-12-01T23:30:00.000Z",
+  "readingTime": 6,
+  "featured": false,
+  "trending": true,
+  "tags": [
+    "Josh Allen",
+    "Buffalo Bills",
+    "San Francisco 49ers",
+    "NFL",
+    "Snow Game",
+    "AFC East",
+    "Sports",
+    "Highmark Stadium",
+    "Sunday Night Football"
+  ]
+},
+  {
+  "id": "art-2026-12-02-cdc-reports-rising-winter-influenza-rsv-hospitalizations-us",
+  "slug": "cdc-reports-rising-winter-influenza-rsv-hospitalizations-post-thanksgiving",
+  "title": "CDC Reports Rising Winter Influenza and RSV Hospitalizations Across U.S. Following Record Thanksgiving Holiday Travel",
+  "excerpt": "Federal epidemiologists track accelerating seasonal respiratory virus transmission across multiple southern and midwestern states, urging timely immunizations ahead of December indoor gatherings.",
+  "content": [
+    "ATLANTA — The Centers for Disease Control and Prevention (CDC) reported in its latest national respiratory illness surveillance update on Monday that emergency department visits and hospital admissions driven by seasonal influenza and respiratory syncytial virus (RSV) are climbing steadily across the United States following record Thanksgiving holiday travel. Health officials cautioned that dense airport crowds, interstate bus transit, and multi-generational indoor family gatherings over the past week have accelerated viral transmission across nearly two dozen states.",
+    "According to CDC clinical laboratory telemetry and the National Healthcare Safety Network, outpatient healthcare visits for influenza-like illness (ILI) have crossed the national baseline threshold, with particularly sharp week-over-week spikes observed across the Southeast, Gulf Coast, and portions of the Midwest. Pediatric hospitals in Texas, Louisiana, Georgia, and Tennessee reported rising admissions among infants and toddlers experiencing acute RSV bronchiolitis, prompting regional medical centers to activate seasonal surge-staffing protocols ahead of the mid-December holidays.",
+    "Public health analysts noted that while COVID-19 wastewater viral concentrations and hospitalizations remain noticeably lower than during equivalent weeks last winter, infectious disease specialists expect a secondary wave of SARS-CoV-2 infections driven by emerging Omicron subvariants to intersect with peak flu and RSV circulation later this month. Together, the simultaneous spread of the three major winter respiratory pathogens places significant strain on urgent care clinics and primary-care physician networks nationwide.",
+    "In response to the accelerating upward trajectory, CDC Director Dr. Mandy Cohen and state public health commissioners renewed urgent appeals for Americans—particularly adults aged 65 and older, pregnant women, and individuals with chronic cardiopulmonary conditions—to receive updated seasonal influenza, COVID-19, and RSV immunizations without delay. Federal pharmacy tracking data shows adult vaccination uptake this autumn continues to lag behind pre-pandemic benchmarks, leaving millions of vulnerable seniors without optimal immunological protection heading into the coldest weeks of the year.",
+    "Medical practitioners emphasized that rapid diagnostic testing and early initiation of prescription antiviral therapies—such as oseltamivir (Tamiflu) for influenza and Paxlovid for COVID-19—remain highly effective at preventing severe respiratory complications and hospitalizations when administered within the first 48 hours of symptom onset."
+  ],
+  "categoryId": "cat-8",
+  "authorId": "auth-1",
+  "image": "/uploads/news/cdc-winter-respiratory-flu-rsv-surge-2026.jpg",
+  "publishedAt": "2026-12-02T12:00:00.000Z",
+  "readingTime": 6,
+  "featured": false,
+  "trending": true,
+  "tags": [
+    "CDC",
+    "Influenza",
+    "RSV",
+    "Winter Health",
+    "Public Health",
+    "Vaccines",
+    "Respiratory Illness",
+    "Health",
+    "US Hospitals"
+  ]
+},
+  {
+  "id": "art-2026-12-02-trump-names-warren-stephens-uk-kushner-france-boulos-mideast",
+  "slug": "trump-names-warren-stephens-uk-charles-kushner-france-massad-boulos-mideast",
+  "title": "President-Elect Donald Trump Taps Warren Stephens for UK Envoy, Charles Kushner for France, and Massad Boulos on Middle East Affairs",
+  "excerpt": "The incoming administration accelerates its foreign policy and diplomatic rollout, selecting veteran investment banker Warren Stephens for London alongside family-connected advisers for Paris and Middle East diplomacy.",
+  "content": [
+    "PALM BEACH, Fla. — President-elect Donald Trump accelerated the staffing of his incoming diplomatic and national security apparatus over the past 48 hours, announcing a trio of high-profile ambassadorial and senior advisory appointments tasked with managing Washington's most consequential transatlantic and Middle Eastern relationships. On Monday, Trump declared his intention to nominate billionaire Arkansas investment banker Warren Stephens to serve as United States Ambassador to the United Kingdom, placing a longtime Republican donor and financial executive at the prestigious Court of St. James's.",
+    "Founder and Chief Executive Officer of Little Rock-based financial services firm Stephens Inc., Warren Stephens has advised major corporate boards across American industry for decades and is widely regarded in Washington policy circles as a steady, traditionalist voice on international trade and capital markets. In his announcement, Trump praised Stephens as 'one of the most successful businessmen in the Country' who will strengthen the historic economic and defense partnership between Washington and London at a moment of heightened European security uncertainty.",
+    "The Stephens nomination followed closely on the heels of two weekend announcements highlighting Trump's reliance on close personal and family-connected confidants for sensitive foreign portfolios. On Sunday, Trump named Lebanese-American business executive Massad Boulos—the father-in-law of his daughter Tiffany Trump—to serve as Senior Adviser to the President on Arab and Middle Eastern Affairs. Boulos, who played an instrumental role in campaigning among Arab American voters in battleground Michigan during the 2024 election, will advise the White House alongside special envoy Steve Witkoff as the incoming administration navigates fragile ceasefires in Lebanon and Gaza.",
+    "Simultaneously, Trump announced the nomination of real estate developer and philanthropist Charles Kushner—the father of senior first-term adviser Jared Kushner—to serve as U.S. Ambassador to France. Charles Kushner, who previously pleaded guilty in 2004 to tax evasion and witness tampering charges before receiving a full presidential pardon from Trump in December 2020, brings decades of commercial real estate experience and deep philanthropic ties to one of America's oldest European allies.",
+    "All ambassadorial nominees, including Stephens and Kushner, will require Senate confirmation once the incoming 119th Congress convenes in January, whereas Boulos's White House senior advisory post does not require legislative approval. Foreign policy analysts noted that the rapid sequence of appointments signals Trump's determination to establish immediate executive control over American diplomacy in London, Paris, and the Levant from day one of his second term."
+  ],
+  "categoryId": "cat-9",
+  "authorId": "auth-1",
+  "image": "/uploads/news/trump-warren-stephens-ambassador-uk-2026.jpg",
+  "publishedAt": "2026-12-02T14:30:00.000Z",
+  "readingTime": 7,
+  "featured": false,
+  "trending": true,
+  "tags": [
+    "Donald Trump",
+    "Warren Stephens",
+    "Charles Kushner",
+    "Massad Boulos",
+    "US Ambassadors",
+    "Foreign Policy",
+    "US News",
+    "Transition",
+    "Diplomacy"
+  ]
+},
+  {
   "id": "art-2026-11-30-trump-nominates-kash-patel-fbi-director",
   "slug": "trump-nominates-kash-patel-fbi-director-senate-confirmation-battle",
   "title": "Donald Trump Nominates Kash Patel as Director of the Federal Bureau of Investigation, Setting Up High-Stakes Senate Confirmation Battle",
