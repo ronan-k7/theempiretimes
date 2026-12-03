@@ -71,6 +71,285 @@ export const articles: Article[] = [
   ]
 },
   {
+  "id": "art-2026-12-03-pete-hegseth-capitol-hill-senate-meetings-confirmation",
+  "slug": "pete-hegseth-capitol-hill-senate-meetings-defense-secretary-confirmation",
+  "title": "Defense Secretary Nominee Pete Hegseth Holds High-Stakes Capitol Hill Meetings with Senate Republicans Ahead of Confirmation Hearings",
+  "excerpt": "President-elect Donald Trump's Pentagon pick intensifies closed-door outreach to key GOP senators in Washington to shore up support ahead of January Senate Armed Services confirmation hearings.",
+  "content": [
+    "WASHINGTON — Secretary of Defense nominee Pete Hegseth spent Tuesday navigating a series of intense, closed-door meetings across Capitol Hill as he worked to shore up support among Senate Republicans ahead of his upcoming January confirmation hearings. Accompanied by transition advisers and senior legislative liaisons, the former Army National Guard officer and television commentator met individually with members of the Senate Armed Services Committee and wavering moderate lawmakers facing pointed questions over his management background and past public statements.",
+    "The high-stakes Washington blitz underscores the narrow arithmetic confronting President-elect Donald Trump's incoming administration in the 119th Congress. Although Republicans secured a 53-seat majority in November, Hegseth can afford to lose no more than three GOP votes on the Senate floor assuming unified Democratic opposition. Over the past week, media reports detailing Hegseth's prior tenure leading veterans' advocacy groups and renewed scrutiny of personal allegations—which Hegseth and his legal counsel have vehemently denied—elevated the strategic importance of direct face-to-face assurances with undecided senators.",
+    "Emerging from a Tuesday morning session with Senate Armed Services ranking member Roger Wicker, Hegseth struck a resolute and confident tone with waiting reporters, emphasizing that he has no intention of withdrawing from consideration and remains fully committed to advancing Trump's 'peace through strength' defense agenda. Wicker described the discussion as constructive and substantive, noting that lawmakers will rely heavily on standard FBI background checks and formal committee testimony in January before rendering final judgment.",
+    "During his Capitol Hill rounds, Hegseth outlined a sweeping reform vision for the Pentagon centered on accelerating weapons procurement, eliminating what he characterizes as ideological distractions within military ranks, restoring combat readiness standards, and auditing massive defense contractor expenditures. Supporters, including conservative senators Tommy Tuberville and Markwayne Mullin, praised Hegseth as an outsider who understands the realities faced by rank-and-file service members on deployments in Iraq and Afghanistan rather than entrenched defense-industry lobbyists.",
+    "Meanwhile, Senate Democrats on the Armed Services panel, led by Chairman Jack Reed, signaled they intend to conduct an exhaustive vetting process examining Hegseth's executive qualifications to oversee a nearly $900 billion annual defense budget and 2.8 million military and civilian personnel. As transition leaders closely monitor the confirmation landscape, Hegseth's Capitol Hill meetings are set to continue throughout the week as both sides prepare for one of the most closely watched cabinet confirmation battles of the incoming administration."
+  ],
+  "categoryId": "cat-1",
+  "authorId": "auth-1",
+  "image": "/uploads/news/pete-hegseth-senate-meetings-confirmation-2026.jpg",
+  "publishedAt": "2026-12-03T11:30:00.000Z",
+  "readingTime": 7,
+  "featured": false,
+  "trending": true,
+  "tags": [
+    "Pete Hegseth",
+    "Department of Defense",
+    "Senate Confirmation",
+    "Capitol Hill",
+    "Donald Trump",
+    "Roger Wicker",
+    "Pentagon",
+    "Politics",
+    "US Politics"
+  ]
+},
+  {
+  "id": "art-2026-12-03-amazon-unveils-nova-ai-models-trainium2-ultraservers",
+  "slug": "amazon-unveils-nova-ai-foundation-models-trainium2-ultraservers-aws-reinvent",
+  "title": "Amazon Unveils Next-Generation Nova AI Foundation Models and Trainium2 UltraServers at AWS re:Invent",
+  "excerpt": "At its annual cloud conference in Las Vegas, Amazon Web Services launches proprietary multimodal Nova models inside Amazon Bedrock alongside massive 64-chip Trainium2 UltraServer clusters.",
+  "content": [
+    "LAS VEGAS — Amazon Web Services (AWS) delivered its most ambitious artificial intelligence product rollout to date on Tuesday at its annual re:Invent conference, unveiling a proprietary family of frontier foundation models dubbed 'Amazon Nova' alongside massive new cloud-computing clusters powered by custom-designed Trainium2 silicon. Addressing tens of thousands of enterprise software engineers and cloud architects, AWS Chief Executive Officer Matt Garman positioned the dual hardware-and-software announcements as a decisive play to lower generative AI inference costs while reducing enterprise dependence on external chipmakers.",
+    "Hosted exclusively within the Amazon Bedrock managed platform, the inaugural Amazon Nova lineup spans four multimodal and text-focused architectures alongside dedicated creative generation tools. Amazon Nova Micro delivers ultra-low-latency text processing for high-volume customer service and summarization workflows, while Nova Lite and Nova Pro provide multimodal reasoning across text, high-resolution images, and video streams at up to 75% lower cost than competing frontier models. Complementing the reasoning suite, AWS introduced Nova Canvas for studio-grade image synthesis and Nova Reel for commercial video generation.",
+    "On the hardware front, AWS announced the general availability of Amazon EC2 Trn2 instances built on its second-generation Trainium2 artificial intelligence accelerators. Each Trn2 instance packs 16 custom Trainium2 chips interconnected through ultra-high-bandwidth NeuronLink fabric. Going a step further, Amazon unveiled 'Trn2 UltraServers,' linking four Trn2 nodes together into a single unified compute fabric of 64 Trainium2 chips capable of training trillion-parameter large language models at unprecedented efficiency—with Anthropic already deploying hundreds of thousands of the chips for next-generation Claude architectures.",
+    "Looking ahead on its silicon roadmap, AWS also previewed its upcoming Trainium3 processors fabricated on an advanced 3-nanometer semiconductor process node, promising up to four times the raw compute performance of Trn2 UltraServers when commercial deployments begin late next year. Enterprise technology analysts noted that by vertically integrating custom silicon, high-speed networking, and proprietary Nova models, Amazon is directly challenging Microsoft Azure's OpenAI partnership and Google Cloud's Vertex AI ecosystem.",
+    "Alongside the AI announcements, Amazon emphasized strict enterprise governance and watermarking controls built into Nova Canvas and Nova Reel to mitigate copyright and misinformation risks. With generative AI cloud spending accelerating across financial services, healthcare, and logistics sectors, Wall Street welcomed the re:Invent keynote as a clear demonstration that AWS intends to defend its global cloud-infrastructure leadership through aggressive price-performance innovation."
+  ],
+  "categoryId": "cat-2",
+  "authorId": "auth-1",
+  "image": "/uploads/news/amazon-aws-reinvent-nova-ai-trainium2-2026.jpg",
+  "publishedAt": "2026-12-03T10:00:00.000Z",
+  "readingTime": 7,
+  "featured": false,
+  "trending": true,
+  "tags": [
+    "Amazon Web Services",
+    "AWS re:Invent",
+    "Amazon Nova",
+    "Trainium2",
+    "Artificial Intelligence",
+    "Cloud Computing",
+    "Technology",
+    "Semiconductors",
+    "Anthropic"
+  ]
+},
+  {
+  "id": "art-2026-12-02-fed-christopher-waller-signals-support-december-rate-cut",
+  "slug": "fed-governor-christopher-waller-signals-support-december-interest-rate-cut",
+  "title": "Federal Reserve Governor Christopher Waller Signals Support for December Interest Rate Cut as Inflation Continues Cooling",
+  "excerpt": "In a closely watched Washington policy address, influential Fed Governor Christopher Waller says monetary policy remains restrictive enough to warrant a quarter-point reduction barring upside inflation surprises.",
+  "content": [
+    "WASHINGTON — Federal Reserve Governor Christopher Waller provided Wall Street investors with a crucial policy signal on Monday afternoon, stating that he is currently leaning toward supporting another interest rate reduction at the central bank's upcoming mid-December policy meeting. Speaking at an economic symposium hosted by the American Institute for Economic Research in Washington, Waller emphasized that despite uneven monthly inflation readings this autumn, the broader disinflationary trajectory remains intact toward the Federal Reserve's 2% annual target.",
+    "Waller, widely regarded by bond traders and institutional economists as one of the most influential voices on the Federal Open Market Committee (FOMC), noted that the current federal funds target range of 4.50% to 4.75% remains meaningfully restrictive and continues to cool demand across interest-sensitive sectors such as housing and manufacturing. 'Based on the economic data in hand today and forecasts that show inflation will continue on its downward path to 2 percent over the medium term, at present I lean toward supporting a cut to the policy rate at our December meeting,' Waller remarked.",
+    "Following his comments, futures pricing tracked by the CME FedWatch tool surged sharply, pushing market-implied odds of a 25-basis-point rate cut at the December 17–18 FOMC gathering above 75%. Major U.S. equity benchmarks, including the S&P 500 and Nasdaq Composite, advanced to fresh record territory as Treasury yields eased across two-year and ten-year maturities. Investors had previously grown cautious after sticky October core Personal Consumption Expenditures (PCE) data sparked debate over whether policymakers might pause easing early.",
+    "Still, Waller underscored that his support for a December reduction is strictly data-dependent, noting that upcoming monthly employment figures, consumer price index (CPI) releases, and producer price reports prior to the meeting could alter the committee's calculus if inflation proves unexpectedly persistent. He also observed that even after an additional quarter-point trim, monetary policy would remain well above neutral, giving the Federal Reserve ample room to slow the pace of cuts throughout 2025.",
+    "Corporate chief financial officers and small-business owners welcomed the prospect of lower borrowing costs heading into the new year, particularly as refinancing activity accelerates across commercial real estate and industrial capital projects. With Federal Reserve Chair Jerome Powell scheduled to speak later this week ahead of the pre-meeting blackout window, Waller's remarks reinforced market confidence that the central bank remains committed to engineering a durable soft landing for the U.S. economy."
+  ],
+  "categoryId": "cat-3",
+  "authorId": "auth-1",
+  "image": "/uploads/news/fed-christopher-waller-december-rate-cut-2026.jpg",
+  "publishedAt": "2026-12-02T21:00:00.000Z",
+  "readingTime": 7,
+  "featured": false,
+  "trending": true,
+  "tags": [
+    "Federal Reserve",
+    "Christopher Waller",
+    "Interest Rates",
+    "FOMC",
+    "Inflation",
+    "Wall Street",
+    "US Economy",
+    "Business",
+    "Monetary Policy"
+  ]
+},
+  {
+  "id": "art-2026-12-03-france-michel-barnier-faces-historic-no-confidence-vote",
+  "slug": "france-prime-minister-michel-barnier-faces-historic-no-confidence-vote",
+  "title": "French Prime Minister Michel Barnier Faces Historic No-Confidence Vote as Left and Far-Right Unite Over Austerity Budget",
+  "excerpt": "France's minority government teeters on the brink of collapse after Barnier invokes Article 49.3 to bypass parliament on social security spending, uniting Marine Le Pen's National Rally and left-wing lawmakers.",
+  "content": [
+    "PARIS — France's fragile political establishment entered acute turmoil this week as Prime Minister Michel Barnier prepared to confront a historic parliamentary no-confidence vote poised to topple his minority government after barely three months in office. The constitutional showdown erupted Monday afternoon when Barnier invoked Article 49.3 of the French Constitution to force a contentious 2025 social security financing bill through the deeply fractured National Assembly without a formal legislative vote, triggering immediate censure motions from opposing parliamentary blocs.",
+    "In an extraordinary convergence across France's polarized political spectrum, both the left-wing New Popular Front alliance and Marine Le Pen's far-right National Rally announced they would vote together to bring down Barnier's cabinet. Combined, the two opposition blocs command well over the 288-vote majority threshold required in the 577-seat lower chamber, leaving the veteran conservative prime minister—appointed by President Emmanuel Macron in September following inconclusive snap elections—with virtually no mathematical path to survival.",
+    "At the center of the political deadlock is France's ballooning fiscal deficit, projected to exceed 6% of gross domestic product this year—more than double the European Union's statutory 3% limit. Barnier's proposed 2025 austerity budget sought €60 billion in combined tax increases and public spending reductions, including contentious delays to inflation-linked pension adjustments and higher electricity levies. Le Pen's National Rally demanded sweeping last-minute concessions on household energy costs and pension protections, refusing to back down even after Barnier dropped several proposed tax hikes.",
+    "Should the censure motion pass as expected, Barnier's administration would become the shortest-lived government in the history of France's Fifth Republic and the first French cabinet felled by a successful no-confidence vote since Georges Pompidou's government fell in 1962. Because President Macron is constitutionally barred from calling fresh parliamentary elections until at least July 2025, a collapse would force Macron to appoint a caretaker prime minister and rely on emergency stopgap legislation to avoid a government shutdown on January 1.",
+    "European financial markets reacted nervously to the escalating political crisis in the eurozone's second-largest economy, pushing French 10-year sovereign borrowing spreads above those of Greece for the first time in years. International investors and European Union fiscal monitors warned that prolonged legislative paralysis in Paris risks undermining economic growth across Europe at a time of heightened geopolitical uncertainty."
+  ],
+  "categoryId": "cat-4",
+  "authorId": "auth-1",
+  "image": "/uploads/news/france-michel-barnier-no-confidence-vote-2026.jpg",
+  "publishedAt": "2026-12-03T12:30:00.000Z",
+  "readingTime": 7,
+  "featured": false,
+  "trending": true,
+  "tags": [
+    "France",
+    "Michel Barnier",
+    "No-Confidence Vote",
+    "Emmanuel Macron",
+    "Marine Le Pen",
+    "National Assembly",
+    "European Union",
+    "World News",
+    "Paris"
+  ]
+},
+  {
+  "id": "art-2026-12-02-gotham-awards-a-different-man-nickel-boys-colman-domingo",
+  "slug": "gotham-awards-a-different-man-nickel-boys-colman-domingo-triumph",
+  "title": "'A Different Man' and 'Nickel Boys' Triumph at 34th Annual Gotham Awards as Independent Film Awards Season Opens",
+  "excerpt": "Independent cinema's biggest night in New York City honors Aaron Schimberg's dark comedy, RaMell Ross's bold literary adaptation, and 'Sing Sing' stars Colman Domingo and Clarence Maclin.",
+  "content": [
+    "NEW YORK — The 2024–2025 Hollywood awards season officially kicked into high gear on Monday night at Cipriani Wall Street, where the 34th annual Gotham Awards celebrated the year's boldest achievements in independent filmmaking. Hosted before an intimate gathering of directors, actors, and studio executives in Lower Manhattan, the ceremony delivered major momentum for several acclaimed indie contenders vying for Academy Award recognition in the months ahead.",
+    "Taking home the evening's marquee honor for Best Feature was A24's darkly satirical psychological drama 'A Different Man,' written and directed by Aaron Schimberg and starring Sebastian Stan, Renate Reinsve, and Adam Pearson. The provocative New York-set film, which explores identity, facial disfigurement, and artistic obsession, prevailed over a fiercely competitive slate of critical favorites including 'Anora,' 'Challengers,' and 'Nickel Boys.'",
+    "Acclaimed filmmaker RaMell Ross claimed Best Director for 'Nickel Boys,' his innovative first-person adaptation of Colson Whitehead's Pulitzer Prize-winning novel, while co-star Brandon Wilson earned Breakthrough Performer honors. In the acting categories, 'Sing Sing' emerged as a major emotional winner: Colman Domingo captured Outstanding Lead Performance for his luminous portrayal of an incarcerated theater organizer, and real-life formerly incarcerated co-star Clarence Maclin won Outstanding Supporting Performance.",
+    "International and documentary filmmaking also commanded the spotlight throughout the evening. Payal Kapadia's luminous Mumbai-set drama 'All We Imagine as Light' won Best International Feature following its Grand Prix triumph at Cannes, while 'No Other Land'—a collaborative documentary chronicling community displacement in the West Bank—secured Best Documentary Feature. Azazel Jacobs won Best Screenplay for Netflix's intimate family drama 'His Three Daughters,' starring Natasha Lyonne, Elizabeth Olsen, and Carrie Coon.",
+    "Beyond the competitive trophies, the ceremony featured high-profile career tributes celebrating Angelina Jolie, Zendaya, Timothée Chalamet, and 'The Piano Lesson' ensemble. Film industry strategists noted that while Gotham Award winners do not always mirror Oscar outcomes one-for-one, recent Best Feature champions like 'Everything Everywhere All at Once' and 'Past Lives' used the Wall Street showcase as a decisive springboard into broader national awards campaigns."
+  ],
+  "categoryId": "cat-5",
+  "authorId": "auth-1",
+  "image": "/uploads/news/gotham-awards-a-different-man-colman-domingo-2026.jpg",
+  "publishedAt": "2026-12-02T23:00:00.000Z",
+  "readingTime": 6,
+  "featured": false,
+  "trending": true,
+  "tags": [
+    "Gotham Awards",
+    "A Different Man",
+    "Nickel Boys",
+    "Colman Domingo",
+    "Sing Sing",
+    "Independent Film",
+    "Oscars Race",
+    "Culture",
+    "New York City"
+  ]
+},
+  {
+  "id": "art-2026-12-03-nasa-tracks-stadium-sized-asteroid-2020-xr-close-earth-flyby",
+  "slug": "nasa-tracks-stadium-sized-asteroid-2020-xr-safe-close-earth-flyby",
+  "title": "NASA Tracks Stadium-Sized Asteroid 2020 XR Ahead of Close Safe Earth Flyby Four Years After Discovery",
+  "excerpt": "Planetary defense astronomers monitor the 390-meter near-Earth space rock as it sweeps harmlessly past our planet at roughly 5.7 times the distance to the Moon.",
+  "content": [
+    "PASADENA, Calif. — Astronomers at NASA's Center for Near-Earth Object Studies (CNEOS) and international planetary defense observatories are closely tracking a stadium-sized asteroid designated 2020 XR as it sweeps safely past Earth this week, marking its closest orbital approach since its discovery exactly four years ago. Measuring roughly 390 meters (approximately 1,280 feet) in diameter—comparable in scale to a major sports stadium or skyscraper—the space rock is racing through the inner solar system at nearly 27,500 miles per hour.",
+    "Despite its formal classification by the International Astronomical Union's Minor Planet Center as a 'Potentially Hazardous Asteroid' due to its size and orbital proximity to Earth's path around the Sun, planetary scientists emphasized that 2020 XR poses zero impact risk during this week's flyby. At its point of closest approach, the asteroid will pass roughly 1.37 million miles (2.2 million kilometers) from Earth—nearly 5.7 times the average distance between Earth and the Moon.",
+    "Interestingly, the timing of the encounter carries historical symmetry: 2020 XR was first spotted on December 4, 2020, by the Pan-STARRS 2 survey telescope atop Haleakala in Hawaii just days after completing an earlier distant flyby. Follow-up optical astrometry and archival image recovery enabled orbital dynamicists at NASA's Jet Propulsion Laboratory to refine its trajectory decades into the future, ruling out a previously tiny statistical impact probability in 2028.",
+    "Because large near-Earth objects pass within lunar-scale distances relatively infrequently, robotic and ground-based observatories around the globe—including the Virtual Telescope Project and NASA's Goldstone Solar System Radar—are utilizing this week's passage as a high-value scientific opportunity. Radar imaging and light-curve photometry help researchers determine the asteroid's exact rotation period, surface composition, and structural porosity—crucial physical parameters for designing future planetary deflection strategies.",
+    "With NASA's upcoming Near-Earth Object Surveyor infrared space telescope slated for launch later this decade, planetary defense officials noted that high-precision tracking of objects like 2020 XR validates global early-warning networks capable of identifying and characterizing potential cosmic hazards years before any close orbital encounter."
+  ],
+  "categoryId": "cat-6",
+  "authorId": "auth-1",
+  "image": "/uploads/news/nasa-asteroid-2020-xr-close-earth-flyby-2026.png",
+  "publishedAt": "2026-12-03T09:00:00.000Z",
+  "readingTime": 6,
+  "featured": false,
+  "trending": true,
+  "tags": [
+    "Asteroid 2020 XR",
+    "NASA",
+    "Planetary Defense",
+    "Near-Earth Object",
+    "Astronomy",
+    "Space Science",
+    "Science",
+    "JPL",
+    "Solar System"
+  ]
+},
+  {
+  "id": "art-2026-12-02-denver-broncos-outlast-cleveland-browns-41-32-monday-night-football",
+  "slug": "denver-broncos-outlast-cleveland-browns-41-32-monday-night-football",
+  "title": "Denver Broncos Outlast Cleveland Browns 41-32 in Thrilling Monday Night Football Shootout Despite Jameis Winston's 497 Yards",
+  "excerpt": "Ja'Quan McMillian's late pick-six seals a wild prime-time victory in Denver, lifting Bo Nix and the Broncos to 8-5 as Jerry Jeudy erupts for 235 yards against his former team.",
+  "content": [
+    "DENVER — In one of the wildest, highest-scoring Monday Night Football spectacles of the 2024 NFL season, the Denver Broncos survived a breathtaking aerial assault by Cleveland Browns quarterback Jameis Winston to secure a 41-32 victory at Empower Field at Mile High. Propelled by two timely defensive interception-return touchdowns and poise from rookie quarterback Bo Nix, Denver improved to 8-5 and tightened its grip on an AFC wild-card playoff berth heading into the final month of the regular season.",
+    "The back-and-forth prime-time thriller featured nearly 950 combined yards of offense, six lead changes, and dazzling individual statistical performances on both sidelines. Returning to Denver for the first time since being traded away in the offseason, Cleveland wide receiver Jerry Jeudy tormented his former club with nine receptions for a career-high 235 yards and a 70-yard touchdown, setting an NFL single-game record for receiving yards against a player's former franchise.",
+    "Winston delivered a rollercoaster evening emblematic of his fearless gunslinger reputation, completing 34 of 58 passes for a franchise-record 497 yards and four touchdowns—while also throwing three devastating interceptions, two of which were returned directly for Denver scores. Early in the contest, Broncos linebacker Nik Bonitto read a screen pass and sprinted 71 yards for a defensive touchdown, giving Denver critical momentum before Winston answered with repeated deep strikes down the seams.",
+    "With Cleveland trailing 34-32 and driving into Denver territory with less than two minutes remaining, Winston looked to engineer a game-winning field goal drive. Instead, Broncos cornerback Ja'Quan McMillian jumped an inside route at the Denver 44-yard line and raced untouched into the end zone for a 44-yard pick-six with 1:48 left on the clock, sealing the dramatic 41-32 outcome before a roaring Mile High crowd.",
+    "Rookie quarterback Bo Nix finished with 294 passing yards, including a 93-yard touchdown bomb to Marvin Mims Jr.—the longest play from scrimmage in the NFL this season—as head coach Sean Payton's turnaround squad entered its Week 14 bye firmly positioned in the AFC playoff picture."
+  ],
+  "categoryId": "cat-7",
+  "authorId": "auth-1",
+  "image": "/uploads/news/broncos-browns-mnf-bo-nix-shootout-2026.png",
+  "publishedAt": "2026-12-02T23:45:00.000Z",
+  "readingTime": 6,
+  "featured": false,
+  "trending": true,
+  "tags": [
+    "Denver Broncos",
+    "Cleveland Browns",
+    "Monday Night Football",
+    "Bo Nix",
+    "Jameis Winston",
+    "Jerry Jeudy",
+    "NFL",
+    "Sports",
+    "AFC Playoffs"
+  ]
+},
+  {
+  "id": "art-2026-12-03-biden-proposes-medicare-medicaid-coverage-glp1-obesity-drugs",
+  "slug": "biden-proposes-medicare-medicaid-coverage-glp1-weight-loss-obesity-drugs",
+  "title": "Biden Administration Proposes Landmark Medicare and Medicaid Coverage for GLP-1 Weight-Loss Drugs Like Wegovy and Zepbound",
+  "excerpt": "A transformative federal rule from CMS aims to reinterpret two-decade-old statutory exclusions to expand access to anti-obesity medications for millions of Americans, sparking major fiscal debate.",
+  "content": [
+    "WASHINGTON — The Biden-Harris administration has unveiled a sweeping federal regulatory proposal through the Centers for Medicare & Medicaid Services (CMS) that would require Medicare and Medicaid programs to cover popular GLP-1 anti-obesity medications such as Wegovy and Zepbound for millions of Americans diagnosed with obesity. If finalized, the rule would overturn a twenty-year-old statutory interpretation that has historically barred Medicare Part D plans from covering drugs prescribed exclusively for weight loss.",
+    "Under existing federal law enacted in 2003 alongside Medicare's prescription drug benefit, Congress excluded 'agents when used for anorexia, weight loss, or weight gain' from standard Part D coverage—a limitation that previously confined reimbursement of GLP-1 receptor agonists to patients suffering from type 2 diabetes or established cardiovascular disease. In its newly published proposed rule, CMS argues that modern medical consensus recognizes obesity as a severe, chronic metabolic disease rather than a cosmetic condition, warranting reinterpretation of the outdated exclusion.",
+    "Federal health economists estimate that expanding coverage could grant roughly 3.4 million additional Medicare beneficiaries and 4 million Medicaid enrollees affordable access to the breakthrough therapies, which typically carry list prices exceeding $1,000 per month without insurance. Patient advocacy organizations, including the Obesity Action Coalition and the American Diabetes Association, hailed the proposal as a historic step toward health equity that could substantially reduce long-term rates of heart failure, stroke, kidney disease, and sleep apnea.",
+    "However, the landmark policy shift carries steep budgetary implications that have already ignited intense fiscal debate on Capitol Hill. CMS actuaries project the expanded coverage would cost the federal Medicare and Medicaid programs approximately $35 billion to $40 billion over the next decade. Because the rule will undergo a standard 60-day public comment period before finalization, its ultimate fate will rest with the incoming Trump administration and newly nominated Health and Human Services leadership in early 2025.",
+    "Pharmaceutical shares of Eli Lilly and Novo Nordisk gained following the regulatory filing, even as health insurers and taxpayer watchdogs urged policymakers to pair expanded patient access with aggressive Medicare price negotiations under the Inflation Reduction Act to curb runaway federal prescription drug spending."
+  ],
+  "categoryId": "cat-8",
+  "authorId": "auth-1",
+  "image": "/uploads/news/medicare-glp1-obesity-drug-coverage-proposal-2026.jpg",
+  "publishedAt": "2026-12-03T10:30:00.000Z",
+  "readingTime": 7,
+  "featured": false,
+  "trending": true,
+  "tags": [
+    "Medicare",
+    "Medicaid",
+    "GLP-1",
+    "Wegovy",
+    "Zepbound",
+    "CMS",
+    "Obesity Treatment",
+    "Health Policy",
+    "Health"
+  ]
+},
+  {
+  "id": "art-2026-12-03-fbi-cisa-urge-encrypted-messaging-salt-typhoon-telecom-hack",
+  "slug": "fbi-cisa-urge-encrypted-messaging-amid-salt-typhoon-telecom-cyber-espionage",
+  "title": "FBI and CISA Urge Americans to Use Encrypted Messaging Apps Amid Ongoing 'Salt Typhoon' Telecom Cyber Espionage",
+  "excerpt": "Federal cybersecurity and intelligence officials warn that Chinese state-sponsored hackers remain embedded inside major U.S. telecommunications networks, compromising unencrypted calls and SMS texts.",
+  "content": [
+    "WASHINGTON — Senior cybersecurity officials from the Federal Bureau of Investigation (FBI) and the Cybersecurity and Infrastructure Security Agency (CISA) issued an urgent national security advisory this week urging Americans to transition their mobile communications to end-to-end encrypted messaging applications. The unprecedented guidance follows confirmation that a sophisticated Chinese state-sponsored hacking group tracked as 'Salt Typhoon' has deeply penetrated at least eight major United States telecommunications providers.",
+    "Briefing reporters on condition of anonymity alongside CISA Executive Assistant Director Jeff Greene, federal investigators disclosed that the ongoing cyber espionage campaign—first uncovered earlier this autumn—has enabled foreign intelligence operatives to intercept metadata, monitor live voice calls, and read unencrypted SMS text messages across commercial carrier networks. Officials acknowledged that telecommunications companies have not yet fully evicted the intruders from compromised core network routers, leaving legacy cellular communications vulnerable to passive surveillance.",
+    "According to federal intelligence assessments, Salt Typhoon's intrusions specifically targeted a concentrated group of high-value individuals in Washington, D.C., and key swing states, including senior government policymakers, national security personnel, and figures connected to both the Trump-Vance and Harris-Walz presidential campaigns. In addition to intercepting private calls and texts, investigators confirmed the hackers gained unauthorized access to sensitive carrier systems used to process court-authorized federal wiretap requests under the Communications Assistance for Law Enforcement Act (CALEA).",
+    "To mitigate immediate exposure while carriers overhaul compromised infrastructure, FBI and CISA technical guidance strongly recommends using mobile applications that enforce automatic end-to-end encryption—such as Signal, WhatsApp, or Apple's iMessage between iPhones—alongside keeping operating systems updated and enabling phishing-resistant multi-factor authentication. Officials cautioned that standard SMS messages and cross-platform RCS texts lacking universal end-to-end encryption remain susceptible to interception at the carrier level.",
+    "Members of the Senate Intelligence Committee pledged bipartisan hearings this month to examine why legacy telecommunications networks lacked stronger segmentation and zero-trust defenses. Meanwhile, major U.S. wireless carriers stated they are collaborating continuously with federal cyber response teams to isolate compromised edge equipment and harden national communications infrastructure against foreign state-backed espionage."
+  ],
+  "categoryId": "cat-9",
+  "authorId": "auth-1",
+  "image": "/uploads/news/fbi-cisa-salt-typhoon-encrypted-messaging-2026.jpg",
+  "publishedAt": "2026-12-03T11:45:00.000Z",
+  "readingTime": 7,
+  "featured": false,
+  "trending": true,
+  "tags": [
+    "Salt Typhoon",
+    "FBI",
+    "CISA",
+    "Cybersecurity",
+    "Encrypted Messaging",
+    "Telecom Hack",
+    "National Security",
+    "US News",
+    "China Cyber Espionage"
+  ]
+},
+  {
   "id": "art-2026-12-01-biden-issues-full-unconditional-pardon-hunter-biden",
   "slug": "biden-issues-full-unconditional-pardon-hunter-biden-gun-tax-cases",
   "title": "President Joe Biden Issues Full and Unconditional Pardon for Son Hunter Biden, Halting Federal Gun and Tax Sentencings",
