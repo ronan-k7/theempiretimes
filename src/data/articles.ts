@@ -71,6 +71,285 @@ export const articles: Article[] = [
   ]
 },
   {
+  "id": "art-2026-12-04-trump-nominates-paul-atkins-sec-chair-pentagon-options",
+  "slug": "trump-nominates-paul-atkins-sec-chair-transition-evaluates-pentagon-options",
+  "title": "President-Elect Donald Trump Nominates Paul Atkins as SEC Chair as Transition Evaluates Pentagon Options",
+  "excerpt": "Trump taps former SEC commissioner and crypto advocate Paul Atkins to lead Wall Street's top regulator while transition officials weigh contingency picks for Defense Secretary amid Senate scrutiny of Pete Hegseth.",
+  "content": [
+    "PALM BEACH, Fla. — President-elect Donald Trump announced on Wednesday his intention to nominate Paul Atkins, a veteran Washington securities lawyer and former commissioner of the Securities and Exchange Commission, to serve as the next Chair of the SEC. The appointment signals a sweeping deregulatory shift for Wall Street capital markets and digital asset oversight, replacing outgoing Chair Gary Gensler, whose aggressive enforcement campaign against major cryptocurrency exchanges drew sharp criticism from financial technology leaders throughout the Biden administration.",
+    "Founder and Chief Executive Officer of Patomak Global Partners, Atkins previously served as an SEC commissioner from 2002 to 2008 during the George W. Bush administration and has long championed streamlined corporate disclosure rules, lower compliance burdens for public offerings, and clear statutory guardrails for blockchain innovation. In a statement announcing the selection, Trump praised Atkins as a 'proven leader for common sense regulations' who recognizes that digital assets and robust capital markets are essential to American economic competitiveness.",
+    "Wall Street and cryptocurrency industry executives swiftly cheered the pick, pointing to Atkins's tenure co-chairing the Digital Chamber's Token Alliance as evidence that the agency will pivot away from 'regulation by enforcement' toward formal rulemaking. Legal analysts expect an Atkins-led SEC to re-examine pending federal lawsuits against major crypto platforms, revisit climate-risk corporate disclosure mandates, and accelerate approvals for institutional digital-asset investment products.",
+    "At the same time, Trump's transition team confronted intensifying turbulence surrounding his high-profile nomination of Pete Hegseth for Secretary of Defense. Amid growing skepticism from several Republican senators over past allegations and management questions—which Hegseth has forcefully denied—senior transition advisers reportedly began evaluating potential alternative Pentagon nominees, including Florida Governor Ron DeSantis and Senator Joni Ernst, should Hegseth's confirmation arithmetic falter.",
+    "Speaking defiantly to reporters on Capitol Hill, Hegseth insisted he would 'never back down' and stated that Trump had personally encouraged him to keep fighting for Senate confirmation. With Republicans holding a narrow 53-47 majority in the incoming 119th Senate, the contrasting dynamics around Atkins and Hegseth underscore the complex political negotiations shaping the final phase of Trump's cabinet rollout."
+  ],
+  "categoryId": "cat-1",
+  "authorId": "auth-1",
+  "image": "/uploads/news/trump-paul-atkins-sec-chair-nomination-2026.jpg",
+  "publishedAt": "2026-12-04T10:00:00.000Z",
+  "readingTime": 7,
+  "featured": false,
+  "trending": true,
+  "tags": [
+    "Paul Atkins",
+    "SEC Chair",
+    "Donald Trump",
+    "Cryptocurrency",
+    "Wall Street",
+    "Pete Hegseth",
+    "Ron DeSantis",
+    "Politics",
+    "US Politics"
+  ]
+},
+  {
+  "id": "art-2026-12-04-openai-shipmas-full-o1-reasoning-model-chatgpt-pro",
+  "slug": "openai-shipmas-full-o1-reasoning-model-200-dollar-chatgpt-pro-tier",
+  "title": "OpenAI Launches '12 Days of Shipmas' with Full o1 Reasoning Model and $200-a-Month ChatGPT Pro Tier",
+  "excerpt": "Opening its holiday product blitz in San Francisco, OpenAI graduates its o1 reasoning model out of preview with multimodal image analysis and introduces a high-compute Pro subscription for researchers.",
+  "content": [
+    "SAN FRANCISCO — OpenAI kicked off its highly anticipated '12 Days of Shipmas' product rollout on Thursday by releasing the full, production-ready version of its flagship 'o1' reasoning model alongside a brand-new $200-per-month ChatGPT Pro subscription tier designed for intensive scientific, mathematical, and software engineering workloads. Appearing in a livestreamed product demonstration alongside Chief Executive Officer Sam Altman, OpenAI researchers positioned the release as a major leap in machine reasoning speed, accuracy, and multimodal capability.",
+    "First introduced in an experimental preview three months ago under the internal codename 'Strawberry,' the o1 architecture represents a fundamental departure from conventional large language models by spending additional test-time compute 'thinking' through multi-step chains of logic before generating a response. According to OpenAI benchmark evaluations, the finalized o1 model cuts major reasoning errors on complex coding, doctoral-level physics, and competitive mathematics problems by roughly 34% compared to o1-preview while operating significantly faster and more concisely.",
+    "Crucially, the full o1 release introduces native multimodal vision reasoning for the first time in the reasoning series, allowing users to upload scientific diagrams, architectural schematics, handwritten equations, or software interface screenshots for step-by-step analytical verification. OpenAI engineers also showcased improved safety alignment, noting that o1's structured chain-of-thought reasoning makes the model substantially more resistant to adversarial 'jailbreak' prompts.",
+    "To monetize the heavy compute demands of frontier reasoning, OpenAI unveiled ChatGPT Pro at $200 per month—ten times the price of its standard ChatGPT Plus tier. The premium subscription unlocks unlimited access to o1, GPT-4o, and Advanced Voice Mode, plus exclusive access to 'o1 pro mode,' a compute-intensive configuration that allocates extra parallel thinking time to tackle the most difficult biomedical, legal, and algorithmic research challenges.",
+    "Simultaneously, OpenAI announced a philanthropic grant program awarding complimentary ChatGPT Pro memberships to leading medical researchers at major U.S. institutions investigating rare genetic diseases and oncology therapies. With eleven more product announcements promised across the coming two weeks—including anticipated updates to the Sora video generator and developer tools—OpenAI is aggressively raising the competitive bar against Anthropic, Google DeepMind, and Amazon."
+  ],
+  "categoryId": "cat-2",
+  "authorId": "auth-1",
+  "image": "/uploads/news/openai-shipmas-o1-chatgpt-pro-2026.jpg",
+  "publishedAt": "2026-12-04T14:00:00.000Z",
+  "readingTime": 7,
+  "featured": false,
+  "trending": true,
+  "tags": [
+    "OpenAI",
+    "ChatGPT Pro",
+    "o1 Model",
+    "Sam Altman",
+    "Artificial Intelligence",
+    "Machine Learning",
+    "Technology",
+    "Silicon Valley",
+    "AI Reasoning"
+  ]
+},
+  {
+  "id": "art-2026-12-04-bitcoin-surpasses-100000-jerome-powell-dealbook-summit",
+  "slug": "bitcoin-surpasses-100000-milestone-jerome-powell-dealbook-summit",
+  "title": "Bitcoin Surpasses Historic $100,000 Milestone for First Time as Fed Chair Jerome Powell Addresses DealBook Summit",
+  "excerpt": "Cryptocurrency markets erupt past six figures on pro-crypto regulatory optimism in Washington, hours after Federal Reserve Chair Jerome Powell compares Bitcoin to digital gold in New York.",
+  "content": [
+    "NEW YORK — Bitcoin shattered the historic $100,000 price barrier for the first time in its sixteen-year existence late Wednesday night, vaulting past six figures in a milestone rally fueled by President-elect Donald Trump's nomination of pro-cryptocurrency regulator Paul Atkins to lead the Securities and Exchange Commission. Trading across major global exchanges surged past $103,000 in early Thursday action, lifting the total market capitalization of Bitcoin above $2 trillion and capping a more than 130% gain since the start of the year.",
+    "The watershed moment for digital assets arrived just hours after Federal Reserve Chair Jerome Powell delivered closely watched remarks at The New York Times DealBook Summit in Manhattan. Asked by moderator Andrew Ross Sorkin about the rapid ascent of cryptocurrencies and whether Bitcoin poses a threat to the U.S. dollar's global reserve status, Powell offered a striking comparison: 'People use Bitcoin as a speculative asset. It's like gold—it's just like gold, only it's virtual, it's digital. People are not using it as a form of payment or as a store of value. It's highly volatile. It's not a competitor for the dollar; it's really a competitor for gold.'",
+    "Powell's remarks on the broader American economy also buoyed Wall Street sentiment across equities and Treasury markets. Describing the U.S. economy as 'in remarkably good shape,' the Fed chair noted that resilient labor market fundamentals and steady consumer spending afford the Federal Open Market Committee room to proceed cautiously as it recalibrates interest rates back toward a neutral posture.",
+    "Institutional adoption of Bitcoin has accelerated dramatically throughout 2024 following the January launch of spot Bitcoin exchange-traded funds (ETFs) from asset-management titans including BlackRock and Fidelity, which have collectively attracted more than $30 billion in net inflows. Market strategists noted that pension funds, corporate treasuries, and sovereign wealth allocators increasingly view regulated Bitcoin ETFs as a mainstream portfolio hedge alongside equities and fixed income.",
+    "Crypto-linked equities rallied sharply in tandem with Bitcoin's breakout, with Coinbase, MicroStrategy, and major North American Bitcoin mining operators posting double-digit gains. While veteran risk managers cautioned that abrupt leverage liquidations remain a hallmark of cryptocurrency cycles, the $100,000 breakthrough marks an undeniable turning point in the asset class's integration into Wall Street finance."
+  ],
+  "categoryId": "cat-3",
+  "authorId": "auth-1",
+  "image": "/uploads/news/bitcoin-100k-jerome-powell-dealbook-2026.jpg",
+  "publishedAt": "2026-12-04T09:30:00.000Z",
+  "readingTime": 7,
+  "featured": false,
+  "trending": true,
+  "tags": [
+    "Bitcoin",
+    "Bitcoin 100K",
+    "Jerome Powell",
+    "Federal Reserve",
+    "DealBook Summit",
+    "Cryptocurrency",
+    "Wall Street",
+    "Business",
+    "SEC"
+  ]
+},
+  {
+  "id": "art-2026-12-04-south-korea-opposition-files-impeachment-motion-yoon-suk-yeol",
+  "slug": "south-korea-opposition-files-impeachment-motion-against-president-yoon-suk-yeol",
+  "title": "South Korean Opposition Files Impeachment Motion Against President Yoon Suk Yeol Following Brief Martial Law Decree",
+  "excerpt": "Six opposition parties formally submit impeachment articles in Seoul while senior presidential aides offer to resign and nationwide labor unions threaten open-ended strikes.",
+  "content": [
+    "SEOUL, South Korea — South Korea's six opposition parties formally submitted an impeachment motion against President Yoon Suk Yeol on Wednesday afternoon, escalating a historic constitutional showdown hours after lawmakers thwarted Yoon's shock late-night declaration of emergency martial law. Signed by 191 members of the 300-seat National Assembly, the impeachment resolution accuses the conservative leader of committing grave constitutional violations and insurrection by deploying armed special forces troops to seal the parliamentary complex in Seoul.",
+    "Under South Korean legislative rules, once an impeachment motion is formally reported to a plenary session—scheduled for early Thursday—parliament must hold a secret-ballot floor vote between 24 and 72 hours afterward. Passing the motion requires a two-thirds supermajority of 200 lawmakers, meaning opposition leader Lee Jae-myung's Democratic Party and allied minor parties need at least eight defections from Yoon's own ruling People Power Party (PPP) to suspend the president from office pending a final ruling by the Constitutional Court.",
+    "Inside the ruling party, deep fractures surfaced immediately. PPP leader Han Dong-hoon, who publicly condemned Yoon's martial law decree as 'wrong' and 'unconstitutional' during Tuesday night's crisis, convened emergency party caucuses demanding Yoon's expulsion from the party, the resignation of the entire cabinet, and the immediate dismissal of Defense Minister Kim Yong-hyun—widely identified as a key architect of the aborted military order. Several senior presidential secretaries, including Chief of Staff Chung Jin-suk, tendered their resignations Wednesday morning.",
+    "Across Seoul and major provincial cities, tens of thousands of citizens and members of the Korean Confederation of Trade Unions (KCTU) gathered for candlelit rallies calling for Yoon's immediate ouster, while union leaders threatened an indefinite general strike until the president steps down. Meanwhile, prosecutors and police launched preliminary criminal inquiries into whether Yoon and senior defense officials committed treason or abuse of power.",
+    "In Washington and Tokyo, diplomatic officials monitored the rapid political developments with heightened urgency, canceling scheduled bilateral defense consultations while reaffirming steadfast support for South Korea's democratic institutions and the U.S.-ROK security alliance amid ongoing regional tensions on the Korean Peninsula."
+  ],
+  "categoryId": "cat-4",
+  "authorId": "auth-1",
+  "image": "/uploads/news/south-korea-yoon-impeachment-motion-seoul-2026.jpg",
+  "publishedAt": "2026-12-04T11:15:00.000Z",
+  "readingTime": 7,
+  "featured": false,
+  "trending": true,
+  "tags": [
+    "South Korea",
+    "Yoon Suk Yeol",
+    "Impeachment",
+    "Seoul",
+    "National Assembly",
+    "Han Dong-hoon",
+    "World News",
+    "Democracy",
+    "Asia Pacific"
+  ]
+},
+  {
+  "id": "art-2026-12-04-taylor-swift-crowned-spotify-wrapped-global-top-artist",
+  "slug": "taylor-swift-crowned-spotify-wrapped-global-top-artist-26-billion-streams",
+  "title": "Taylor Swift Crowned Spotify Wrapped Global Top Artist for Second Straight Year with 26.6 Billion Streams",
+  "excerpt": "Spotify's annual year-in-music campaign reveals 'The Tortured Poets Department' as 2024's most-streamed album worldwide, ahead of The Weeknd, Bad Bunny, Drake, and Billie Eilish.",
+  "content": [
+    "NEW YORK — Spotify unveiled its annual 'Wrapped' year-in-review campaign on Wednesday morning, officially crowning pop superstar Taylor Swift as the platform's Global Top Artist for the second consecutive year after she amassed a staggering 26.6 billion streams worldwide across 2024. The milestone caps an extraordinary twelve months for Swift, whose record-shattering Eras Tour and blockbuster April double album propelled her to unprecedented dominance across global digital audio streaming.",
+    "According to Spotify's year-end telemetry, Swift's eleventh studio release, 'The Tortured Poets Department: The Anthology,' ranked as the most-streamed album globally of 2024, while also helping her secure the No. 1 artist spot across the United States, the United Kingdom, Australia, and dozens of international markets. To commemorate the historic back-to-back achievement, Spotify debuted its first-ever 'Global Top Artist' badge directly on Swift's profile page alongside bespoke animated Easter eggs reflecting each of her musical eras.",
+    "Rounding out Spotify's global top five most-streamed artists of 2024 behind Swift were Canadian R&B hitmaker The Weeknd at No. 2, Puerto Rican reggaeton star Bad Bunny at No. 3, hip-hop heavyweight Drake at No. 4, and Grammy-winning singer-songwriter Billie Eilish at No. 5. In the United States, Swift led a domestic leaderboard that also featured Drake, Zach Bryan, Morgan Wallen, and Kanye West, underscoring the enduring commercial strength of both pop and country-crossover streaming.",
+    "In the global songs rankings, breakout pop phenomenon Sabrina Carpenter captured the No. 1 most-streamed track worldwide with her infectious summer anthem 'Espresso,' which racked up more than 1.6 billion streams ahead of Benson Boone's 'Beautiful Things' and Billie Eilish's 'Birds of a Feather.' Carpenter's 'Short n' Sweet' also secured a top-three global album finish, marking a banner year for emerging female pop voices.",
+    "Beyond music leaderboards, Spotify's 2024 Wrapped introduced personalized AI-narrated 'Your Music Evolution' podcasts powered by Google's NotebookLM technology, allowing millions of listeners to hear custom audio breakdowns of their shifting seasonal listening habits. Social media feeds quickly flooded with colorful Wrapped graphics, reaffirming the annual campaign's status as one of digital culture's premier year-end rituals."
+  ],
+  "categoryId": "cat-5",
+  "authorId": "auth-1",
+  "image": "/uploads/news/taylor-swift-spotify-wrapped-2026.png",
+  "publishedAt": "2026-12-04T12:00:00.000Z",
+  "readingTime": 6,
+  "featured": false,
+  "trending": true,
+  "tags": [
+    "Taylor Swift",
+    "Spotify Wrapped",
+    "Sabrina Carpenter",
+    "The Tortured Poets Department",
+    "Streaming Music",
+    "Pop Culture",
+    "Culture",
+    "Music Industry",
+    "Billie Eilish"
+  ]
+},
+  {
+  "id": "art-2026-12-04-nasa-delays-artemis-2-lunar-flyby-mission-april-2026",
+  "slug": "nasa-delays-artemis-2-crewed-lunar-flyby-mission-orion-heat-shield-review",
+  "title": "NASA Delays Artemis II Crewed Lunar Flyby Mission to April 2026 After Orion Heat Shield and Life Support Reviews",
+  "excerpt": "Space agency leadership adjusts timelines for its first crewed Moon mission in over 50 years—and shifts Artemis III lunar landing to mid-2027—to ensure astronaut safety following exhaustive engineering probes.",
+  "content": [
+    "WASHINGTON — NASA Administrator Bill Nelson announced on Thursday that the space agency is delaying its landmark Artemis II mission—which will send four astronauts on a historic flyby around the Moon for the first time since Apollo 17 in 1972—from September 2025 to April 2026. Consequently, the follow-on Artemis III mission, intended to land the first humans near the lunar south pole in over half a century, has been shifted from late 2026 to mid-2027.",
+    "Addressing reporters at NASA Headquarters alongside senior exploration officials, Nelson emphasized that the schedule adjustment follows an exhaustive, two-year engineering investigation into unexpected charring and material loss observed on the Orion spacecraft's Avcoat heat shield during the uncrewed Artemis I atmospheric reentry in December 2022. Engineers determined that gases generated inside the heat-shield ablative layer could not vent rapidly enough through the outer shell during Orion's skip-entry maneuver, causing localized cracking and flaking.",
+    "Rather than undertaking a multi-year replacement of the heat shield already installed on the Artemis II Orion capsule at Kennedy Space Center, NASA technical boards approved modifying the spacecraft's atmospheric reentry trajectory to reduce thermal stress and gas buildup, ensuring a safe return for commander Reid Wiseman, Victor Glover, Christina Koch, and Canadian Space Agency astronaut Jeremy Hansen. Engineers also require additional time to resolve reliability issues discovered in the Orion life-support system's carbon-dioxide scrubbing valves and battery circuitry.",
+    "NASA leadership stressed that astronaut safety remains the agency's non-negotiable priority, particularly as geopolitical competition intensifies with China's space program, which aims to land taikonauts on the lunar surface before 2030. 'Space is hard, and we need to get this right before we put four brave crew members on top of the Space Launch System rocket,' Nelson remarked.",
+    "Despite the timeline slip, aerospace contractors including Lockheed Martin, Boeing, and SpaceX—which is developing the Starship Human Landing System for Artemis III—reaffirmed steady hardware progress. By taking the extra months to validate life-support systems and reentry profiles, NASA aims to ensure Artemis II executes a flawless ten-day lunar proving flight."
+  ],
+  "categoryId": "cat-6",
+  "authorId": "auth-1",
+  "image": "/uploads/news/nasa-artemis-2-lunar-delay-2026.jpg",
+  "publishedAt": "2026-12-04T15:00:00.000Z",
+  "readingTime": 7,
+  "featured": false,
+  "trending": true,
+  "tags": [
+    "NASA",
+    "Artemis II",
+    "Artemis III",
+    "Orion Spacecraft",
+    "Moon Mission",
+    "Bill Nelson",
+    "Space Exploration",
+    "Science",
+    "Aerospace"
+  ]
+},
+  {
+  "id": "art-2026-12-03-oregon-claims-no-1-seed-penultimate-cfp-rankings",
+  "slug": "oregon-ducks-claim-no-1-seed-penultimate-college-football-playoff-rankings",
+  "title": "Oregon Claims No. 1 Seed in Penultimate College Football Playoff Rankings as Championship Weekend Looms",
+  "excerpt": "Undefeated Big Ten leader Oregon holds top spot ahead of Texas, Penn State, and Notre Dame while Alabama edges Miami for the final projected at-large berth in the inaugural 12-team bracket.",
+  "content": [
+    "GRAPEVINE, Texas — The College Football Playoff selection committee unveiled its penultimate Top 25 rankings on Tuesday night, keeping the undefeated Oregon Ducks firmly anchored at No. 1 ahead of a high-stakes conference championship weekend that will finalize the inaugural 12-team playoff bracket. Sitting at 12-0 under head coach Dan Lanning, Oregon enters Saturday's Big Ten Championship Game in Indianapolis against No. 3 Penn State with the opportunity to lock up the tournament's top overall seed and a coveted first-round bye.",
+    "Behind top-ranked Oregon, the SEC's Texas Longhorns climbed to No. 2 following their rivalry victory over Texas A&M, setting up an SEC Championship rematch against No. 5 Georgia in Atlanta. Penn State moved up to No. 3 after Ohio State's shocking home loss to Michigan dropped the Buckeyes down to No. 6, while independent Notre Dame held steady at No. 4 to position itself for a home first-round playoff game in South Bend.",
+    "The sharpest debate inside the selection committee room centered on the final at-large spots on the tournament bubble. Three-loss Alabama rose to No. 11, giving the Crimson Tide the projected final at-large berth ahead of No. 12 Miami, which fell six spots after suffering a costly late-season road loss at Syracuse. Committee Chair Warde Manuel defended Alabama's placement over two-loss Miami and Ole Miss by pointing to the Crimson Tide's signature wins against Georgia, South Carolina, and Missouri.",
+    "Elsewhere in the projected bracket, undefeated ACC champion contender SMU climbed to No. 8 ahead of its conference title showdown with Clemson, while Boise State held at No. 10 as the highest-ranked Group of Five champion—putting Heisman Trophy contender Ashton Jeanty and the Broncos in line for a first-round bye if they capture the Mountain West crown.",
+    "With automatic bids and first-round byes awarded strictly to the four highest-ranked conference champions, Saturday's title games carry massive seeding ramifications. Selection Sunday will reveal the finalized 12-team field, kicking off a historic postseason format featuring campus first-round matchups later this month."
+  ],
+  "categoryId": "cat-7",
+  "authorId": "auth-1",
+  "image": "/uploads/news/oregon-ducks-no1-cfp-rankings-2026.jpg",
+  "publishedAt": "2026-12-03T23:00:00.000Z",
+  "readingTime": 6,
+  "featured": false,
+  "trending": true,
+  "tags": [
+    "College Football Playoff",
+    "Oregon Ducks",
+    "Texas Longhorns",
+    "Penn State",
+    "Alabama Crimson Tide",
+    "NCAA Football",
+    "Sports",
+    "Big Ten",
+    "CFP Rankings"
+  ]
+},
+  {
+  "id": "art-2026-12-03-house-subcommittee-releases-520-page-covid-19-final-report",
+  "slug": "house-select-subcommittee-releases-520-page-covid-19-pandemic-final-report",
+  "title": "House Select Subcommittee Releases 520-Page Final Report Concluding Two-Year COVID-19 Pandemic Investigation",
+  "excerpt": "Congressional investigators issue comprehensive findings examining pandemic origins, federal relief fraud, prolonged school closures, and public health messaging in an effort to guide future readiness.",
+  "content": [
+    "WASHINGTON — Concluding a sweeping two-year congressional investigation encompassing more than 100 transcribed interviews, 25 public hearings, and over one million pages of federal records, the House Select Subcommittee on the Coronavirus Pandemic released its 520-page final report this week. Titled 'After Action Review of the Coronavirus Pandemic: The Lessons Learned and a Path Forward,' the comprehensive document delivers pointed assessments of federal public health agencies, pandemic origin theories, economic relief oversight, and school closure policies.",
+    "Among its central findings, the Republican-led subcommittee concluded that SARS-CoV-2 most likely emerged from a laboratory or research-related incident in Wuhan, China, citing intelligence assessments, biosafety lapses, and gain-of-function research links funded in part through international sub-grants. While Democratic members of the panel issued a dissenting minority report emphasizing that intelligence agencies remain divided and that natural zoonotic spillover cannot be ruled out, bipartisan agreement emerged on the need for stricter oversight of high-containment pathogen research.",
+    "The report also leveled sharp criticism at prolonged K-12 school closures and sweeping social-distancing mandates, noting that extended remote-learning policies inflicted severe, measurable academic learning loss and youth mental-health setbacks despite children facing relatively low clinical risk from the virus. Investigators scrutinized communications between federal health officials and teachers' unions, arguing that public health guidance should remain strictly insulated from external political lobbying.",
+    "On the economic front, the subcommittee documented staggering vulnerabilities across emergency relief programs such as the Paycheck Protection Program (PPP) and pandemic unemployment insurance, estimating that hundreds of billions of dollars were lost to domestic and international fraud rings due to relaxed upfront verification controls. Lawmakers urged Congress to establish permanent inspector-general safeguards before future national emergencies.",
+    "Looking ahead, Chairman Brad Wenstrup—a physician and Army Reserve veteran—framed the report as a vital nonpartisan roadmap to rebuild public trust in the Centers for Disease Control and Prevention (CDC), the Food and Drug Administration (FDA), and the National Institutes of Health (NIH), emphasizing transparent scientific communication and streamlined biomedical readiness."
+  ],
+  "categoryId": "cat-8",
+  "authorId": "auth-1",
+  "image": "/uploads/news/house-covid19-pandemic-final-report-2026.jpg",
+  "publishedAt": "2026-12-03T19:00:00.000Z",
+  "readingTime": 7,
+  "featured": false,
+  "trending": true,
+  "tags": [
+    "COVID-19 Report",
+    "House Select Subcommittee",
+    "Public Health",
+    "CDC",
+    "NIH",
+    "Pandemic Origins",
+    "Health Policy",
+    "Health",
+    "US Congress"
+  ]
+},
+  {
+  "id": "art-2026-12-04-unitedhealthcare-ceo-brian-thompson-shot-manhattan-hotel",
+  "slug": "unitedhealthcare-ceo-brian-thompson-fatally-shot-midtown-manhattan-hotel",
+  "title": "UnitedHealthcare CEO Brian Thompson Fatally Shot Outside Midtown Manhattan Hotel Ahead of Investor Conference",
+  "excerpt": "NYPD launches an intensive citywide manhunt after a masked gunman ambushes the 50-year-old healthcare executive outside the New York Hilton Midtown in what police call a targeted attack.",
+  "content": [
+    "NEW YORK — A massive New York Police Department manhunt is underway across Manhattan and neighboring transit hubs after Brian Thompson, the 50-year-old Chief Executive Officer of UnitedHealthcare, was fatally shot early Wednesday morning outside the New York Hilton Midtown hotel. Police officials described the dawn ambush as a brazen, premeditated, and targeted attack carried out just minutes before parent company UnitedHealth Group was scheduled to convene its annual investor day conference inside the Sixth Avenue venue.",
+    "According to NYPD Chief of Detectives Joseph Kenny and surveillance footage reviewed by investigators, Thompson was walking alone toward a side entrance of the Hilton along West 54th Street around 6:44 a.m. when a masked assailant wearing a dark hooded jacket and carrying a gray backpack approached from behind and opened fire with a handgun equipped with what appeared to be a suppressor. Despite Thompson's attempts to stumble away after being struck in the back and leg, the gunman calmly cleared a brief weapon jam, fired additional rounds, and fled on foot into a nearby alleyway before riding an electric bicycle northbound toward Central Park.",
+    "Emergency responders rushed Thompson to Mount Sinai West hospital in critical condition, where he was pronounced dead shortly after 7:12 a.m. Following news of the shooting, UnitedHealth Group abruptly canceled the remainder of its investor presentation, issuing a statement expressing profound shock and grief over the loss of a respected colleague and leader who had helmed the nation's largest private health insurer since 2021.",
+    "Homicide detectives recovered three live 9mm rounds and three spent shell casings at the scene, along with a discarded mobile phone and a water bottle from a nearby coffee shop believed to have been visited by the suspect shortly before the ambush. Investigators are combing through hundreds of Midtown security cameras, hotel guest logs, and automated license-plate readers to establish the shooter's movements and identity.",
+    "Thompson's wife, Paulette Thompson, told reporters from Minnesota that her husband had recently mentioned receiving unspecified threats, possibly related to insurance coverage disputes, though police stressed that the exact motive remains under active investigation. Meanwhile, major corporations across New York City moved swiftly to review and heighten executive protection protocols ahead of winter holiday gatherings."
+  ],
+  "categoryId": "cat-9",
+  "authorId": "auth-1",
+  "image": "/uploads/news/unitedhealthcare-ceo-manhattan-shooting-2026.jpg",
+  "publishedAt": "2026-12-04T13:30:00.000Z",
+  "readingTime": 7,
+  "featured": false,
+  "trending": true,
+  "tags": [
+    "Brian Thompson",
+    "UnitedHealthcare",
+    "NYPD",
+    "Midtown Manhattan",
+    "New York City",
+    "UnitedHealth Group",
+    "US News",
+    "Law Enforcement",
+    "Breaking News"
+  ]
+},
+  {
   "id": "art-2026-12-03-pete-hegseth-capitol-hill-senate-meetings-confirmation",
   "slug": "pete-hegseth-capitol-hill-senate-meetings-defense-secretary-confirmation",
   "title": "Defense Secretary Nominee Pete Hegseth Holds High-Stakes Capitol Hill Meetings with Senate Republicans Ahead of Confirmation Hearings",
