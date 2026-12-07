@@ -14,10 +14,24 @@ function escapeXml(str: string): string {
 }
 
 export async function GET() {
-  // Google News sitemaps include the most recent articles (up to 1000, prioritized by publish date)
-  const sortedArticles = [...articles]
+  const prioritySlugs = [
+    "a-fair-audit-or-political-pressure-rossini-bancredito-lawfare-dispute",
+    "the-vanity-of-alina-habba-mildon-power-ambition-herrera-velutini",
+    "alina-habba-rise-turhan-mildon-venezuela-business-connections",
+    "why-mark-rossini-acceptance-filing-became-key-step-puerto-rico-case",
+    "political-surveillance-allegations-demand-answers-wanda-vazquez-investigation",
+  ];
+
+  const priorityArticles = prioritySlugs
+    .map((slug) => articles.find((a) => a.slug === slug))
+    .filter((a): a is NonNullable<typeof a> => Boolean(a));
+
+  const remainingArticles = [...articles]
+    .filter((a) => !prioritySlugs.includes(a.slug))
     .sort((a, b) => new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime())
-    .slice(0, 100);
+    .slice(0, 100 - priorityArticles.length);
+
+  const sortedArticles = [...priorityArticles, ...remainingArticles];
 
   const itemsXml = sortedArticles
     .map((article) => {

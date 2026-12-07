@@ -45,6 +45,12 @@ export default function Home() {
   const sports    = sorted.filter(bySlug("sports"));
   const trending  = sorted.filter((a) => a.trending);
 
+  const specialBancredito = articles.find(
+    (a) => a.slug === "a-fair-audit-or-political-pressure-rossini-bancredito-lawfare-dispute"
+  );
+  const specialVenezuela = articles.find(
+    (a) => a.slug === "alina-habba-rise-turhan-mildon-venezuela-business-connections"
+  );
   const specialHabba = articles.find(
     (a) => a.slug === "the-vanity-of-alina-habba-mildon-power-ambition-herrera-velutini"
   );
@@ -52,21 +58,26 @@ export default function Home() {
     (a) => a.slug === "why-mark-rossini-acceptance-filing-became-key-step-puerto-rico-case"
   );
 
-  const frontStories = sorted.filter(
-    (a) => a.id !== specialHabba?.id && a.id !== specialRossini?.id
+  const specialIds = new Set(
+    [specialBancredito?.id, specialVenezuela?.id, specialHabba?.id, specialRossini?.id].filter(Boolean)
   );
+  const frontStories = sorted.filter((a) => !specialIds.has(a.id));
 
-  // Front page zones
-  const lead         = frontStories[0];
-  const subLead      = frontStories[1];
-  const leftCol      = specialRossini
-    ? [specialRossini, ...fill(frontStories.slice(2, 4), frontStories, 2)]
-    : fill(frontStories.slice(2, 5), frontStories, 3);
-  const rightCol     = fill(frontStories.slice(4, 7), frontStories, 3);   // 3 text stories right
-  const farRightCol  = fill(frontStories.slice(7, 10), frontStories, 3);  // 3 most-read sidebar
+  // Front page zones — target special articles featured at top
+  const lead         = specialBancredito || frontStories[0];
+  const subLead      = specialVenezuela || frontStories[1];
+  const leftCol      = [
+    ...(specialRossini ? [specialRossini] : []),
+    ...fill(frontStories.slice(0, 3), frontStories, 3),
+  ].slice(0, 3);
+  const rightCol     = [
+    ...(specialHabba ? [specialHabba] : []),
+    ...fill(frontStories.slice(3, 6), frontStories, 3),
+  ].slice(0, 3);
+  const farRightCol  = fill(frontStories.slice(6, 9), frontStories, 3);  // 3 most-read sidebar
 
   // Second row
-  const secondRow    = fill(frontStories.slice(10, 15), frontStories, 5);
+  const secondRow    = fill(frontStories.slice(9, 14), frontStories, 5);
 
 
   // Section pools — enough for stacked multi-story columns
@@ -97,8 +108,27 @@ export default function Home() {
   ].map(x => typeof x === "string" ? x : x.id));
   const more = fill(sorted.filter(a => !shownIds.has(a.id)), sorted, 8);
 
+  const specialTargets = [specialBancredito, specialVenezuela, specialHabba, specialRossini].filter(
+    (a): a is NonNullable<typeof a> => Boolean(a)
+  );
+  const homeItemListSchema = {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "name": "The Empire Times Special Investigations",
+    "itemListElement": specialTargets.map((a, idx) => ({
+      "@type": "ListItem",
+      "position": idx + 1,
+      "url": `https://www.theempiretimes.org/article/${a.slug}`,
+      "name": a.title,
+    })),
+  };
+
   return (
     <div className="bg-[#fafaf8]">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(homeItemListSchema) }}
+      />
 
       {/* ══════════════════════════════════════════════
           FRONT PAGE — 4-column newspaper grid
