@@ -71,6 +71,285 @@ export const articles: Article[] = [
   ]
 },
   {
+  "id": "art-2026-12-06-federal-appeals-court-upholds-tiktok-ban-divest-law",
+  "slug": "federal-appeals-court-upholds-us-tiktok-ban-divest-law-supreme-court",
+  "title": "Federal Appeals Court Upholds U.S. TikTok Ban-or-Divest Law, Setting Up High-Stakes Supreme Court Showdown",
+  "excerpt": "A unanimous three-judge D.C. Circuit panel rejects TikTok and ByteDance's First Amendment challenge, leaving the popular video platform weeks away from a potential nationwide ban unless the Supreme Court intervenes.",
+  "content": [
+    "WASHINGTON — The U.S. Court of Appeals for the District of Columbia Circuit dealt a sweeping legal defeat to TikTok and its Beijing-based parent company ByteDance on Friday, unanimously upholding the bipartisan federal statute requiring the Chinese firm to divest its American operations by January 19 or face an effective nationwide ban. Writing for the three-judge panel, Senior Circuit Judge Douglas Ginsburg concluded that the Protecting Americans from Foreign Adversary Controlled Applications Act survives strict constitutional scrutiny because Congress acted on compelling national security concerns rather than suppressing protected speech.",
+    "Passed overwhelmingly by Congress and signed into law by President Joe Biden in April, the measure mandates that U.S. app stores operated by Apple and Google, along with cloud hosting providers, cease distributing or updating TikTok unless ByteDance completes a qualified divestiture severing operational ties with China. TikTok, joined by a coalition of American content creators, sued the Justice Department arguing that banning a platform used by more than 170 million Americans violates the First Amendment's guarantee of free expression.",
+    "In a 67-page opinion, Judge Ginsburg—joined by Chief Judge Sri Srinivasan and Judge Neomi Rao—rejected that argument, emphasizing that the government's dual national security justifications are narrowly tailored. The panel credited classified and public intelligence findings warning that China's government could compel ByteDance to hand over sensitive behavioral data on tens of millions of U.S. citizens or covertly manipulate TikTok's recommendation algorithm during geopolitical crises.",
+    "TikTok spokesperson Michael Hughes swiftly condemned the ruling and announced the company's intention to seek immediate emergency review from the U.S. Supreme Court. Legal scholars noted that the compressed timeline leaves the justices with barely six weeks to decide whether to grant an emergency injunction before the January 19 statutory deadline—just one day before President-elect Donald Trump's inauguration.",
+    "Adding further political intrigue to the high-stakes dispute, Trump—who previously sought to ban TikTok during his first term before reversing course during the 2024 campaign—has pledged to 'save TikTok' upon returning to the White House. Still, constitutional experts point out that absent a Supreme Court stay or formal legislative repeal by Congress, the federal law leaves little executive discretion unless ByteDance initiates a verifiable sale."
+  ],
+  "categoryId": "cat-1",
+  "authorId": "auth-1",
+  "image": "/uploads/news/tiktok-dc-circuit-ban-appeal-2026.jpg",
+  "publishedAt": "2026-12-06T18:00:00.000Z",
+  "readingTime": 7,
+  "featured": false,
+  "trending": true,
+  "tags": [
+    "TikTok Ban",
+    "ByteDance",
+    "D.C. Circuit",
+    "Supreme Court",
+    "First Amendment",
+    "National Security",
+    "Department of Justice",
+    "Politics",
+    "US Politics"
+  ]
+},
+  {
+  "id": "art-2026-12-07-apple-prepares-ios-18-2-rollout-chatgpt-visual-intelligence",
+  "slug": "apple-prepares-ios-18-2-rollout-chatgpt-integration-visual-intelligence",
+  "title": "Apple Prepares iOS 18.2 Rollout Featuring System-Wide ChatGPT Integration and Visual Intelligence Tools",
+  "excerpt": "Cupertino readies its second major wave of Apple Intelligence features for iPhone 16 and iPhone 15 Pro users, bringing OpenAI's ChatGPT directly into Siri, Writing Tools, and Camera Control.",
+  "content": [
+    "CUPERTINO, Calif. — Apple is finalizing the public rollout of iOS 18.2, iPadOS 18.2, and macOS Sequoia 15.2 following the release of its final release-candidate software builds to developers, marking the most consequential expansion of the company's Apple Intelligence suite to date. Headlined by native, system-wide integration with OpenAI's ChatGPT alongside new generative imagery tools, the upcoming update represents Apple's largest push yet to embed generative artificial intelligence directly into everyday smartphone workflows.",
+    "Under the new architecture, whenever a user asks Siri a complex, open-ended question, analyzes a dense PDF document, or seeks creative drafting help inside Apple's Writing Tools, Siri can seamlessly hand off the request to ChatGPT after requesting explicit user permission. Crucially, Apple emphasized strong privacy guardrails: users do not need an OpenAI account to access the integration, IP addresses are obscured, and OpenAI is contractually barred from storing requests or using Apple user queries to train future models unless a user voluntarily links a paid ChatGPT Plus account.",
+    "For owners of the new iPhone 16 lineup, iOS 18.2 also unlocks 'Visual Intelligence' via the dedicated Camera Control button. By pointing the iPhone camera at a neighborhood restaurant, concert flyer, plant species, or landmark and long-pressing the shutter button, users can instantly retrieve operating hours, translate foreign menus, add calendar events, or search Google and ChatGPT for contextual details without opening a separate app.",
+    "Complementing the productivity tools, the update introduces Apple's bespoke creative suite, including 'Image Playground' for generating stylized illustrations from text descriptions and 'Genmoji,' which allows iMessage users to synthesize custom emoji characters directly from the system keyboard. Apple is also expanding localized English support for Apple Intelligence beyond the United States to the United Kingdom, Canada, Australia, New Zealand, and South Africa.",
+    "Wall Street hardware analysts noted that iOS 18.2 arrives at a pivotal moment during the peak December holiday shopping season, potentially accelerating iPhone 16 upgrade cycles among consumers eager to test on-device AI capabilities ahead of further Siri contextual upgrades slated for spring."
+  ],
+  "categoryId": "cat-2",
+  "authorId": "auth-1",
+  "image": "/uploads/news/apple-ios-18-2-chatgpt-intelligence-2026.jpg",
+  "publishedAt": "2026-12-07T10:00:00.000Z",
+  "readingTime": 7,
+  "featured": false,
+  "trending": true,
+  "tags": [
+    "Apple",
+    "iOS 18.2",
+    "Apple Intelligence",
+    "ChatGPT",
+    "Siri",
+    "iPhone 16",
+    "Artificial Intelligence",
+    "Technology",
+    "Consumer Tech"
+  ]
+},
+  {
+  "id": "art-2026-12-06-sp-500-hits-record-high-november-jobs-report-227000",
+  "slug": "sp-500-record-high-us-economy-adds-227000-jobs-november-report",
+  "title": "S&P 500 Hits Record High After U.S. Economy Adds 227,000 Jobs in November, Clearing Path for Fed Rate Cut",
+  "excerpt": "Labor Department data shows healthy hiring rebound following October hurricane and strike disruptions while unemployment edges up to 4.2%, bolstering Wall Street confidence in a December quarter-point reduction.",
+  "content": [
+    "NEW YORK — The S&P 500 and Nasdaq Composite surged to fresh all-time closing records on Friday after the Bureau of Labor Statistics reported that U.S. employers added 227,000 nonfarm payrolls in November, rebounding briskly from a weather- and strike-depressed October reading. The S&P 500 climbed to close at 6,090.27—its 57th record finish of the year—while the tech-heavy Nasdaq rallied nearly 0.8% as investors celebrated what many economists described as a 'Goldilocks' labor report.",
+    "Following an upwardly revised gain of 36,000 jobs in October—when Hurricanes Helene and Milton combined with the Boeing machinists' strike temporarily sidelined tens of thousands of workers—November's hiring rebound slightly exceeded Wall Street consensus forecasts of 215,000 additions. Gains were led by healthcare (+54,000), leisure and hospitality (+53,000), government (+33,000), and social assistance (+19,000), alongside the return of roughly 38,000 aerospace manufacturing workers.",
+    "Equally reassuring to bond traders and Federal Reserve policymakers was the accompanying household survey, which showed the national unemployment rate ticking modestly higher from 4.1% to 4.2% as labor force participation dipped slightly. Average hourly earnings rose 0.4% month-over-month and 4.0% year-over-year, reflecting steady real wage growth for American households without signaling a renewed wage-price inflationary spiral.",
+    "Immediately after the 8:30 a.m. release, futures markets tracked by CME Group boosted implied probabilities of a 25-basis-point interest rate cut at the Federal Reserve's December 17–18 policy meeting above 85%. Benchmark 10-year Treasury yields dipped toward 4.15%, providing a broad tailwind across growth stocks, consumer discretionary retailers, and industrial equities.",
+    "Market strategists at major Wall Street banks noted that the balanced November report gives Federal Reserve Chair Jerome Powell and his colleagues ample cover to deliver one final quarter-point rate cut before year-end, before potentially adopting a more gradual quarterly easing cadence throughout 2025."
+  ],
+  "categoryId": "cat-3",
+  "authorId": "auth-1",
+  "image": "/uploads/news/november-jobs-report-sp500-record-2026.jpg",
+  "publishedAt": "2026-12-06T20:00:00.000Z",
+  "readingTime": 6,
+  "featured": false,
+  "trending": true,
+  "tags": [
+    "S&P 500",
+    "Jobs Report",
+    "US Economy",
+    "Federal Reserve",
+    "Interest Rates",
+    "Wall Street",
+    "Stock Market",
+    "Business",
+    "Unemployment"
+  ]
+},
+  {
+  "id": "art-2026-12-07-notre-dame-cathedral-reopens-historic-paris-ceremony",
+  "slug": "notre-dame-cathedral-reopens-historic-paris-ceremony-five-years-after-fire",
+  "title": "Notre-Dame Cathedral Reopens in Historic Paris Ceremony Five Years After Devastating Fire",
+  "excerpt": "World leaders, dignitaries, and artisans gather along the Seine as the 860-year-old Gothic landmark welcomes worshippers back following an extraordinary €700 million restoration campaign.",
+  "content": [
+    "PARIS — Five and a half years after a catastrophic blaze toppled its iconic spire and shocked onlookers around the globe, Notre-Dame Cathedral formally reopened its monumental oak doors on Saturday evening in a deeply symbolic ceremony uniting world leaders, master craftspeople, and faith leaders along the banks of the Seine. Braving brisk wind and rain, Paris Archbishop Laurent Ulrich struck the cathedral's western portal three times with a wooden crozier carved from charred 2019 roof beams, awakening the building's thunderous 8,000-pipe great organ for the first time since the fire.",
+    "French President Emmanuel Macron addressed the historic gathering inside the newly luminous limestone nave, expressing profound national gratitude to the more than 2,000 artisans, stonemasons, carpenters, stained-glass conservators, and firefighters who achieved what many engineers initially doubted was possible: completing the structural and artistic restoration within five years. Funded by roughly €846 million in donations from 340,000 contributors across 150 countries, the project scrubbed centuries of soot from the vaulted ceilings and reconstructed the medieval oak roof truss using 2,000 hand-hewn French oak trees.",
+    "The grand reopening drew a remarkable roster of international dignitaries, including U.S. First Lady Jill Biden, President-elect Donald Trump—making his first foreign trip since winning the November election—Ukrainian President Volodymyr Zelenskyy, Britain's Prince William, and dozens of European heads of state. Prior to the cathedral service, Macron hosted a high-profile three-way diplomatic meeting at the Élysée Palace between Trump and Zelenskyy focused on European security and the war in Ukraine.",
+    "Inside the 12th-century Gothic masterpiece, guests marveled at the radiant white-and-cream Lutetian limestone walls, gleaming gilded chapels, and Viollet-le-Duc's faithfully rebuilt 96-meter timber-and-lead spire crowned with a new golden rooster housing sacred relics. A state-of-the-art hidden misting fire-suppression system has also been woven throughout the attic timbers to ensure the landmark can never again suffer a comparable disaster.",
+    "Following Saturday's ceremonial reopening, Archbishop Ulrich will celebrate the inaugural public Mass on Sunday morning before Notre-Dame resumes welcoming an estimated 14 to 15 million annual visitors and pilgrims from across the world."
+  ],
+  "categoryId": "cat-4",
+  "authorId": "auth-1",
+  "image": "/uploads/news/notre-dame-cathedral-reopening-paris-2026.jpg",
+  "publishedAt": "2026-12-07T19:00:00.000Z",
+  "readingTime": 7,
+  "featured": false,
+  "trending": true,
+  "tags": [
+    "Notre-Dame Cathedral",
+    "Paris",
+    "France",
+    "Emmanuel Macron",
+    "Donald Trump",
+    "Volodymyr Zelenskyy",
+    "World News",
+    "Architecture",
+    "Heritage"
+  ]
+},
+  {
+  "id": "art-2026-12-07-taylor-swift-eras-tour-final-weekend-vancouver-moana-2",
+  "slug": "taylor-swift-eras-tour-final-weekend-vancouver-moana-2-tops-600-million",
+  "title": "Taylor Swift Brings Record-Breaking Eras Tour to Final Weekend in Vancouver as 'Moana 2' Tops $600 Million Globally",
+  "excerpt": "Tens of thousands of fans pack BC Place for the concluding concerts of pop music's highest-grossing tour ever while Disney's animated sequel shatters early December box office benchmarks.",
+  "content": [
+    "VANCOUVER, British Columbia — Global pop icon Taylor Swift stepped onto the stage at BC Place this weekend for the historic final three concerts of 'The Eras Tour,' bringing a triumphant close to a 21-month, 149-show cultural juggernaut spanning five continents. Having kicked off Night 1 on Friday before returning for Saturday's penultimate performance ahead of Sunday night's grand finale, Swift drew more than 160,000 ticketed fans to downtown Vancouver, transforming the Canadian port city into an international hub of friendship bracelets and sequin outfits.",
+    "Since launching in Glendale, Arizona, in March 2023, the three-and-a-half-hour career-spanning spectacle has shattered virtually every financial and attendance benchmark in live entertainment history, becoming the first tour to cross $1 billion—and ultimately surpassing an estimated $2 billion—in gross ticket sales. Municipal tourism officials in Vancouver estimated that the three-night closing residency alone injected more than $150 million into local hotels, restaurants, and transit networks.",
+    "At the multiplexes, meanwhile, North American theatrical momentum showed zero signs of slowing down following Thanksgiving. Walt Disney Animation's 'Moana 2' dominated its second weekend in release, pulling in an estimated $52 million domestically alongside $103.7 million overseas to push its global box office cumulative past $600 million in less than two weeks. The $52 million sophomore domestic haul easily eclipsed 'Frozen II' to set a new all-time record for the post-Thanksgiving weekend frame.",
+    "Right behind 'Moana 2,' Universal's blockbuster musical 'Wicked' continued its extraordinary commercial run in second place, adding roughly $34.9 million domestically to cross $320 million in North America and $455 million worldwide. Paramount's historical epic 'Gladiator II' held third place, pushing its global tally past $368 million.",
+    "Entertainment analysts noted that the dual milestones—Swift closing out the most lucrative concert tour in history alongside 'Moana 2' and 'Wicked' sustaining massive theatrical crowds—demonstrate an unprecedented appetite for shared live and cinematic cultural experiences closing out 2024."
+  ],
+  "categoryId": "cat-5",
+  "authorId": "auth-1",
+  "image": "/uploads/news/taylor-swift-eras-tour-vancouver-finale-2026.jpg",
+  "publishedAt": "2026-12-07T16:30:00.000Z",
+  "readingTime": 6,
+  "featured": false,
+  "trending": true,
+  "tags": [
+    "Taylor Swift",
+    "The Eras Tour",
+    "Vancouver",
+    "Moana 2",
+    "Wicked",
+    "Box Office",
+    "Live Music",
+    "Culture",
+    "Entertainment"
+  ]
+},
+  {
+  "id": "art-2026-12-05-esa-vega-c-rocket-launches-copernicus-sentinel-1c",
+  "slug": "esa-vega-c-rocket-launches-copernicus-sentinel-1c-return-to-flight",
+  "title": "European Vega-C Rocket Successfully Launches Copernicus Sentinel-1C Radar Satellite in Critical Return to Flight",
+  "excerpt": "Nearly two years after a costly launch failure grounded Europe's medium-lift rocket, Arianespace's Vega-C delivers an advanced climate and maritime surveillance spacecraft safely into orbit.",
+  "content": [
+    "KOUROU, French Guiana — Europe's spacefaring ambitions received a vital boost on Thursday when Arianespace's Vega-C rocket roared off its jungle launchpad at Europe's Spaceport in French Guiana, successfully deploying the European Union's Copernicus Sentinel-1C radar Earth-observation satellite into sun-synchronous orbit. The flawless 104-minute ascent marked a pivotal return to flight for the four-stage medium-lift vehicle, which had remained grounded since a December 2022 second-stage nozzle failure destroyed two commercial imaging satellites.",
+    "Operated by the European Space Agency (ESA) on behalf of the European Commission, the 2.3-metric-ton Sentinel-1C spacecraft carries a next-generation C-band synthetic aperture radar (SAR) capable of capturing high-resolution, day-and-night imagery of Earth's land surfaces, polar ice sheets, and oceans regardless of cloud cover or darkness. The satellite restores full two-satellite constellation redundancy alongside Sentinel-1A after Sentinel-1B suffered an unrecoverable power anomaly in late 2021.",
+    "Beyond tracking Amazon deforestation, glacial retreat, and seismic ground deformation after major earthquakes, Sentinel-1C debuts an upgraded Automatic Identification System (AIS) maritime receiver designed to detect illicit fishing fleets, oil spills, and 'dark' sanctioned tankers attempting to disable transponders at sea. Data streamed from the Copernicus fleet is distributed openly and free of charge to climate scientists, disaster-response agencies, and environmental planners worldwide, including U.S. partners at NASA and NOAA.",
+    "For European aerospace officials and prime contractor Avio, the success of Flight VV25 followed an intensive two-year redesign and static-fire requalification of the Zefiro-40 solid rocket motor nozzle. Coupled with the debut flight of Europe's heavy-lift Ariane 6 earlier this summer, the Vega-C triumph restores independent European orbital launch access after years of relying on SpaceX Falcon 9 boosters.",
+    "ESA Director of Earth Observation Programmes Simonetta Cheli hailed the mission as a landmark achievement for European technological sovereignty, confirming that Sentinel-1C's 12-meter radar antenna deployed cleanly in orbit ahead of multi-month instrument calibration."
+  ],
+  "categoryId": "cat-6",
+  "authorId": "auth-1",
+  "image": "/uploads/news/esa-vega-c-sentinel-1c-launch-2026.jpg",
+  "publishedAt": "2026-12-05T22:00:00.000Z",
+  "readingTime": 7,
+  "featured": false,
+  "trending": true,
+  "tags": [
+    "Vega-C",
+    "Sentinel-1C",
+    "European Space Agency",
+    "Copernicus",
+    "Earth Observation",
+    "Space Launch",
+    "Science",
+    "Climate Science",
+    "Aerospace"
+  ]
+},
+  {
+  "id": "art-2026-12-07-oregon-ducks-defeat-penn-state-45-37-win-big-ten-title",
+  "slug": "oregon-ducks-defeat-penn-state-45-37-big-ten-championship-no-1-seed",
+  "title": "Oregon Ducks Defeat Penn State 45-37 to Win Big Ten Title and Lock Up No. 1 Seed in 12-Team Playoff",
+  "excerpt": "Quarterback Dillon Gabriel throws four touchdown passes in Indianapolis as undefeated Oregon captures the conference crown in its debut Big Ten season, while Georgia outlasts Texas in OT for the SEC title.",
+  "content": [
+    "INDIANAPOLIS — The top-ranked Oregon Ducks completed an unblemished 13-0 regular season and conference championship run on Saturday night, outlasting No. 3 Penn State 45-37 in a high-scoring Big Ten Championship Game shootout at Lucas Oil Stadium. Playing in their debut season in the expanded Big Ten Conference, head coach Dan Lanning's Ducks locked up the undisputed No. 1 overall seed and a coveted first-round bye in the inaugural 12-team College Football Playoff.",
+    "Heisman Trophy finalist Dillon Gabriel directed Oregon's explosive offensive attack with surgical precision, completing 22 of 32 passes for 283 yards and four touchdown strikes—two to standout receiver Tez Johnson, who finished with 11 catches for 181 yards and earned game MVP honors. Running back Jordan James powered Oregon's ground game with 87 rushing yards and two scores, helping the Ducks withstand a furious second-half rally led by Penn State quarterback Drew Allar and running back Nicholas Singleton.",
+    "Leading 31-24 early in the fourth quarter, Oregon delivered a decisive back-to-back blow via a 48-yard touchdown sprint from Kenyon Sadiq—his second score of the night—followed by a 48-yard dagger to Johnson. Although Penn State trimmed the deficit to eight points late and forced a tense finish, cornerback Nikko Reed intercepted Allar with under two minutes remaining to seal the victory.",
+    "Earlier on Championship Saturday in Atlanta, No. 5 Georgia rallied from a halftime deficit behind backup quarterback Gunner Stockton—who stepped in after starter Carson Beck suffered an arm injury—to defeat No. 2 Texas 22-19 in overtime for the SEC Championship. Trevor Etienne's 4-yard touchdown plunge in the extra frame secured Georgia a first-round playoff bye alongside Oregon.",
+    "Elsewhere across the weekend's title slate, Boise State captured the Mountain West championship behind Ashton Jeanty's 209 rushing yards, Arizona State dominated Iowa State 45-19 in the Big 12 title game, and Clemson stunned SMU on a walk-off 56-yard field goal in the ACC Championship—setting the stage for Sunday's dramatic Selection Day bracket reveal."
+  ],
+  "categoryId": "cat-7",
+  "authorId": "auth-1",
+  "image": "/uploads/news/oregon-penn-state-big-ten-championship-2026.jpg",
+  "publishedAt": "2026-12-07T06:30:00.000Z",
+  "readingTime": 6,
+  "featured": false,
+  "trending": true,
+  "tags": [
+    "Oregon Ducks",
+    "Penn State",
+    "Big Ten Championship",
+    "College Football Playoff",
+    "Dillon Gabriel",
+    "Georgia Bulldogs",
+    "NCAA Football",
+    "Sports",
+    "Lucas Oil Stadium"
+  ]
+},
+  {
+  "id": "art-2026-12-06-california-quarantines-raw-milk-producer-h5n1-bird-flu",
+  "slug": "california-quarantines-raw-milk-producer-after-h5n1-bird-flu-detections",
+  "title": "California Quarantines Raw Milk Producer After H5N1 Bird Flu Virus Detected in Expanded Retail Samples",
+  "excerpt": "State agricultural and public health regulators suspend distribution of unpasteurized dairy products from Fresno-based Raw Farm LLC following multiple positive avian influenza tests.",
+  "content": [
+    "SACRAMENTO, Calif. — California public health and agricultural regulators imposed an official quarantine on Fresno-based dairy producer Raw Farm LLC this week after state laboratory testing detected live Highly Pathogenic Avian Influenza (H5N1) virus in multiple retail raw milk samples, bulk dairy storage tanks, and bottling lines. The quarantine order immediately suspends distribution of all raw whole milk, cream, butter, cheese, and kefir produced by the Central Valley operation, one of the largest unpasteurized dairy suppliers in the United States.",
+    "Simultaneously, Raw Farm expanded a voluntary statewide recall covering all raw whole milk and cream products packaged between November 9 and November 27 (bearing lot codes 20241109 through 20241127). The California Department of Public Health (CDPH) and the California Department of Food and Agriculture (CDFA) urged consumers who purchased affected bottles at grocery chains or farmers' markets—as well as pet owners who bought raw pet-food kefir toppers—to immediately discard or return the items.",
+    "While state epidemiologists confirmed that no human H5N1 infections have been directly linked to consuming the recalled raw milk to date, the viral detections underscore the rapid spread of bird flu across California's massive dairy sector. More than 500 commercial dairy herds in the state have tested positive since late August, driving the majority of the nation's roughly 58 confirmed human H5N1 cases, nearly all involving dairy or poultry workers exposed to infected animals.",
+    "Public health authorities reiterated that commercial pasteurization—heating milk to a specified temperature for a brief duration—completely destroys the H5N1 virus, keeping standard grocery-store pasteurized milk and dairy products entirely safe. Conversely, laboratory studies published by federal researchers show H5N1 can remain viable and infectious in unpasteurized raw milk for days, posing serious risks to humans and domestic cats.",
+    "In parallel, the U.S. Department of Agriculture announced a new federal order establishing mandatory nationwide bulk-milk testing across commercial processing silos, aiming to contain interstate transmission and safeguard agricultural workers as winter migratory bird patterns peak."
+  ],
+  "categoryId": "cat-8",
+  "authorId": "auth-1",
+  "image": "/uploads/news/california-raw-milk-quarantine-h5n1-2026.jpg",
+  "publishedAt": "2026-12-06T16:00:00.000Z",
+  "readingTime": 7,
+  "featured": false,
+  "trending": true,
+  "tags": [
+    "Bird Flu",
+    "H5N1",
+    "Raw Milk Recall",
+    "California",
+    "CDPH",
+    "USDA",
+    "Public Health",
+    "Health",
+    "Food Safety"
+  ]
+},
+  {
+  "id": "art-2026-12-05-magnitude-7-0-earthquake-northern-california-tsunami-warning",
+  "slug": "magnitude-7-0-earthquake-strikes-northern-california-coast-tsunami-warning",
+  "title": "Powerful Magnitude 7.0 Earthquake Strikes Off Northern California Coast, Triggering Brief West Coast Tsunami Warning",
+  "excerpt": "A strong offshore tremor near Cape Mendocino rattles communities from Eureka to San Francisco and prompts emergency evacuation alerts for nearly five million coastal residents before being canceled.",
+  "content": [
+    "EUREKA, Calif. — A powerful magnitude 7.0 earthquake struck off the rugged coast of Northern California on Thursday morning, jolting communities across Humboldt County and sending rolling tremors hundreds of miles south into the San Francisco Bay Area. According to the U.S. Geological Survey (USGS), the shallow quake hit at 10:44 a.m. Pacific Time roughly 60 miles southwest of Ferndale near Cape Mendocino, along the geologically active Mendocino Triple Junction where three tectonic plates converge.",
+    "Within minutes of the mainshock, the National Tsunami Warning Center issued an urgent tsunami warning spanning more than 500 miles of Pacific coastline—from Davenport, California, just north of Santa Cruz, all the way up to the Oregon-California border and extending into southern coastal Oregon. Emergency alert sirens and Wireless Emergency Alerts buzzed simultaneously across smartphones for an estimated 4.7 million residents, prompting Bay Area Rapid Transit (BART) to temporarily halt underwater Transbay Tube trains and forcing coastal schools and hospitals from Crescent City to San Francisco to evacuate low-lying zones.",
+    "Fortunately, ocean-bottom pressure buoys and coastal tide gauges detected no destructive sea-level surges, and federal meteorologists canceled the tsunami warning roughly 75 minutes later after confirming that the horizontal strike-slip fault rupture had not displaced significant vertical ocean water. Emergency crews across Humboldt County reported scattered power outages, shattered storefront windows, and minor structural damage in Ferndale and Rio Dell, though zero fatalities or critical injuries were recorded.",
+    "Seismologists at Caltech and the USGS noted that the offshore Mendocino fault zone frequently produces energetic strike-slip earthquakes capable of generating dozens of felt aftershocks—including a magnitude 5.8 tremor recorded near Cobb, California, minutes later—while generally carrying lower tsunami risk than vertical subduction-zone megaquakes along the Cascadia Subduction Zone just to the north.",
+    "California Governor Gavin Newsom declared a state of emergency for affected northern counties to mobilize state disaster resources, praising rapid public compliance with evacuation protocols as a vital real-world stress test of West Coast ShakeAlert early-warning systems."
+  ],
+  "categoryId": "cat-9",
+  "authorId": "auth-1",
+  "image": "/uploads/news/california-7-0-earthquake-tsunami-warning-2026.jpg",
+  "publishedAt": "2026-12-05T19:30:00.000Z",
+  "readingTime": 7,
+  "featured": false,
+  "trending": true,
+  "tags": [
+    "California Earthquake",
+    "Tsunami Warning",
+    "USGS",
+    "Cape Mendocino",
+    "Humboldt County",
+    "San Francisco",
+    "Breaking News",
+    "US News",
+    "Natural Disaster"
+  ]
+},
+  {
   "id": "art-2026-12-04-trump-nominates-paul-atkins-sec-chair-pentagon-options",
   "slug": "trump-nominates-paul-atkins-sec-chair-transition-evaluates-pentagon-options",
   "title": "President-Elect Donald Trump Nominates Paul Atkins as SEC Chair as Transition Evaluates Pentagon Options",
