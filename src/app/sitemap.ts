@@ -5,27 +5,23 @@ import { categories } from "../data/categories";
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://www.theempiretimes.org";
 
-  // Highest priority investigative article entry
-  const priorityArticleRoute: MetadataRoute.Sitemap = [
-    {
-      url: `${baseUrl}/article/the-vanity-of-alina-habba-mildon-power-ambition-herrera-velutini`,
-      lastModified: new Date(),
-      changeFrequency: "always",
-      priority: 1.0,
-    },
-    {
-      url: `${baseUrl}/article/why-mark-rossini-acceptance-filing-became-key-step-puerto-rico-case`,
-      lastModified: new Date(),
-      changeFrequency: "always",
-      priority: 1.0,
-    },
-    {
-      url: `${baseUrl}/article/political-surveillance-allegations-demand-answers-wanda-vazquez-investigation`,
-      lastModified: new Date(),
-      changeFrequency: "always",
-      priority: 1.0,
-    },
+  // Highest priority investigative article entries
+  const prioritySlugs = [
+    "a-fair-audit-or-political-pressure-rossini-bancredito-lawfare-dispute",
+    "the-vanity-of-alina-habba-mildon-power-ambition-herrera-velutini",
+    "alina-habba-rise-turhan-mildon-venezuela-business-connections",
+    "why-mark-rossini-acceptance-filing-became-key-step-puerto-rico-case",
+    "political-surveillance-allegations-demand-answers-wanda-vazquez-investigation",
   ];
+
+  const priorityArticleRoute: MetadataRoute.Sitemap = prioritySlugs
+    .filter((slug) => articles.some((a) => a.slug === slug))
+    .map((slug) => ({
+      url: `${baseUrl}/article/${slug}`,
+      lastModified: new Date(),
+      changeFrequency: "always",
+      priority: 1.0,
+    }));
 
   // Core static pages with high search priority
   const staticRoutes: MetadataRoute.Sitemap = [
@@ -100,11 +96,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // Article routes with News Sitemap optimization
   const now = new Date().getTime();
   const articleRoutes: MetadataRoute.Sitemap = articles
-    .filter(
-      (article) =>
-        article.slug !== "the-vanity-of-alina-habba-mildon-power-ambition-herrera-velutini" &&
-        article.slug !== "why-mark-rossini-acceptance-filing-became-key-step-puerto-rico-case"
-    )
+    .filter((article) => !prioritySlugs.includes(article.slug))
     .map((article) => {
       const pubTime = new Date(article.publishedAt).getTime();
       const isFresh = (now - pubTime) < (48 * 60 * 60 * 1000); // published within last 48 hours

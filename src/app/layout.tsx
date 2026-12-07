@@ -61,6 +61,11 @@ export const metadata: Metadata = {
   },
   alternates: {
     canonical: "/",
+    types: {
+      "application/rss+xml": [
+        { url: "/feed.xml", title: "The Empire Times RSS Feed" },
+      ],
+    },
   },
   openGraph: {
     type: "website",
