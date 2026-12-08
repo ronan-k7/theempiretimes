@@ -71,6 +71,285 @@ export const articles: Article[] = [
   ]
 },
   {
+  "id": "art-2026-12-08-trump-meet-the-press-tariffs-immigration-jan-6",
+  "slug": "trump-defends-tariff-plans-immigration-overhaul-meet-the-press-interview",
+  "title": "President-Elect Donald Trump Defends Tariff Plans, Immigration Overhaul, and Jan. 6 Review in First Post-Election Network Interview",
+  "excerpt": "In a wide-ranging sit-down with NBC's Kristen Welker, Donald Trump outlines day-one executive actions on border security, birthright citizenship, and trade tariffs while expressing openness to a Dreamers deal.",
+  "content": [
+    "WASHINGTON — President-elect Donald Trump laid out an ambitious blueprint for his return to the Oval Office on Sunday during an exclusive interview on NBC News' 'Meet the Press,' his first broadcast network appearance since winning November's presidential election. Speaking with moderator Kristen Welker from Mar-a-Lago, Trump defended his sweeping proposals on import tariffs, mass deportations, and federal pardons while insisting his administration's overriding priority will be lowering everyday consumer prices rather than pursuing political retribution.",
+    "Asked about economic forecasts warning that broad new tariffs on imports from Mexico, Canada, and China could raise household grocery and retail costs, Trump pushed back vigorously, arguing that tariffs represent 'the most beautiful word' in economic policy and have historically strengthened American manufacturing. While acknowledging he cannot guarantee prices will never fluctuate, Trump maintained that aggressive trade leverage will compel foreign corporations to relocate factory production inside the United States.",
+    "On immigration, Trump reaffirmed his commitment to launching sweeping deportation operations on day one, prioritizing undocumented immigrants with felony criminal convictions before expanding enforcement nationwide. At the same time, he struck a surprisingly conciliatory note regarding 'Dreamers'—young immigrants brought to the United States as children under the Deferred Action for Childhood Arrivals (DACA) program—telling Welker he hopes to work with congressional Democrats on a bipartisan legislative compromise allowing them to remain legally.",
+    "Trump also reiterated his intention to challenge automatic birthright citizenship for children born on U.S. soil to undocumented parents, acknowledging that executive action will likely face immediate constitutional litigation under the Fourteenth Amendment. Addressing January 6 Capitol riot prosecutions, Trump indicated he plans to review clemency on his first day in office while stating he would not direct the FBI or Justice Department to target political rivals.",
+    "Political analysts across Washington noted that the prime-time interview offered the clearest preview yet of the incoming administration's legislative strategy, combining hardline border and trade pledges with targeted overtures to lawmakers ahead of the 119th Congress."
+  ],
+  "categoryId": "cat-1",
+  "authorId": "auth-1",
+  "image": "/uploads/news/trump-meet-the-press-tariffs-immigration-2026.jpg",
+  "publishedAt": "2026-12-08T13:00:00.000Z",
+  "readingTime": 7,
+  "featured": false,
+  "trending": true,
+  "tags": [
+    "Donald Trump",
+    "Meet the Press",
+    "Tariffs",
+    "Immigration",
+    "Birthright Citizenship",
+    "DACA",
+    "US Politics",
+    "Politics",
+    "White House"
+  ]
+},
+  {
+  "id": "art-2026-12-08-google-unveils-willow-105-qubit-quantum-chip-breakthrough",
+  "slug": "google-unveils-willow-105-qubit-quantum-chip-error-correction-breakthrough",
+  "title": "Google Unveils Breakthrough 105-Qubit 'Willow' Quantum Chip Capable of Solving Five-Minute Benchmark Beyond Supercomputers",
+  "excerpt": "Published in Nature, Google Quantum AI demonstrates exponential error reduction as qubits scale up—solving a complex calculation in under five minutes that would take classical supercomputers 10 septillion years.",
+  "content": [
+    "SANTA BARBARA, Calif. — Google Quantum AI announced a watershed milestone in quantum computing on Monday with the unveiling of 'Willow,' a state-of-the-art 105-qubit superconducting quantum processor that solves one of the field's longest-standing physics challenges. In peer-reviewed research published in the journal Nature, Google engineers demonstrated for the first time that adding more physical qubits to a quantum system can exponentially reduce error rates rather than compounding noise—crossing a critical threshold sought by physicists for nearly thirty years.",
+    "Because quantum bits, or qubits, are extraordinarily fragile and prone to interference from subtle thermal fluctuations or electromagnetic radiation, scaling up quantum chips historically introduced more errors than computing power. Using surface-code error correction arrays inside Willow's cryogenically cooled dilution refrigerator, researchers led by Hartmut Neven proved that expanding from a 3x3 to a 5x5 and 7x7 qubit grid cut error rates cleanly in half at each step, achieving 'below-threshold' fault tolerance.",
+    "To showcase Willow's computational leap, Google executed the standard Random Circuit Sampling (RCS) benchmark. Willow completed the calculation in under five minutes—a mathematical problem that Google estimates would take Frontier, one of the world's fastest classical supercomputers, approximately 10 septillion years (far exceeding the age of the known universe) to finish.",
+    "Technology executives and academic physicists hailed the achievement as a pivotal bridge from experimental laboratory devices toward practical, fault-tolerant quantum machines. Over the coming decade, scalable quantum computers could revolutionize battery chemistry for electric vehicles, accelerate fusion energy modeling, and simulate complex molecular interactions for pharmaceutical drug discovery that remain intractable for conventional silicon GPUs.",
+    "Security researchers also noted that while Willow does not yet possess the millions of logical qubits required to break modern RSA public-key encryption, the rapid pace of error-correction progress underscores the urgency for U.S. government agencies and financial institutions to adopt post-quantum cryptography standards."
+  ],
+  "categoryId": "cat-2",
+  "authorId": "auth-1",
+  "image": "/uploads/news/google-quantum-willow-chip-breakthrough-2026.jpg",
+  "publishedAt": "2026-12-08T15:00:00.000Z",
+  "readingTime": 7,
+  "featured": false,
+  "trending": true,
+  "tags": [
+    "Google",
+    "Willow Quantum Chip",
+    "Quantum Computing",
+    "Nature Journal",
+    "Quantum Error Correction",
+    "Supercomputing",
+    "Technology",
+    "Silicon Valley",
+    "Semiconductors"
+  ]
+},
+  {
+  "id": "art-2026-12-08-omnicom-agrees-acquire-interpublic-ipg-16-billion-merger",
+  "slug": "omnicom-group-agrees-acquire-interpublic-ipg-16-billion-advertising-merger",
+  "title": "Omnicom Group Agrees to Acquire Rival Interpublic Group in Blockbuster $16.7 Billion Advertising Mega-Merger",
+  "excerpt": "Two of Madison Avenue's largest agency networks combine in an all-stock deal to create the world's biggest advertising powerhouse capable of competing against Big Tech AI ad platforms.",
+  "content": [
+    "NEW YORK — Madison Avenue's global advertising landscape is undergoing a historic realignment after Omnicom Group announced a definitive agreement on Monday to acquire longtime rival Interpublic Group of Companies (IPG) in a blockbuster all-stock transaction valued at approximately $16.7 billion including assumed debt. The mega-merger unites the world's third- and fourth-largest advertising holding companies, creating a new industry titan generating more than $25 billion in combined annual revenue and surpassing Britain's WPP and France's Publicis Groupe.",
+    "Under the terms unanimously approved by both corporate boards, IPG shareholders will receive 0.344 shares of Omnicom common stock for each IPG share held, leaving existing Omnicom investors with roughly 60.6% ownership of the combined entity and IPG shareholders with 39.4%. Omnicom Chief Executive Officer John Wren will continue serving as chairman and CEO of the combined company, while IPG Chief Executive Philippe Krakowsky will step into the role of co-president and chief operating officer.",
+    "Corporate executives framed the tie-up as a strategic necessity to counter the overwhelming market dominance of Silicon Valley digital advertising juggernauts such as Google, Meta, and Amazon. By pooling vast consumer data graphs, Omnicom's proprietary 'Omni' marketing platform, and creative agencies including BBDO, DDB, McCann, and FCB, the merged firm aims to achieve $750 million in annual cost synergies while financing massive investments in generative AI campaign automation.",
+    "Shares of Interpublic surged more than 10% in early Monday trading on the New York Stock Exchange, while Omnicom stock dipped modestly as Wall Street analysts weighed integration timelines. Because the deal consolidates two major media-buying networks overseeing tens of billions in global corporate ad budgets, antitrust experts expect rigorous scrutiny from the U.S. Federal Trade Commission and European Union competition regulators.",
+    "Targeting completion in the second half of 2025, the Omnicom-IPG combination marks the largest consolidation in the advertising industry since the aborted 2013 Publicis-Omnicom merger attempt, signaling a new era of scale-driven competition across global media."
+  ],
+  "categoryId": "cat-3",
+  "authorId": "auth-1",
+  "image": "/uploads/news/omnicom-interpublic-ipg-16-billion-merger-2026.jpg",
+  "publishedAt": "2026-12-08T14:30:00.000Z",
+  "readingTime": 7,
+  "featured": false,
+  "trending": true,
+  "tags": [
+    "Omnicom Group",
+    "Interpublic Group",
+    "IPG",
+    "Madison Avenue",
+    "M&A",
+    "Advertising Industry",
+    "Wall Street",
+    "Business",
+    "Antitrust"
+  ]
+},
+  {
+  "id": "art-2026-12-08-bashar-al-assad-regime-collapses-damascus-falls-syria",
+  "slug": "bashar-al-assad-regime-collapses-syrian-opposition-forces-enter-damascus",
+  "title": "Bashar al-Assad's Regime Collapses as Syrian Opposition Forces Enter Damascus, Ending Five Decades of Family Rule",
+  "excerpt": "Rebel fighters sweep into the Syrian capital virtually unopposed as government troops disintegrate and Assad flees to Moscow, bringing an abrupt end to a 13-year civil war.",
+  "content": [
+    "DAMASCUS, Syria — In a stunning geopolitical earthquake that transforms the map of the Middle East, Syrian opposition forces swept into Damascus early Sunday morning, toppling President Bashar al-Assad and bringing an abrupt end to more than five decades of iron-fisted Assad family rule. Within hours of rebel units entering the capital's central squares virtually unopposed, Russian state agencies confirmed that Assad had resigned and fled Syria by aircraft to Moscow, where he and his family were granted asylum.",
+    "The collapse of the Ba'athist state followed an astonishing 11-day blitzkrieg led by Hay'at Tahrir al-Sham (HTS) and allied factions from northwestern Syria, which captured Aleppo, Hama, and Homs in rapid succession before converging on Damascus alongside southern rebel brigades. Facing catastrophic morale collapse and depleted support from traditional allies Russia and Iran, Syrian Arab Army units abandoned armored checkpoints and military bases across the capital.",
+    "Jubilant crowds flooded Umayyad Square, waving the three-starred Syrian independence flag, tearing down monuments of Hafez and Bashar al-Assad, and celebrating outside the notorious Sednaya military prison after opposition fighters threw open cell doors to free thousands of political detainees. Prime Minister Mohammad Ghazi al-Jalali remained in Damascus and pledged cooperation to ensure an orderly handover of public institutions to transitional authorities.",
+    "In Washington, President Joe Biden described Assad's ouster as a 'historic opportunity for the long-suffering people of Syria' while announcing that U.S. forces had conducted precision airstrikes against Islamic State (ISIS) camps in central Syria to prevent extremist groups from exploiting the security vacuum. Regional powers including Turkey, Israel, Jordan, and Gulf Arab states moved quickly to secure border zones and assess the new leadership led by HTS commander Ahmed al-Sharaa.",
+    "While celebrations reverberated across Syrian diaspora communities worldwide, United Nations envoys urged rival armed groups to protect minority communities, safeguard chemical weapons stockpiles, and establish an inclusive constitutional transition after 13 years of devastating civil war."
+  ],
+  "categoryId": "cat-4",
+  "authorId": "auth-1",
+  "image": "/uploads/news/syria-assad-regime-collapses-damascus-2026.jpg",
+  "publishedAt": "2026-12-08T11:00:00.000Z",
+  "readingTime": 7,
+  "featured": false,
+  "trending": true,
+  "tags": [
+    "Syria",
+    "Damascus",
+    "Bashar al-Assad",
+    "Middle East",
+    "HTS",
+    "Regime Collapse",
+    "World News",
+    "Foreign Policy",
+    "International Security"
+  ]
+},
+  {
+  "id": "art-2026-12-08-golden-globes-emilia-perez-the-brutalist-lead-nominations",
+  "slug": "emilia-perez-and-the-brutalist-lead-82nd-golden-globe-award-nominations",
+  "title": "'Emilia Pérez' and 'The Brutalist' Lead 82nd Golden Globe Award Nominations as Netflix and Indie Studios Surge",
+  "excerpt": "Jacques Audiard's bold musical crime drama earns a record-setting 10 nods ahead of Brady Corbet's postwar epic, 'Conclave,' and 'Wicked' in a fiercely competitive Hollywood awards field.",
+  "content": [
+    "BEVERLY HILLS, Calif. — The 82nd annual Golden Globe Awards unveiled its 2025 film and television nominations on Monday morning, placing Netflix's daring Spanish-language musical crime drama 'Emilia Pérez' at the top of the leaderboard with an extraordinary 10 nominations. Directed by French auteur Jacques Audiard, the film shattered the Golden Globes' all-time record for a comedy or musical feature, earning nods across Best Motion Picture, Best Director, Best Screenplay, and acting recognition for Karla Sofía Gascón, Zoe Saldaña, and Selena Gomez.",
+    "Close behind in the drama categories, Brady Corbet's monumental 3.5-hour postwar architectural epic 'The Brutalist'—distributed by A24—secured seven major nominations, including Best Motion Picture – Drama, Best Director, and acting honors for Adrien Brody, Felicity Jones, and Guy Pearce. Papal thriller 'Conclave' followed with six nominations, while Sean Baker's Palme d'Or winner 'Anora' and Universal's box-office sensation 'Wicked' earned five and four nods respectively, highlighting a remarkably diverse year for both studio musicals and independent cinema.",
+    "In a star-studded Best Actress – Drama lineup, Angelina Jolie ('Maria'), Nicole Kidman ('Babygirl'), Kate Winslet ('Lee'), Tilda Swinton ('The Room Next Door'), Pamela Anderson ('The Last Showgirl'), and Fernanda Torres ('I'm Still Here') will square off in one of the tightest races in years. Meanwhile, 'Dune: Part Two,' 'A Complete Unknown,' 'Nickel Boys,' and 'September 5' rounded out the Best Drama Picture slate, while Cynthia Erivo and Ariana Grande both earned acting nominations for 'Wicked.'",
+    "On the television side, FX's acclaimed kitchen drama 'The Bear' led all series contenders with five nominations, followed closely by Hulu's 'Only Murders in the Building' and FX's historical epic 'Shōgun' with four apiece. Netflix dominated overall distributor tallies with 36 total nominations across film and television, signaling strong awards-season momentum ahead of winter guild ballots.",
+    "Comedian Nikki Glaser is set to host the 82nd Golden Globe Awards ceremony live from the Beverly Hilton on January 5, 2025, marking a crucial televised barometer ahead of Academy Award nomination voting later in the month."
+  ],
+  "categoryId": "cat-5",
+  "authorId": "auth-1",
+  "image": "/uploads/news/golden-globes-emilia-perez-brutalist-2026.jpg",
+  "publishedAt": "2026-12-08T16:00:00.000Z",
+  "readingTime": 6,
+  "featured": false,
+  "trending": true,
+  "tags": [
+    "Golden Globes",
+    "Emilia Perez",
+    "The Brutalist",
+    "Zoe Saldana",
+    "Netflix",
+    "Wicked",
+    "Awards Season",
+    "Culture",
+    "Hollywood"
+  ]
+},
+  {
+  "id": "art-2026-12-08-blue-origin-prepares-new-glenn-heavy-lift-rocket-maiden-launch",
+  "slug": "blue-origin-prepares-new-glenn-heavy-lift-rocket-maiden-orbital-launch",
+  "title": "Blue Origin Prepares Towering New Glenn Heavy-Lift Rocket for Maiden Orbital Launch at Cape Canaveral",
+  "excerpt": "Jeff Bezos's aerospace venture completes key integration milestones at Launch Complex 36 as its 320-foot reusable booster nears a historic first flight to challenge SpaceX's orbital dominance.",
+  "content": [
+    "CAPE CANAVERAL, Fla. — Aerospace company Blue Origin has moved into final pre-launch preparations at Cape Canaveral Space Force Station for the highly anticipated maiden orbital flight of New Glenn, a towering 320-foot heavy-lift rocket engineered to rival SpaceX's Falcon Heavy and Starship architectures. Standing upright at Launch Complex 36 following full-stack integration of its first and second stages, the massive vehicle represents a pivotal milestone after more than a decade of secretive engineering led by founder Jeff Bezos.",
+    "Named in honor of pioneering Mercury astronaut John Glenn, the two-stage rocket is powered by seven liquid-methane-fueled BE-4 main engines generating 3.85 million pounds of thrust at liftoff—nearly double the lift capacity of SpaceX's workhorse Falcon 9. Equally crucial to Blue Origin's commercial economics, New Glenn's 189-foot first-stage booster is designed to fly autonomously back through Earth's atmosphere and touch down vertically on an ocean-going recovery vessel named Jacklyn stationed hundreds of miles downrange in the Atlantic.",
+    "For its inaugural NG-1 certification flight, New Glenn will carry Blue Origin's Blue Ring Pathfinder payload—a specialized orbital logistics and spacecraft-hosting demonstrator built to test next-generation in-space communications, power distribution, and flight computing for future national security and commercial missions. Successfully completing the NG-1 flight is also mandatory to certify New Glenn for high-priority U.S. Space Force national security launches.",
+    "Beyond defense contracts, Blue Origin holds billions of dollars in commercial launch backlog, including dozens of missions deploying Amazon's Project Kuiper broadband internet constellation as well as NASA's twin ESCAPADE Mars magnetosphere orbiters. Aerospace analysts noted that a successful New Glenn debut would finally give American satellite operators and the Pentagon a true heavy-lift reusable competitor to SpaceX.",
+    "With final tanking wet-dress rehearsals and static hot-fire engine tests clearing critical Federal Aviation Administration (FAA) licensing checkpoints, launch teams are targeting an initial orbital launch window before year-end."
+  ],
+  "categoryId": "cat-6",
+  "authorId": "auth-1",
+  "image": "/uploads/news/blue-origin-new-glenn-cape-canaveral-2026.jpg",
+  "publishedAt": "2026-12-08T10:30:00.000Z",
+  "readingTime": 7,
+  "featured": false,
+  "trending": true,
+  "tags": [
+    "Blue Origin",
+    "New Glenn",
+    "Cape Canaveral",
+    "Jeff Bezos",
+    "Space Launch",
+    "Reusable Rocket",
+    "Science",
+    "Aerospace",
+    "SpaceX"
+  ]
+},
+  {
+  "id": "art-2026-12-08-juan-soto-agrees-historic-15-year-765-million-mets-contract",
+  "slug": "juan-soto-agrees-historic-15-year-765-million-contract-new-york-mets",
+  "title": "Juan Soto Agrees to Historic 15-Year, $765 Million Contract with New York Mets in Largest Deal in Sports History",
+  "excerpt": "The 26-year-old generational slugger leaves the crosstown Yankees for Queens in an unprecedented $51 million-per-year agreement with zero deferred money and escalators reaching $805 million.",
+  "content": [
+    "NEW YORK — Superstar outfielder Juan Soto has shattered the financial record book of professional athletics, agreeing late Sunday night to a historic 15-year, $765 million contract with the New York Mets. Brokered between billionaire Mets owner Steve Cohen and super-agent Scott Boras, the landmark free-agent deal eclipses Shohei Ohtani's $700 million agreement with the Los Angeles Dodgers by $65 million—and carries no deferred compensation, making its present-day economic value unmatched in Major League Baseball history.",
+    "Averaging an astonishing $51 million per season and including a $75 million signing bonus alongside a full no-trade clause, the crosstown blockbuster marks a seismic power shift in New York baseball just weeks after Soto helped power the New York Yankees to the 2024 World Series. The Yankees reportedly pushed their final offer to 16 years and $760 million ($47.5 million annually) before Cohen outbid his Bronx rivals to anchor Queens' lineup around the 26-year-old four-time All-Star and World Series champion.",
+    "Under the intricate terms of the agreement, Soto holds a player opt-out clause following the 2029 season. However, the Mets secured a unique mechanism allowing the franchise to void that opt-out by raising his annual salary by $4 million across the remaining ten years—a provision that would push the total guarantee to a staggering $805 million through 2039.",
+    "Coming off a career-best campaign in which he blasted 41 home runs, drove in 109 runs, and posted a .989 OPS alongside Aaron Judge, Soto brings elite plate discipline and postseason pedigree to a Mets roster coming off an unexpected National League Championship Series run. Pairing Soto alongside shortstop Francisco Lindor and third baseman Mark Vientos immediately positions New York as a premier World Series contender.",
+    "Baseball executives across the league reacted with awe to the rapid escalation of superstar contracts, noting that Steve Cohen's willingness to outspend every franchise in baseball has permanently reset the free-agent market ahead of MLB's Winter Meetings in Dallas."
+  ],
+  "categoryId": "cat-7",
+  "authorId": "auth-1",
+  "image": "/uploads/news/juan-soto-mets-765-million-record-2026.jpg",
+  "publishedAt": "2026-12-08T08:00:00.000Z",
+  "readingTime": 6,
+  "featured": false,
+  "trending": true,
+  "tags": [
+    "Juan Soto",
+    "New York Mets",
+    "New York Yankees",
+    "MLB",
+    "Steve Cohen",
+    "Baseball",
+    "Sports",
+    "Free Agency",
+    "Contract Record"
+  ]
+},
+  {
+  "id": "art-2026-12-07-who-africa-cdc-investigate-respiratory-malaria-outbreak-congo",
+  "slug": "who-africa-cdc-investigate-severe-respiratory-malaria-outbreak-congo",
+  "title": "WHO and Africa CDC Deploy Rapid Response Teams to Investigate Severe Respiratory and Malaria Outbreak in Rural Congo",
+  "excerpt": "International epidemiologists work alongside Congolese health officials in remote Kwango Province to sequence samples after hundreds of flu-like illnesses and dozens of pediatric fatalities raise global vigilance.",
+  "content": [
+    "GENEVA — The World Health Organization (WHO) and the Africa Centres for Disease Control and Prevention (Africa CDC) have deployed specialized rapid-response epidemiological teams to southwestern Democratic Republic of the Congo (DRC) to investigate a cluster of severe undiagnosed illnesses that has infected more than 400 residents and claimed dozens of lives since late October. Concentrated in the remote, rural Panzi health zone of Kwango Province, the outbreak drew intense international attention this week after local authorities reported symptoms including high fever, severe cough, headaches, body aches, and acute anemia.",
+    "Because Panzi lies roughly 48 hours by rough unpaved roads from Kinshasa and lacks advanced local molecular diagnostic laboratories, field teams from the DRC Ministry of Health and WHO carried portable genomic sequencing equipment, blood-culture kits, and rapid malaria assays into the region over the weekend. Early clinical reviews confirmed that children under five years old and residents suffering from acute malnutrition account for the vast majority of severe hospitalizations and deaths.",
+    "In joint briefings, Africa CDC Director General Jean Kaseya and WHO emergency officials urged calm while underscoring the importance of rigorous laboratory confirmation—commonly referred to in pandemic-preparedness protocols as investigating a potential 'Disease X' before ruling out known endemic pathogens. Preliminary epidemiological patterns point strongly toward a convergence of seasonal acute respiratory infections—such as influenza, COVID-19, or RSV—compounded by severe falciparum malaria and widespread food insecurity.",
+    "U.S. public health monitors at the Centers for Disease Control and Prevention (CDC) confirmed they are coordinating closely with international partners in Kinshasa and monitoring regional traveler surveillance protocols, noting zero detected spillover cases outside Kwango Province.",
+    "Medical humanitarian agencies emphasized that regardless of final sequencing results, the crisis underscores the urgent need to bolster primary healthcare clinics, malnutrition therapeutics, and antimalarial supply chains across underserved rural communities in central Africa."
+  ],
+  "categoryId": "cat-8",
+  "authorId": "auth-1",
+  "image": "/uploads/news/who-africa-cdc-congo-outbreak-response-2026.jpg",
+  "publishedAt": "2026-12-07T21:00:00.000Z",
+  "readingTime": 7,
+  "featured": false,
+  "trending": true,
+  "tags": [
+    "WHO",
+    "Africa CDC",
+    "Congo Outbreak",
+    "Public Health",
+    "CDC",
+    "Malaria",
+    "Respiratory Illness",
+    "Health",
+    "Global Health"
+  ]
+},
+  {
+  "id": "art-2026-12-08-new-york-jury-acquits-daniel-penny-subway-chokehold-trial",
+  "slug": "new-york-jury-acquits-daniel-penny-manhattan-subway-chokehold-trial",
+  "title": "New York Jury Acquits Former Marine Daniel Penny in High-Profile Subway Chokehold Trial Following Manslaughter Deadlock",
+  "excerpt": "After Judge Maxwell Wiley dismisses the top second-degree manslaughter count due to jury deadlock, Manhattan jurors find Penny not guilty of criminally negligent homicide in Jordan Neely's 2023 death.",
+  "content": [
+    "NEW YORK — A Manhattan jury on Monday acquitted 26-year-old Marine Corps veteran Daniel Penny of criminally negligent homicide in the May 2023 subway chokehold death of 30-year-old Jordan Neely, bringing a dramatic conclusion to a fiercely watched trial that sparked national debate over urban public safety, homelessness, and mental health care. The not-guilty verdict came just hours after New York State Supreme Court Justice Maxwell Wiley granted a defense motion to dismiss the more serious second-degree manslaughter charge after jurors twice informed the court they were hopelessly deadlocked.",
+    "The high-profile case centered on a tense afternoon encounter aboard a northbound F train in Manhattan on May 1, 2023, when Neely—a former Michael Jackson street impersonator with a documented history of severe mental illness—entered the subway car shouting aggressively and throwing his jacket onto the floor. Witness testimony and cell-phone video showed Penny stepping behind Neely and placing him in a rear-naked chokehold for nearly six minutes until the train halted at Broadway-Lafayette Street, where Neely lost consciousness and later died.",
+    "Throughout the five-week trial, Manhattan prosecutors argued that Penny acted recklessly by continuing to apply lethal neck pressure long after other passengers had exited and Neely stopped moving. Defense attorneys Thomas Kenniff and Steven Raiser countered that Penny stepped forward to protect terrified riders from a perceived imminent threat and did not intend to cause Neely's death, while presenting competing forensic testimony questioning the city medical examiner's cause-of-death findings.",
+    "As the verdict was read inside the crowded Lower Manhattan courtroom, audible applause broke out from supporters seated behind Penny's family, while Neely's father, Andre Zachery, was escorted from the courtroom in grief before calling the outcome unjust during remarks outside the courthouse.",
+    "Demonstrators gathered peacefully outside 100 Centre Street under heavy NYPD presence as city leaders, including Mayor Eric Adams, renewed calls for stronger state mental-health intervention laws and expanded supportive housing across New York City's transit network."
+  ],
+  "categoryId": "cat-9",
+  "authorId": "auth-1",
+  "image": "/uploads/news/daniel-penny-manhattan-subway-trial-verdict-2026.jpg",
+  "publishedAt": "2026-12-08T17:00:00.000Z",
+  "readingTime": 7,
+  "featured": false,
+  "trending": true,
+  "tags": [
+    "Daniel Penny",
+    "Jordan Neely",
+    "New York City",
+    "NYC Subway",
+    "Manhattan Trial",
+    "Verdict",
+    "US News",
+    "Criminal Justice",
+    "Public Safety"
+  ]
+},
+  {
   "id": "art-2026-12-06-federal-appeals-court-upholds-tiktok-ban-divest-law",
   "slug": "federal-appeals-court-upholds-us-tiktok-ban-divest-law-supreme-court",
   "title": "Federal Appeals Court Upholds U.S. TikTok Ban-or-Divest Law, Setting Up High-Stakes Supreme Court Showdown",
