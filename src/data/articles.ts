@@ -71,6 +71,283 @@ export const articles: Article[] = [
   ]
 },
   {
+  "id": "art-2026-12-08-trump-names-alina-habba-counselor-to-the-president",
+  "slug": "trump-names-attorney-alina-habba-counselor-to-the-president-transition",
+  "title": "President-Elect Donald Trump Names Attorney Alina Habba as Counselor to the President Ahead of Second-Term Transition",
+  "excerpt": "Trump selects his longtime legal spokesperson and defense lawyer Alina Habba for a senior West Wing advisory role alongside newly announced diplomatic and broadcasting appointments.",
+  "content": [
+    "PALM BEACH, Fla. — President-elect Donald Trump announced on Sunday evening that New Jersey trial attorney Alina Habba—who served prominently as his defense counsel and legal spokesperson throughout multiple civil and criminal proceedings—will join the incoming White House staff as Counselor to the President. Posting the announcement on Truth Social, Trump praised Habba as 'a tireless advocate for justice, a fierce defender of the rule of law, and an invaluable adviser to my campaign and transition team.'",
+    "The appointment places Habba inside the senior West Wing advisory circle alongside Chief of Staff Susie Wiles and Deputy Chief of Staff Stephen Miller, giving her a visible public-messaging and strategic legal portfolio as the incoming administration prepares to take office on January 20. Unlike cabinet secretaries or federal prosecutors, the Counselor to the President position does not require Senate confirmation, enabling Habba to begin her duties immediately on inauguration day.",
+    "Habba rose from managing a boutique New Jersey law firm to becoming one of Trump's most recognizable legal surrogates after joining his defense team in 2021. She represented the former president in high-profile New York civil litigation, including the New York Attorney General's civil fraud trial and defamation cases brought by writer E. Jean Carroll, frequently appearing outside Lower Manhattan courthouses and on national cable broadcasts to prosecute Trump's political and legal arguments before voters.",
+    "In a brief statement accepting the post, Habba called the appointment the honor of a lifetime and pledged to advance Trump's second-term agenda with unwavering loyalty. Her selection follows a flurry of weekend personnel announcements from Mar-a-Lago, where transition officials have prioritized installing trusted personal allies across both West Wing communications offices and sensitive regulatory agencies.",
+    "Political strategists in Washington noted that Habba's elevation underscores Trump's emphasis on combative media representation inside the White House, positioning her to serve as a leading television defender of the administration's executive orders, judicial nominations, and Department of Justice reforms."
+  ],
+  "categoryId": "cat-1",
+  "authorId": "auth-1",
+  "image": "/uploads/news/trump-alina-habba-counselor-to-president-2026.jpg",
+  "publishedAt": "2026-12-08T22:00:00.000Z",
+  "readingTime": 6,
+  "featured": false,
+  "trending": true,
+  "tags": [
+    "Alina Habba",
+    "Donald Trump",
+    "White House",
+    "Counselor to the President",
+    "Trump Transition",
+    "US Politics",
+    "Politics",
+    "Legal Affairs"
+  ]
+},
+  {
+  "id": "art-2026-12-09-openai-launches-sora-video-china-opens-nvidia-antitrust-probe",
+  "slug": "openai-launches-sora-ai-video-generator-china-opens-nvidia-antitrust-probe",
+  "title": "OpenAI Launches Sora AI Video Generator Publicly as China Opens Antitrust Probe into Nvidia",
+  "excerpt": "Day three of OpenAI's Shipmas rollout brings Sora Turbo text-to-video creation to ChatGPT subscribers worldwide, while Beijing's market regulator targets Nvidia over its 2020 Mellanox acquisition.",
+  "content": [
+    "SAN FRANCISCO — Artificial intelligence competition and geopolitical semiconductor tensions collided dramatically on Monday as OpenAI officially launched its long-awaited Sora video generation platform to the public while Beijing regulators opened a formal antitrust investigation into U.S. chip giant Nvidia. Together, the twin announcements underscored both the breakneck commercialization of generative multimedia models and the escalating regulatory crossfire confronting America's leading AI hardware suppliers.",
+    "Unveiled during the third day of OpenAI's '12 Days of Shipmas' product showcase, the standalone Sora.com web application runs on an upgraded 'Sora Turbo' architecture capable of generating 1080p high-definition video clips up to 20 seconds long from text prompts, still photographs, or existing video clips. Available immediately to ChatGPT Plus and ChatGPT Pro subscribers in the United States and dozens of international markets, Sora features an interactive 'Storyboard' timeline editor alongside remix and loop tools—while embedding visible watermarks and C2PA metadata provenance to curb deceptive deepfakes.",
+    "Hours earlier in Beijing, however, China's State Administration for Market Regulation (SAMR) dealt a sharp blow to Nvidia shares, announcing an official anti-monopoly investigation into whether the Santa Clara chipmaker violated Chinese competition law and breached behavioral conditions imposed during its $6.9 billion acquisition of Israeli networking firm Mellanox Technologies in 2020. Shares of Nvidia fell nearly 3% in Monday Wall Street trading following the announcement.",
+    "Trade policy analysts widely interpreted Beijing's probe as a calculated retaliatory signal responding to Washington's sweeping new export restrictions finalized last week, which barred Chinese entities from acquiring advanced high-bandwidth memory and specialized semiconductor fabrication equipment. Under Chinese antitrust statutes, SAMR can levy fines ranging from 1% to 10% of a company's prior-year Chinese sales.",
+    "Nvidia reiterated in a corporate statement that it competes strictly on product merit and complies fully with regulatory obligations worldwide, even as global cloud providers race to secure next-generation Blackwell accelerators powering multimodal AI platforms like Sora."
+  ],
+  "categoryId": "cat-2",
+  "authorId": "auth-1",
+  "image": "/uploads/news/openai-sora-nvidia-china-antitrust-2026.jpg",
+  "publishedAt": "2026-12-09T14:00:00.000Z",
+  "readingTime": 7,
+  "featured": false,
+  "trending": true,
+  "tags": [
+    "OpenAI Sora",
+    "Nvidia",
+    "China Antitrust",
+    "SAMR",
+    "Artificial Intelligence",
+    "AI Video",
+    "Semiconductors",
+    "Technology",
+    "Wall Street"
+  ]
+},
+  {
+  "id": "art-2026-12-09-hershey-shares-surge-mondelez-explores-confectionery-takeover",
+  "slug": "hershey-shares-surge-after-mondelez-explores-confectionery-takeover-bid",
+  "title": "Hershey Shares Surge After Report of Mondelēz International Exploring Blockbuster Confectionery Takeover",
+  "excerpt": "Oreo and Cadbury maker Mondelēz approaches the iconic American chocolate giant about a potential merger valued well above $40 billion amid record-high global cocoa prices.",
+  "content": [
+    "NEW YORK — Shares of The Hershey Company jumped more than 14% on Monday afternoon following reports that global snacking powerhouse Mondelēz International has approached the iconic Pennsylvania chocolatier about a potential blockbuster takeover. If consummated, a tie-up between the maker of Oreo cookies, Ritz crackers, and Cadbury chocolate and the producer of Hershey's Kisses, Reese's Peanut Butter Cups, and Kit Kat in the United States would create a global confectionery colossus generating roughly $50 billion in combined annual sales.",
+    "According to people familiar with the preliminary discussions cited by Bloomberg, Chicago-based Mondelēz recently made an initial overture to combine with Hershey—nearly eight years after Mondelēz abandoned an earlier $23 billion hostile bid in 2016. Market analysts noted that surging West African cocoa bean futures—which have more than doubled over the past twelve months due to severe crop disease and erratic weather—have squeezed profit margins across packaged food makers, increasing strategic pressure for scale and supply-chain consolidation.",
+    "Yet any prospective deal faces a formidable structural hurdle: the Hershey Trust Company. Established in 1909 by founder Milton Hershey to fund the Milton Hershey School for disadvantaged children, the charitable trust controls roughly 80% of Hershey's voting stock and has historically resisted relinquishing independence or jeopardizing jobs in Hershey, Pennsylvania. Under Pennsylvania state law, the state attorney general also holds broad statutory oversight over major changes affecting the charitable trust's controlling stake.",
+    "Mondelēz shares slipped roughly 2.5% in Monday New York trading as investors weighed the financing costs of an acquisition that would likely exceed $40 billion in enterprise value, echoing Mars Inc.'s recent $36 billion agreement to buy Pringles maker Kellanova.",
+    "Neither Mondelēz nor Hershey commented publicly on the merger talks, though Wall Street consumer-staples analysts cautioned that without the Hershey Trust's explicit blessing, any fresh takeover approach faces steep odds."
+  ],
+  "categoryId": "cat-3",
+  "authorId": "auth-1",
+  "image": "/uploads/news/hershey-mondelez-takeover-bid-2026.jpg",
+  "publishedAt": "2026-12-09T15:30:00.000Z",
+  "readingTime": 6,
+  "featured": false,
+  "trending": true,
+  "tags": [
+    "Hershey",
+    "Mondelez International",
+    "M&A",
+    "Food Industry",
+    "Cocoa Prices",
+    "Wall Street",
+    "Stock Market",
+    "Business",
+    "Consumer Staples"
+  ]
+},
+  {
+  "id": "art-2026-12-09-israel-launches-strikes-syria-chemical-weapons-naval-assets",
+  "slug": "israel-launches-strikes-across-syria-chemical-weapons-naval-assets-assad-fall",
+  "title": "Israel Launches Hundreds of Strikes Across Syria Targeting Chemical Weapons Sites and Naval Assets After Assad's Fall",
+  "excerpt": "Israeli air and naval forces conduct massive precision operations from Latakia to Damascus while moving troops into the Golan buffer zone to prevent strategic arms from reaching militant factions.",
+  "content": [
+    "TEL AVIV, Israel — The Israel Defense Forces (IDF) confirmed on Tuesday that Israeli fighter jets and missile boats have carried out more than 350 precision airstrikes across Syria over the past 48 hours, systematically destroying abandoned Syrian military airfields, surface-to-air missile batteries, naval vessels, and suspected chemical weapons facilities following the sudden collapse of Bashar al-Assad's regime. Israeli defense officials described the sweeping operation as an urgent preventive campaign designed to keep advanced strategic armaments out of the hands of Islamist rebel factions now consolidating power in Damascus.",
+    "According to military briefings and maritime monitoring reports, Israeli naval missile craft struck Syrian naval bases at the Mediterranean ports of Latakia and Al-Bayda on Monday night, sinking or disabling at least a dozen Syrian missile boats armed with sea-to-sea projectiles. Concurrently, Israeli Air Force squadrons targeted Scud ballistic missile depots, radar installations, weapon research centers near Damascus and Homs, and hardened bunkers believed to house residual chemical precursors.",
+    "Simultaneously, Israeli ground forces moved into the demilitarized United Nations-patrolled buffer zone along the Golan Heights border, seizing strategic high ground on the Syrian side of Mount Hermon after Syrian government border units abandoned their posts. Prime Minister Benjamin Netanyahu declared that the 1974 disengagement agreement with Damascus had effectively collapsed alongside Assad's army, insisting the temporary deployment is strictly defensive to safeguard Israeli border towns.",
+    "The rapid military actions drew mixed reactions across diplomatic capitals. While White House officials reiterated support for Israel's right to prevent chemical and strategic weapons proliferation during Syria's chaotic transition, neighboring Arab nations—including Saudi Arabia, Egypt, Qatar, and Jordan—condemned Israel's buffer-zone incursion as a violation of Syrian sovereignty.",
+    "Meanwhile, inside Damascus, HTS leader Ahmed al-Sharaa moved to form an interim caretaker cabinet, pledging to protect civil institutions and reopen public ministries while urging international powers to respect Syria's territorial integrity."
+  ],
+  "categoryId": "cat-4",
+  "authorId": "auth-1",
+  "image": "/uploads/news/israel-strikes-syria-naval-chemical-sites-2026.jpg",
+  "publishedAt": "2026-12-09T13:30:00.000Z",
+  "readingTime": 7,
+  "featured": false,
+  "trending": true,
+  "tags": [
+    "Israel",
+    "Syria",
+    "IDF",
+    "Middle East",
+    "Latakia",
+    "Golan Heights",
+    "Damascus",
+    "World News",
+    "Regional Security"
+  ]
+},
+  {
+  "id": "art-2026-12-08-afi-awards-top-10-films-tv-series-anora-brutalist-bear",
+  "slug": "afi-awards-unveils-top-10-films-and-television-programs-2024",
+  "title": "American Film Institute Unveils Top 10 Films and Television Series of 2024 Led by 'Anora,' 'The Brutalist,' and 'The Bear'",
+  "excerpt": "AFI's prestigious year-end honors spotlight 'Wicked,' 'Dune: Part Two,' 'Conclave,' 'Shōgun,' and 'The Penguin,' reinforcing key Oscar and Emmy frontrunners.",
+  "content": [
+    "LOS ANGELES — The American Film Institute (AFI) announced its prestigious Top 10 Motion Pictures and Television Programs of the Year, spotlighting a fiercely competitive slate of critical and commercial triumphs that awards prognosticators view as the strongest indicator yet of upcoming Academy Award Best Picture nominees. Determined by a jury of filmmakers, critics, scholars, and AFI trustees, the unranked honors celebrate collaborative storytelling excellence across American screen culture.",
+    "On the film side, AFI's ten honorees seamlessly bridged daring independent cinema and blockbuster studio spectacles: Sean Baker's Palme d'Or-winning dramedy 'Anora,' Brady Corbet's monumental postwar saga 'The Brutalist,' James Mangold's Bob Dylan biopic 'A Complete Unknown,' Edward Berger's papal thriller 'Conclave,' Denis Villeneuve's sci-fi juggernaut 'Dune: Part Two,' Jacques Audiard's musical crime drama 'Emilia Pérez,' RaMell Ross's 'Nickel Boys,' Jesse Eisenberg's 'A Real Pain,' Greg Kwedar's prison theater drama 'Sing Sing,' and Jon M. Chu's box-office smash 'Wicked.'",
+    "Across television, AFI honored ten standout series reflecting the breadth of broadcast, cable, and streaming programming: ABC's beloved sitcom 'Abbott Elementary,' FX's culinary powerhouse 'The Bear,' HBO's comedy 'Hacks,' Netflix's 'A Man on the Inside' starring Ted Danson, Prime Video's spy thriller 'Mr. & Mrs. Smith,' Netflix's breakout rom-com 'Nobody Wants This,' HBO's Batman spinoff 'The Penguin,' FX's Emmy-sweeping feudal drama 'Shōgun,' Apple TV+'s 'Shrinking,' and HBO's 'True Detective: Night Country.'",
+    "In addition, AFI bestowed a rare Special Award on Netflix's British psychological thriller phenomenon 'Baby Reindeer,' recognizing cultural impact outside traditional U.S. production eligibility rules.",
+    "Historically, AFI's motion picture selections have achieved a remarkable 80%-plus overlap with the Academy's eventual Best Picture slate. Honorees will gather in Beverly Hills in early January for the annual AFI Awards luncheon—widely regarded as Hollywood's most collegial pre-Oscar celebration."
+  ],
+  "categoryId": "cat-5",
+  "authorId": "auth-1",
+  "image": "/uploads/news/afi-awards-top-10-films-tv-brutalist-2026.jpg",
+  "publishedAt": "2026-12-08T19:00:00.000Z",
+  "readingTime": 6,
+  "featured": false,
+  "trending": true,
+  "tags": [
+    "AFI Awards",
+    "The Brutalist",
+    "Anora",
+    "Wicked",
+    "The Bear",
+    "Shogun",
+    "Oscars Race",
+    "Culture",
+    "Hollywood"
+  ]
+},
+  {
+  "id": "art-2026-12-09-astronomers-use-jwst-map-earliest-protogalaxy-mergers-cosmic-dawn",
+  "slug": "astronomers-use-james-webb-telescope-map-earliest-protogalaxy-mergers",
+  "title": "Astronomers Use NASA's James Webb Telescope to Map Earliest Protogalaxy Mergers at Cosmic Dawn",
+  "excerpt": "New spectroscopic observations reveal how chaotic collisions among miniature infant star clusters fueled rapid supermassive black hole growth just 400 million years after the Big Bang.",
+  "content": [
+    "BALTIMORE — Using deep-field near-infrared spectroscopy from NASA's James Webb Space Telescope (JWST), an international team of astrophysicists has mapped a turbulent cluster of colliding protogalaxies dating back to roughly 400 million years after the Big Bang, offering unprecedented insight into how the universe's earliest cosmic structures assembled. Published in leading astrophysics journals this week, the findings illuminate a critical era known as 'Cosmic Dawn,' when the first stars and galaxies ignited to end the cosmic dark ages.",
+    "Unlike mature, symmetrically shaped spiral galaxies such as the Milky Way, the distant objects captured by Webb's NIRSpec and NIRCam instruments appear as chaotic, clumpy knots of intensely star-forming gas colliding at hundreds of miles per second. By measuring subtle redshifted emission lines of ionized oxygen, hydrogen, and carbon, researchers confirmed that frequent hierarchical mergers among dwarf-sized building blocks triggered rapid bursts of massive star formation while funneling dense streams of cold gas into fledgling galactic cores.",
+    "Equally striking, spectroscopic signatures inside several merging systems point toward unexpectedly massive, actively feeding black holes already weighing millions of solar masses barely a few hundred million years after cosmic birth. Those observations challenge classical cosmological models, which previously struggled to explain how supermassive black holes could accumulate so much mass so early without exceeding theoretical Eddington accretion limits.",
+    "Astrophysicists noted that gravitational lensing—amplified by massive foreground galaxy clusters acting as natural cosmic magnifying glasses—enabled JWST to resolve individual star-forming clumps only a few hundred light-years wide across more than 13 billion light-years of space-time.",
+    "With additional Cycle 3 deep-field campaigns scheduled throughout the winter, astronomers plan to cross-check Webb's infrared census with millimeter-wave radio observations from the ALMA array in Chile, further refining humanity's timeline of early cosmic evolution."
+  ],
+  "categoryId": "cat-6",
+  "authorId": "auth-1",
+  "image": "/uploads/news/jwst-cosmic-dawn-protogalaxy-mergers-2026.png",
+  "publishedAt": "2026-12-09T11:00:00.000Z",
+  "readingTime": 7,
+  "featured": false,
+  "trending": true,
+  "tags": [
+    "James Webb Space Telescope",
+    "JWST",
+    "Cosmic Dawn",
+    "NASA",
+    "Protogalaxies",
+    "Astrophysics",
+    "Black Holes",
+    "Science",
+    "Astronomy"
+  ]
+},
+  {
+  "id": "art-2026-12-09-joe-burrow-jamarr-chase-rally-bengals-past-cowboys-27-20",
+  "slug": "joe-burrow-jamarr-chase-rally-bengals-past-cowboys-27-20-monday-night-football",
+  "title": "Joe Burrow and Ja'Marr Chase Rally Bengals Past Cowboys 27-20 on Monday Night Football After Botched Blocked Punt",
+  "excerpt": "Cincinnati's superstar duo connects for 177 yards and a dramatic 40-yard game-winning touchdown with 61 seconds left after Dallas's special-teams blunder extends the decisive drive.",
+  "content": [
+    "ARLINGTON, Texas — Cincinnati Bengals quarterback Joe Burrow and wide receiver Ja'Marr Chase delivered a stunning prime-time escape on Monday Night Football, rallying past the Dallas Cowboys 27-20 at AT&T Stadium following one of the most bizarre special-teams blunders of the NFL season. With the hard-fought road victory, Cincinnati snapped a frustrating three-game losing skid to improve to 5-8 and keep slim AFC wild-card playoff hopes mathematically alive, while dropping Dallas to 5-8 in front of a stunned national television audience.",
+    "Deadlocked at 20-20 with under two minutes remaining in regulation, Dallas appeared poised to seize control in prime field-goal range after linebacker Nick Vigil burst through the line to block a Cincinnati punt near midfield. However, as the loose football bounced across the turf, Cowboys cornerback Amani Oruwariye attempted to field the live ball and muffed it—allowing Bengals special-teamer Maema Njongmeta to recover at the Dallas 43-yard line and unexpectedly hand Cincinnati a fresh set of downs.",
+    "Burrow wasted zero time capitalizing on the remarkable reprieve. Three plays later, with just 1:01 remaining on the fourth-quarter clock, Burrow fired a crisp slant pass over the middle to Chase, who shook off a defender at the 25-yard line and sprinted cleanly into the end zone for a decisive 40-yard game-winning touchdown.",
+    "Chase finished the night with a dominant 14 receptions for 177 yards and two touchdowns, strengthening his league-leading Triple Crown bid across catches, receiving yards, and receiving touchdowns. Burrow threw for 369 yards and three scores, eclipsing 300 passing yards for the fifth time this season despite relentless pressure from Cowboys star pass rusher Micah Parsons, who recorded two sacks.",
+    "Dallas quarterback Cooper Rush threw for 183 yards and two touchdowns in place of injured franchise starter Dak Prescott, while running back Rico Dowdle rushed for 131 yards on 18 carries—yet the late special-teams collapse overshadowed a gritty defensive effort as Dallas's postseason aspirations faded."
+  ],
+  "categoryId": "cat-7",
+  "authorId": "auth-1",
+  "image": "/uploads/news/bengals-cowboys-mnf-joe-burrow-2026.png",
+  "publishedAt": "2026-12-09T07:30:00.000Z",
+  "readingTime": 6,
+  "featured": false,
+  "trending": true,
+  "tags": [
+    "Cincinnati Bengals",
+    "Dallas Cowboys",
+    "Joe Burrow",
+    "Ja'Marr Chase",
+    "Monday Night Football",
+    "NFL",
+    "Sports",
+    "AT&T Stadium"
+  ]
+},
+  {
+  "id": "art-2026-12-08-eli-lilly-zepbound-delivers-47-percent-greater-weight-loss-wegovy",
+  "slug": "eli-lilly-zepbound-delivers-47-percent-greater-weight-loss-than-wegovy-surmount-5",
+  "title": "Eli Lilly's Zepbound Delivers 47% Greater Weight Loss Than Wegovy in Landmark SURMOUNT-5 Head-to-Head Clinical Trial",
+  "excerpt": "Full topline Phase 3b trial results show patients on tirzepatide lost an average of 20.2% of body weight over 72 weeks compared with 13.7% on Novo Nordisk's semaglutide.",
+  "content": [
+    "INDIANAPOLIS — Pharmaceutical giant Eli Lilly unveiled landmark Phase 3b clinical trial data confirming that its dual-agonist obesity medication Zepbound (tirzepatide) produced 47% greater relative weight loss than rival Novo Nordisk's blockbuster Wegovy (semaglutide) in the first major head-to-head comparison of the two leading GLP-1 class therapies. Results from the 72-week SURMOUNT-5 trial—enrolling 751 adults with obesity or overweight and at least one weight-related medical condition without diabetes—met both primary and all five key secondary efficacy endpoints.",
+    "According to topline clinical figures published by Eli Lilly, participants randomized to receive the highest tolerated weekly dose of Zepbound achieved an average body-weight reduction of 20.2%—equivalent to roughly 50.3 pounds—compared with 13.7% (about 33.1 pounds) among patients assigned to Wegovy. Even more strikingly, 31.6% of patients treated with Zepbound lost at least 25% of their starting body weight, nearly double the 16.1% share recorded in the Wegovy cohort.",
+    "Endocrinologists attributed Zepbound's superior efficacy to its dual hormonal mechanism: whereas Wegovy targets only the glucagon-like peptide-1 (GLP-1) receptor to regulate appetite and insulin secretion, tirzepatide activates both GLP-1 and glucose-dependent insulinotropic polypeptide (GIP) receptors simultaneously. Safety and tolerability profiles in both arms remained consistent with earlier pivotal studies, with mild-to-moderate gastrointestinal side effects representing the most common adverse events.",
+    "The clinical showdown arrives at a fiercely competitive moment for the global metabolic-drug market, which Wall Street analysts project could surpass $100 billion annually by 2030. Both Eli Lilly and Novo Nordisk have invested tens of billions of dollars expanding sterile manufacturing facilities across North Carolina, Indiana, and Europe to resolve supply bottlenecks.",
+    "Medical researchers noted that while Wegovy retains a distinct FDA indication for reducing major cardiovascular events such as heart attacks and strokes, Zepbound's commanding head-to-head weight-loss advantage is likely to influence employer health-plan formularies and physician prescribing habits nationwide."
+  ],
+  "categoryId": "cat-8",
+  "authorId": "auth-1",
+  "image": "/uploads/news/eli-lilly-zepbound-wegovy-surmount-5-2026.jpg",
+  "publishedAt": "2026-12-08T18:00:00.000Z",
+  "readingTime": 7,
+  "featured": false,
+  "trending": true,
+  "tags": [
+    "Eli Lilly",
+    "Zepbound",
+    "Wegovy",
+    "SURMOUNT-5",
+    "Weight Loss Drugs",
+    "GLP-1",
+    "Obesity",
+    "Health",
+    "Medical Research"
+  ]
+},
+  {
+  "id": "art-2026-12-09-suspect-luigi-mangione-arrested-pennsylvania-unitedhealthcare-ceo",
+  "slug": "suspect-luigi-mangione-arrested-pennsylvania-unitedhealthcare-ceo-shooting",
+  "title": "Suspect Luigi Mangione Arrested at Pennsylvania McDonald's in Fatal Midtown Shooting of UnitedHealthcare CEO Brian Thompson",
+  "excerpt": "A sharp-eyed restaurant customer and employee tip off Altoona police after a five-day manhunt, leading to the recovery of a 3D-printed ghost gun, suppressor, fake ID, and handwritten manifesto.",
+  "content": [
+    "ALTOONA, Pa. — A five-day multi-state manhunt ended Monday morning inside a McDonald's restaurant in central Pennsylvania when police arrested 26-year-old Luigi Mangione in connection with the fatal December 4 ambush of UnitedHealthcare Chief Executive Officer Brian Thompson in Midtown Manhattan. Authorities said an alert customer and restaurant employee recognized Mangione from widely circulated NYPD surveillance photographs and immediately contacted local 911 dispatchers around 9:15 a.m.",
+    "Responding Altoona Police Department officers approached Mangione seated near the rear of the Plank Road eatery wearing a medical mask and dark beanie. When officers asked whether he had recently traveled to New York, Mangione reportedly grew visibly nervous and began shaking before handing police a fraudulent New Jersey driver's license bearing the name 'Mark Rosario'—the same alias detectives say the gunman used to check into a Manhattan Upper West Side hostel days before the killing.",
+    "During a search of Mangione's backpack, investigators recovered a black 3D-printed firearm equipped with a suppressor capable of firing 9mm rounds, loaded magazines, multiple fake identification cards, U.S. currency, and a three-page handwritten document expressing bitter hostility toward corporate America and the U.S. health insurance industry. Blair County prosecutors swiftly arraigned Mangione on felony forgery, carrying an unlicensed firearm, and tampering with records charges, ordering him held without bail pending extradition.",
+    "Later Monday evening, Manhattan prosecutors formally filed murder, criminal possession of a weapon, and forgery charges against Mangione in New York. NYPD Commissioner Jessica Tisch praised the coordinated work of federal marshals, forensic detectives, and everyday citizens whose vigilance brought the suspect into custody nearly 280 miles west of the crime scene.",
+    "A Maryland native and former high-school valedictorian who earned bachelor's and master's degrees in computer science from the University of Pennsylvania, Mangione had reportedly fallen out of contact with family and friends in recent months following chronic back surgery pain, leaving investigators piecing together his digital footprint and exact movements."
+  ],
+  "categoryId": "cat-9",
+  "authorId": "auth-1",
+  "image": "/uploads/news/luigi-mangione-arrested-altoona-pa-2026.jpg",
+  "publishedAt": "2026-12-09T16:30:00.000Z",
+  "readingTime": 7,
+  "featured": false,
+  "trending": true,
+  "tags": [
+    "Luigi Mangione",
+    "Brian Thompson",
+    "UnitedHealthcare",
+    "Altoona Pennsylvania",
+    "NYPD",
+    "Manhunt",
+    "US News",
+    "Breaking News",
+    "Law Enforcement"
+  ]
+},
+  {
   "id": "art-2026-12-08-trump-meet-the-press-tariffs-immigration-jan-6",
   "slug": "trump-defends-tariff-plans-immigration-overhaul-meet-the-press-interview",
   "title": "President-Elect Donald Trump Defends Tariff Plans, Immigration Overhaul, and Jan. 6 Review in First Post-Election Network Interview",
