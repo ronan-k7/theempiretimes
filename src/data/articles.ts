@@ -71,6 +71,284 @@ export const articles: Article[] = [
   ]
 },
   {
+  "id": "art-2026-12-10-trump-nominates-kimberly-guilfoyle-us-ambassador-greece",
+  "slug": "trump-nominates-kimberly-guilfoyle-us-ambassador-greece-house-ndaa",
+  "title": "President-Elect Donald Trump Nominates Kimberly Guilfoyle as U.S. Ambassador to Greece Amid House Defense Bill Push",
+  "excerpt": "Trump selects longtime campaign surrogate and former prosecutor Kimberly Guilfoyle for the Athens diplomatic post as House lawmakers advance an $895 billion defense authorization package.",
+  "content": [
+    "PALM BEACH, Fla. — President-elect Donald Trump announced on Tuesday his intention to nominate former prosecutor, television commentator, and senior campaign surrogate Kimberly Guilfoyle to serve as the next United States Ambassador to Greece. Posting the selection on Truth Social, Trump commended Guilfoyle's decades of legal experience, media acumen, and staunch loyalty, stating that she is ideally suited to deepen Washington's strategic defense, energy, and maritime partnership with Athens.",
+    "Should she be confirmed by the Republican-led Senate early next year, Guilfoyle will succeed current U.S. Ambassador George Tsunis in overseeing one of NATO's most strategically vital southeastern Mediterranean outposts, including the U.S. naval support base at Souda Bay in Crete. In an immediate statement accepting the nomination, Guilfoyle pledged to strengthen bilateral security cooperation, expand American liquefied natural gas exports into southeastern Europe, and champion shared democratic values with Greek Prime Minister Kyriakos Mitsotakis's government.",
+    "The diplomatic announcement coincided with intense legislative activity on Capitol Hill, where House lawmakers moved toward passage of the $895 billion Fiscal Year 2025 National Defense Authorization Act (NDAA). Negotiated across bipartisan lines between House and Senate Armed Services leaders, the sweeping defense policy bill funds a 4.5% across-the-board pay raise for all U.S. service members alongside a 14.5% pay boost specifically targeting junior enlisted troops.",
+    "House Speaker Mike Johnson and Armed Services Chairman Mike Rogers emphasized that the legislation accelerates next-generation hypersonic missile procurement, expands submarine industrial base capacity under the AUKUS security pact, and bars Pentagon funding for certain diversity programs and medical procedures for minors—provisions that sparked sharp debate among House Democrats.",
+    "Meanwhile, transition officials also confirmed preparations to nominate conservative media executive and former Arizona gubernatorial candidate Kari Lake to lead Voice of America, underscoring Trump's determination to install loyal allies across both foreign embassies and federal communications agencies."
+  ],
+  "categoryId": "cat-1",
+  "authorId": "auth-1",
+  "image": "/uploads/news/trump-kimberly-guilfoyle-greece-ambassador-2026.jpg",
+  "publishedAt": "2026-12-10T13:30:00.000Z",
+  "readingTime": 7,
+  "featured": false,
+  "trending": true,
+  "tags": [
+    "Kimberly Guilfoyle",
+    "Donald Trump",
+    "US Ambassador to Greece",
+    "NDAA",
+    "Pentagon",
+    "Kari Lake",
+    "US Politics",
+    "Politics",
+    "Foreign Policy"
+  ]
+},
+  {
+  "id": "art-2026-12-10-amazon-launches-amazon-autos-hyundai-dealership-partner",
+  "slug": "amazon-launches-amazon-autos-digital-car-shopping-hyundai-partner",
+  "title": "Amazon Launches Digital Car-Shopping Storefront 'Amazon Autos' Nationwide with Hyundai as First Dealership Partner",
+  "excerpt": "Shoppers in 48 U.S. cities can now browse local dealer inventory, secure transparent upfront pricing, arrange financing, and schedule vehicle pickup directly on Amazon.com.",
+  "content": [
+    "SEATTLE — Amazon officially entered the multibillion-dollar American automotive retail market on Tuesday with the nationwide launch of 'Amazon Autos,' a dedicated online car-buying storefront allowing consumers to browse, finance, and purchase new vehicles directly through Amazon.com. Debuting across 48 major U.S. metropolitan areas—including Los Angeles, New York, Chicago, Dallas, and Atlanta—the platform launches exclusively with South Korean automaker Hyundai as its inaugural participating brand.",
+    "Designed to eliminate the opaque haggling and hours-long paperwork traditionally associated with showroom visits, Amazon Autos displays real-time inventory available at nearby participating Hyundai dealerships alongside transparent, non-negotiable out-the-door pricing inclusive of all taxes and dealer fees. Customers can search by model, trim, exterior color, and interior features, receive instant trade-in valuations for their existing cars through independent third-party appraisers, and complete financing or cash checkout online before scheduling pickup at the local dealership.",
+    "Amazon Vice President of Amazon Autos Fan Jin emphasized that the service pairs the convenience of e-commerce with the trusted service infrastructure of franchised local dealers, noting that additional automotive brands, leasing options, and expanded U.S. cities will be onboarded throughout 2025. For Hyundai, the collaboration builds on a broader strategic alliance signed last year that also designated Amazon Web Services (AWS) as the automaker's preferred cloud provider and integrated Alexa voice controls into upcoming Hyundai models.",
+    "Following Tuesday's announcement, shares of traditional online automotive marketplaces—including CarGurus, Cars.com, and Carvana—experienced notable intraday volatility as investors assessed the competitive threat posed by Amazon's massive Prime customer ecosystem.",
+    "Automotive retail analysts noted that while state franchise laws in the United States prevent automakers from bypassing franchised dealers entirely, Amazon's entry as a unified digital storefront could rapidly accelerate consumer expectations for transparent, one-click vehicle purchasing nationwide."
+  ],
+  "categoryId": "cat-2",
+  "authorId": "auth-1",
+  "image": "/uploads/news/amazon-autos-hyundai-car-shopping-2026.jpg",
+  "publishedAt": "2026-12-10T11:30:00.000Z",
+  "readingTime": 7,
+  "featured": false,
+  "trending": true,
+  "tags": [
+    "Amazon Autos",
+    "Hyundai",
+    "E-Commerce",
+    "Automotive Tech",
+    "Online Car Shopping",
+    "AWS",
+    "Technology",
+    "Retail Innovation"
+  ]
+},
+  {
+  "id": "art-2026-12-10-alphabet-stock-surges-5-percent-willow-quantum-chip",
+  "slug": "alphabet-stock-surges-over-5-percent-after-willow-quantum-chip-breakthrough",
+  "title": "Alphabet Stock Surges Over 5% to Lead Tech Rally After Breakthrough 'Willow' Quantum Chip Announcement",
+  "excerpt": "Investors add more than $100 billion to Google parent Alphabet's market value in a single session as Wall Street cheers exponential quantum error-correction progress.",
+  "content": [
+    "NEW YORK — Shares of Google parent Alphabet Inc. rallied more than 5.5% on Tuesday, adding over $100 billion in market capitalization in a single session and leading major technology benchmarks higher after Wall Street digested the implications of the company's breakthrough 'Willow' quantum processor. The sharp advance marked one of Alphabet's strongest single-day performances in months, briefly lifting shares toward record highs as institutional investors re-evaluated the commercial timeline of next-generation computing.",
+    "Unveiled by Google Quantum AI late Monday alongside peer-reviewed research in Nature, the 105-qubit Willow chip demonstrated 'below-threshold' quantum error correction—solving a decades-old engineering obstacle by proving that larger arrays of qubits can exponentially suppress computational errors rather than amplifying noise. Demonstrating its raw speed, Willow completed a benchmark random circuit sampling problem in under five minutes that classical supercomputers would require roughly 10 septillion years to compute.",
+    "Equity analysts at Morgan Stanley, Bank of America, and Jefferies praised the milestone as a powerful validation of Alphabet's long-term research investments at a moment when the company faces heightened federal antitrust scrutiny over its search and digital advertising businesses. Analysts noted that leadership in fault-tolerant quantum computing could eventually unlock massive enterprise cloud revenue streams across materials science, battery chemistry, logistics optimization, and pharmaceutical discovery.",
+    "The enthusiasm spilled across the broader quantum computing sector, sparking double-digit rallies in pure-play quantum equities including Rigetti Computing, IonQ, and D-Wave Quantum as retail and institutional traders piled into frontier compute themes.",
+    "While veteran semiconductor strategists cautioned that fault-tolerant, commercially scalable quantum machines capable of millions of logical operations remain years away, Tuesday's Wall Street rally underscored investor appetite for transformative hardware breakthroughs extending beyond conventional silicon GPUs."
+  ],
+  "categoryId": "cat-3",
+  "authorId": "auth-1",
+  "image": "/uploads/news/alphabet-stock-surge-willow-quantum-2026.jpg",
+  "publishedAt": "2026-12-10T16:00:00.000Z",
+  "readingTime": 6,
+  "featured": false,
+  "trending": true,
+  "tags": [
+    "Alphabet",
+    "GOOGL",
+    "Willow Quantum Chip",
+    "Wall Street",
+    "Stock Market",
+    "Tech Rally",
+    "Quantum Computing",
+    "Business",
+    "Google"
+  ]
+},
+  {
+  "id": "art-2026-12-10-syria-names-mohammed-al-bashir-interim-pm-south-korea-yoon",
+  "slug": "syria-names-mohammed-al-bashir-interim-pm-south-korea-travel-ban-yoon",
+  "title": "Syria Names Mohammed al-Bashir as Interim Prime Minister as South Korea Imposes Travel Ban on President Yoon",
+  "excerpt": "Transitional authorities in Damascus appoint an Idlib technocrat to lead Syria's caretaker cabinet until March 2025, while Seoul bars embattled President Yoon Suk Yeol from leaving the country amid insurrection probes.",
+  "content": [
+    "DAMASCUS, Syria — Syria's victorious opposition coalition named Mohammed al-Bashir on Tuesday as caretaker prime minister of a transitional government tasked with stabilizing state ministries, restoring basic public services, and guiding the war-ravaged nation until March 1, 2025. Formerly head of the rebel-administered Syrian Salvation Government in northwestern Idlib province, al-Bashir assumed office following high-level consultations in Damascus with Hay'at Tahrir al-Sham (HTS) commander Ahmed al-Sharaa and outgoing Prime Minister Mohammad Ghazi al-Jalali.",
+    "Speaking in a televised address flanked by both the Syrian revolution flag and the white-and-black Islamic banner, al-Bashir pledged to bring millions of displaced Syrian refugees home, protect minority communities, and guarantee institutional continuity across hospitals, power grids, and civil courts after Bashar al-Assad's abrupt flight to Moscow ended 53 years of family dictatorship. In Washington and European capitals, diplomats signaled cautious willingness to engage transitional authorities provided they uphold human rights and prevent terrorist groups from regaining sanctuary.",
+    "Meanwhile, in East Asia, South Korea's political crisis deepened dramatically after the Ministry of Justice imposed an unprecedented overseas travel ban on sitting President Yoon Suk Yeol amid widening criminal investigations into his aborted December 3 declaration of martial law. Prosecutors, police, and the Corruption Investigation Office for High-Ranking Officials are actively investigating Yoon and former Defense Minister Kim Yong-hyun—who was formally arrested Tuesday night—on charges of insurrection and abuse of executive power.",
+    "Opposition lawmakers in Seoul are preparing a second parliamentary impeachment vote against Yoon this weekend after ruling People Power Party legislators boycotted Saturday's initial vote, leaving the opposition five votes shy of the 200-seat supermajority required to suspend him.",
+    "Together, the simultaneous political transitions in Damascus and Seoul highlight an extraordinary week of geopolitical realignment testing American diplomatic coordination across both the Middle East and the Indo-Pacific."
+  ],
+  "categoryId": "cat-4",
+  "authorId": "auth-1",
+  "image": "/uploads/news/syria-mohammed-al-bashir-interim-pm-2026.png",
+  "publishedAt": "2026-12-10T14:30:00.000Z",
+  "readingTime": 7,
+  "featured": false,
+  "trending": true,
+  "tags": [
+    "Syria",
+    "Mohammed al-Bashir",
+    "Damascus",
+    "South Korea",
+    "Yoon Suk Yeol",
+    "Travel Ban",
+    "World News",
+    "Geopolitics",
+    "Diplomacy"
+  ]
+},
+  {
+  "id": "art-2026-12-10-hbo-dune-prophecy-drives-sci-fi-streaming-surge-bbmas",
+  "slug": "hbo-dune-prophecy-drives-sci-fi-streaming-surge-ahead-of-bbmas",
+  "title": "HBO's 'Dune: Prophecy' Drives Sci-Fi Streaming Surge Ahead of Billboard Music Awards Showcase",
+  "excerpt": "Starring Emily Watson and Olivia Williams, the prequel series expands Frank Herbert's universe with soaring global viewership on Max as networks gear up for Thursday's Billboard Music Awards.",
+  "content": [
+    "LOS ANGELES — HBO and streaming platform Max are riding a wave of strong genre viewership this week as 'Dune: Prophecy'—the ambitious sci-fi prequel series set 10,000 years before the events of Denis Villeneuve's blockbuster films—continues climbing global streaming charts ahead of its season finale. Anchored by acclaimed performances from Emily Watson and Olivia Williams as the formidable Harkonnen sisters Valya and Tula, the series has captivated both longtime Frank Herbert readers and new prestige-drama audiences.",
+    "Chronicling the shadowy origins of the Bene Gesserit sisterhood in the aftermath of humanity's war against thinking machines, 'Dune: Prophecy' has posted steady week-over-week audience growth across domestic and international territories, prompting HBO executives to spotlight its political intrigue and sweeping visual effects alongside flagship hits like 'House of the Dragon' and 'The Penguin.' Television analysts credited showrunner Alison Schapker with balancing dense mythological world-building against high-stakes palace drama featuring Mark Strong as Emperor Javicco Corrino.",
+    "Meanwhile, live broadcast television is preparing for one of music's biggest year-end celebrations as the 2024 Billboard Music Awards air Thursday night on Fox, Paramount+, and Amazon's Fire TV channels. Hosted by actress and comedian Michelle Buteau, the telecast features a powerhouse lineup of remote and studio performances from Coldplay, Linkin Park, Megan Moroney, Seventeen, Shaboozey, Stray Kids, Teddy Swims, and Tyla.",
+    "Entering the ceremony as the evening's leading finalist, Zach Bryan earned 21 nominations across 18 categories, closely followed by Taylor Swift with 17 nods, Morgan Wallen with 15, and Sabrina Carpenter with nine. Because Billboard winners are determined strictly by objective consumption telemetry compiled by Luminate—spanning album sales, radio airplay, touring grosses, and streaming—industry observers expect fierce competition across pop, country, and hip-hop tallies.",
+    "Together, the dual momentum of prestige sci-fi streaming and data-driven live music broadcasts underscores how major media conglomerates are fighting to capture holiday household attention across both linear and digital platforms."
+  ],
+  "categoryId": "cat-5",
+  "authorId": "auth-1",
+  "image": "/uploads/news/hbo-dune-prophecy-emily-watson-streaming-2026.jpg",
+  "publishedAt": "2026-12-10T12:00:00.000Z",
+  "readingTime": 6,
+  "featured": false,
+  "trending": true,
+  "tags": [
+    "Dune Prophecy",
+    "Emily Watson",
+    "HBO Max",
+    "Billboard Music Awards",
+    "Taylor Swift",
+    "Zach Bryan",
+    "Streaming",
+    "Culture",
+    "Entertainment"
+  ]
+},
+  {
+  "id": "art-2026-12-10-nasa-releases-first-extraterrestrial-aircraft-crash-report-ingenuity",
+  "slug": "nasa-releases-ingenuity-mars-helicopter-final-crash-investigation-report",
+  "title": "NASA Releases First-Ever Extraterrestrial Aircraft Crash Report Explaining Ingenuity Mars Helicopter's Final Flight",
+  "excerpt": "Jet Propulsion Laboratory engineers determine featureless Martian sand ripples confused the rotorcraft's optical navigation camera during Flight 72, causing a hard landing that snapped all four rotor blades.",
+  "content": [
+    "PASADENA, Calif. — Engineers at NASA's Jet Propulsion Laboratory (JPL) and AeroVironment have published the first-ever aircraft accident investigation report conducted on another planet, formally explaining what ended the historic mission of the Ingenuity Mars Helicopter during its 72nd flight in January. Designed originally as an experimental technology demonstrator slated for just five short hops, the four-pound solar-powered rotorcraft defied all expectations by operating for nearly three years and logging more than two hours of powered flight across the Martian surface.",
+    "Presenting the findings this week at the American Geophysical Union (AGU) annual meeting in Washington, Ingenuity first pilot Håvard Grip and JPL investigators concluded that Flight 72's hard landing stemmed from a visual navigation failure over unusually barren terrain inside Jezero Crater. Unlike previous flights over rocky ridges and boulders, Flight 72 sent Ingenuity roughly 40 feet aloft over a broad, uniform expanse of smooth sand ripples lacking distinct surface features.",
+    "Because Ingenuity's downward-facing navigation camera relies on tracking contrasting rocks and pebbles to estimate horizontal velocity and attitude in real time, the featureless sand field starved the onboard computer of reliable visual cues roughly 20 seconds into the flight. As the rotorcraft descended toward the surface, erroneous velocity estimates caused Ingenuity to strike a sloping sand ripple at high horizontal speed.",
+    "The sudden impact tilted the helicopter sharply, subjecting its spinning carbon-composite rotor blades—rotating at more than 2,500 revolutions per minute—to extreme aerodynamic loads that snapped all four blades roughly one-third of the way from their tips and severed its solar communications link. Remarkably, JPL engineers noted that Ingenuity's avionics, batteries, and environmental sensors survived the impact intact and continue logging daily Martian weather telemetry as a stationary surface station.",
+    "Lessons gleaned from Ingenuity's investigation are already directly shaping NASA's next-generation planetary rotorcraft, including the nuclear-powered Dragonfly mission destined for Saturn's hazy moon Titan and heavier Mars chopper concepts capable of carrying science payloads autonomously."
+  ],
+  "categoryId": "cat-6",
+  "authorId": "auth-1",
+  "image": "/uploads/news/nasa-ingenuity-mars-helicopter-crash-report-2026.png",
+  "publishedAt": "2026-12-10T10:00:00.000Z",
+  "readingTime": 7,
+  "featured": false,
+  "trending": true,
+  "tags": [
+    "NASA",
+    "Ingenuity Mars Helicopter",
+    "JPL",
+    "Mars Exploration",
+    "Planetary Science",
+    "Aerospace",
+    "Dragonfly",
+    "Science",
+    "Space"
+  ]
+},
+  {
+  "id": "art-2026-12-09-colorado-travis-hunter-named-2024-heisman-trophy-finalist",
+  "slug": "colorado-travis-hunter-named-2024-heisman-trophy-finalist-jeanty-gabriel-ward",
+  "title": "Colorado Two-Way Star Travis Hunter Named 2024 Heisman Trophy Finalist Alongside Jeanty, Gabriel, and Ward",
+  "excerpt": "Buffaloes cornerback and wide receiver enters Saturday's New York ceremony as the overwhelming favorite after logging over 1,400 snaps on both offense and defense under coach Deion Sanders.",
+  "content": [
+    "NEW YORK — Colorado Buffaloes sensation Travis Hunter was officially named one of four finalists for the 2024 Heisman Trophy on Monday evening, cementing his place in college football history as the sport's most dominant true two-way player in decades. Joining Hunter in New York City for Saturday night's 90th annual presentation ceremony at Lincoln Center are Boise State record-breaking running back Ashton Jeanty, Oregon Ducks undefeated quarterback Dillon Gabriel, and Miami Hurricanes prolific passer Cam Ward.",
+    "Playing both wide receiver and lockdown cornerback under head coach Deion Sanders, Hunter logged an astonishing workload exceeding 1,400 scrimmage and defensive snaps across Colorado's 9-3 regular season. On offense, the junior hauled in 92 receptions for 1,152 yards and 14 receiving touchdowns; on defense, he recorded four interceptions, 11 pass breakups, and a dramatic game-saving forced fumble against Baylor while routinely blanketing opposing teams' top wide receivers.",
+    "Hunter enters the weekend as the heavy betting favorite to become Colorado's first Heisman winner since running back Rashaan Salaam in 1994 and the first primarily defensive player to capture college football's most prestigious trophy since Michigan's Charles Woodson in 1997. Still, Boise State's Ashton Jeanty mounted one of the most compelling statistical challenges in FBS history, rushing for 2,497 yards and 29 touchdowns while powering the Broncos to a Mountain West title and a first-round bye in the 12-team College Football Playoff.",
+    "Rounding out the four-man field, sixth-year senior Dillon Gabriel steered No. 1 Oregon to an undefeated 13-0 Big Ten championship season with 3,558 passing yards and 28 touchdowns, while Miami's Cam Ward led the nation with 36 passing touchdowns alongside 4,123 yards.",
+    "With NBA Cup knockout quarterfinals also tipping off Tuesday night—featuring Milwaukee facing Orlando and Oklahoma City hosting Dallas—the early December American sports calendar enters a thrilling postseason-preview stretch across basketball and football alike."
+  ],
+  "categoryId": "cat-7",
+  "authorId": "auth-1",
+  "image": "/uploads/news/travis-hunter-heisman-trophy-finalist-2026.jpg",
+  "publishedAt": "2026-12-09T23:00:00.000Z",
+  "readingTime": 6,
+  "featured": false,
+  "trending": true,
+  "tags": [
+    "Travis Hunter",
+    "Heisman Trophy",
+    "Colorado Buffaloes",
+    "Ashton Jeanty",
+    "Dillon Gabriel",
+    "Cam Ward",
+    "College Football",
+    "Sports",
+    "NCAA"
+  ]
+},
+  {
+  "id": "art-2026-12-10-cdc-expands-h5n1-dairy-monitoring-fda-year-end-approvals",
+  "slug": "cdc-expands-h5n1-dairy-herd-monitoring-fda-year-end-drug-approvals",
+  "title": "CDC Expands H5N1 Avian Flu Monitoring Across Dairy Herds as Year-End FDA Drug Approvals Accelerate",
+  "excerpt": "Federal health officials broaden agricultural worker testing and bulk-milk surveillance across western states while the FDA clears novel oncology and metabolic therapies ahead of year-end.",
+  "content": [
+    "ATLANTA — The Centers for Disease Control and Prevention (CDC) and federal agricultural health partners expanded national H5N1 avian influenza surveillance across commercial dairy operations this week, deploying mobile testing teams and updated farmworker biosecurity guidance as confirmed human infections in the United States approached 60 cases. Although genomic sequencing continues to show no sustained person-to-person transmission—and nearly all infected workers experienced mild conjunctivitis or upper respiratory symptoms—epidemiologists warned that vigorous winter monitoring remains vital.",
+    "Under coordinated protocols with the U.S. Department of Agriculture (USDA), federal inspectors are scaling up bulk-tank milk testing across major milk-producing states led by California, where more than half of the state's dairy herds have recorded detections since late summer. Health officials emphasized that commercial pasteurization completely neutralizes the H5N1 virus in retail dairy products while reiterating warnings against unpasteurized raw milk consumption.",
+    "Simultaneously in Washington, the U.S. Food and Drug Administration (FDA) accelerated a slate of year-end regulatory approvals spanning targeted oncology treatments, rare pediatric genetic therapies, and next-generation diagnostic assays. Center for Drug Evaluation and Research (CDER) filings show the agency on pace to authorize roughly 50 novel therapies across 2024, reflecting sustained biomedical momentum in antibody-drug conjugates and precision immunotherapies.",
+    "Public health researchers also pointed to heightened vigilance around winter respiratory viruses nationwide, noting that overlapping circulation of seasonal influenza, RSV, and SARS-CoV-2 continues to strain pediatric and geriatric hospital wards following Thanksgiving travel.",
+    "With CDC and FDA advisory panels preparing updated 2025 immunization and pandemic-preparedness guidelines, federal health leaders urged clinicians and state health departments to maintain rapid diagnostic reporting throughout the holiday season."
+  ],
+  "categoryId": "cat-8",
+  "authorId": "auth-1",
+  "image": "/uploads/news/cdc-h5n1-dairy-surveillance-fda-approvals-2026.jpg",
+  "publishedAt": "2026-12-10T10:30:00.000Z",
+  "readingTime": 6,
+  "featured": false,
+  "trending": true,
+  "tags": [
+    "CDC",
+    "FDA",
+    "H5N1",
+    "Bird Flu",
+    "Public Health",
+    "Drug Approvals",
+    "Dairy Surveillance",
+    "Health",
+    "Medical News"
+  ]
+},
+  {
+  "id": "art-2026-12-10-franklin-fire-malibu-pepperdine-university-santa-ana-winds",
+  "slug": "fast-moving-franklin-fire-threatens-malibu-pepperdine-santa-ana-winds",
+  "title": "Fast-Moving Franklin Fire Threatens Malibu and Pepperdine University Under Fierce Santa Ana Winds",
+  "excerpt": "Ignited overnight near Malibu Canyon Road, the wind-driven brush fire explodes past 2,800 acres, forcing thousands of coastal residents to evacuate and prompting shelter-in-place orders on campus.",
+  "content": [
+    "MALIBU, Calif. — A ferocious, wind-whipped wildfire erupted late Monday night in the rugged canyons above Malibu and exploded across more than 2,800 acres by Tuesday afternoon, destroying multiple homes, knocking out regional power lines, and forcing thousands of Southern California coastal residents to flee along Pacific Coast Highway. Dubbed the Franklin Fire, the blaze ignited shortly before 11:00 p.m. near Malibu Canyon Road before dry Santa Ana wind gusts topping 65 miles per hour drove walls of embers straight toward residential neighborhoods and the Pacific shoreline.",
+    "At Pepperdine University, where flames illuminated the surrounding hillsides above the oceanfront campus before dawn, university emergency officials enacted shelter-in-place protocols inside the Tyler Campus Center and Payson Library for hundreds of students and faculty members rather than risking gridlocked canyon roads. Fire crews stationed engine strike teams directly around campus dormitories and chapels, successfully defending university buildings as spot fires flared across neighboring ridges.",
+    "More than 1,500 firefighters from the Los Angeles County Fire Department, Cal Fire, and neighboring municipal agencies battled steep terrain and bone-dry chaparral—with relative humidity plunging below 10%—supported by water-dropping helicopters and fixed-wing air tankers once sunrise winds briefly moderated. Mandatory evacuation orders covered roughly 6,000 residents and more than 2,000 structures across central Malibu, including celebrity-lined enclaves along Malibu Pier and Serra Retreat.",
+    "Southern California Edison preemptively cut electricity to tens of thousands of customers across Los Angeles and Ventura counties under Public Safety Power Shutoff protocols to prevent downed distribution lines from sparking additional ignitions during the rare 'Particularly Dangerous Situation' Red Flag Warning.",
+    "Meanwhile, in central Pennsylvania, UnitedHealthcare CEO shooting suspect Luigi Mangione made his first extradition court appearance Tuesday, contesting transfer to New York while prosecutors in Manhattan filed formal murder charges."
+  ],
+  "categoryId": "cat-9",
+  "authorId": "auth-1",
+  "image": "/uploads/news/franklin-fire-malibu-pepperdine-santa-ana-winds-2026.jpg",
+  "publishedAt": "2026-12-10T15:00:00.000Z",
+  "readingTime": 7,
+  "featured": false,
+  "trending": true,
+  "tags": [
+    "Franklin Fire",
+    "Malibu",
+    "Pepperdine University",
+    "California Wildfire",
+    "Santa Ana Winds",
+    "LA County Fire",
+    "US News",
+    "Breaking News",
+    "Evacuations"
+  ]
+},
+  {
   "id": "art-2026-12-08-trump-names-alina-habba-counselor-to-the-president",
   "slug": "trump-names-attorney-alina-habba-counselor-to-the-president-transition",
   "title": "President-Elect Donald Trump Names Attorney Alina Habba as Counselor to the President Ahead of Second-Term Transition",
